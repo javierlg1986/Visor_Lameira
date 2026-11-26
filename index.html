@@ -1586,8 +1586,9 @@ function layHeads() {
 }
 function layCount() { const L = LAYERS.filter(inModel), n = L.filter(l => groups[l[0]].visible).length; $('layCount').textContent = `${n} de ${L.length} visibles`; }
 $('layers').addEventListener('change', e => { const g = e.target.dataset.g;
-  if (g) [...document.querySelectorAll('#layers [data-l]')].filter(i => ENVLAY.includes(i.dataset.l) === (g === 'ent') && i.checked !== e.target.checked)
-    .forEach(i => { i.checked = e.target.checked; i.dispatchEvent(new Event('change', { bubbles: true })); });
+  if (g) { const on = e.target.checked;     // se fija antes: cada capa que cambia recalcula la casilla del capítulo
+    [...document.querySelectorAll('#layers [data-l]')].filter(i => ENVLAY.includes(i.dataset.l) === (g === 'ent') && i.checked !== on)
+      .forEach(i => { i.checked = on; i.dispatchEvent(new Event('change', { bubbles: true })); }); }
   layHeads(); layCount(); });
 $('layers').addEventListener('change', e => { const l = e.target.dataset.l; if (!l) return; groups[l].visible = e.target.checked;
   if (ENV.includes(l)) envUI(ENV.some(x => groups[x].visible)); selGroup.children.forEach(t => { if (t.userData.lay === l) t.visible = e.target.checked; }); });
