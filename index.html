@@ -810,7 +810,9 @@ function envMarkTick(now) {
 function pickEnv(rayc) {
   const hits = [];
   envPick.forEach(m => { let v = m.visible, p = m.parent; while (p) { v = v && p.visible; p = p.parent; } if (v) THREE.Mesh.prototype.raycast.call(m, rayc, hits); });
-  hits.sort((a, b) => a.distance - b.distance); return hits[0] || null;
+  // lo que la niebla ya funde con el fondo se ve como «cielo»: no se puede seleccionar
+  const lim = scene.fog ? scene.fog.near + (scene.fog.far - scene.fog.near) * .6 : Infinity;
+  hits.sort((a, b) => a.distance - b.distance); const h = hits[0]; return h && h.distance < lim ? h : null;
 }
 function addEnvPlanta(env) {
   // superficies (calzada, aceras, zonas verdes…), edificios extruidos, árboles y líneas de la topografía
@@ -1628,7 +1630,7 @@ function pick(cx, cy, { add = false, alt = false, touch = false } = {}) {
   ray.params.Line.threshold = cam.position.distanceTo(ctl.target) * (touch ? 0.016 : 0.006);
   const vis = O.filter((o, i) => !hidden.has(i) && layerOn(o)).map(o => o.pick);
   const hits = ray.intersectObjects(vis, false).filter(h => !clips.length || clips[0].distanceToPoint(h.point) >= 0);
-  if (!hits.length) { if (!add) { ctxAnchor = null; select([]); } const eh = pickEnv(ray); if (eh) showEnvHit(eh); else if (envMark) envMark.visible = false; return; }
+  if (!hits.length) { if (!add) { ctxAnchor = null; select([]); } const eh = pickEnv(ray); if (eh) showEnvHit(eh); else { if (envMark) envMark.visible = false; if (!add) ctxHide(); } return; }
   if (envMark) envMark.visible = false;
   let h = hits[0];
   if (!alt) { const solid = hits.find(x => !O[x.object.userData.i].conc || opacity > .9); if (solid) h = solid; }
