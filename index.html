@@ -368,6 +368,20 @@ body.mob #layCard label.chk{min-height:32px;font-size:13px}
 body.touring #ctx{display:none}
 body.mob #ctx .tb span{display:none}body.mob #ctx .tb{min-height:40px;min-width:40px;justify-content:center}
 .summ{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}.summ h4{margin:0 0 6px}.summ p{margin:0 0 8px;font-size:13px;line-height:1.5;color:var(--ink)}
+
+/* panel lateral compactable (solo escritorio) */
+.tabs .stg{flex:none;width:40px;min-height:44px;padding:0;display:grid;place-items:center;color:var(--mut)}
+.tabs .stg svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+.tabs .stg:hover{color:var(--acc)}
+body.mob .tabs .stg{display:none}
+body.sidec:not(.mob) .app{grid-template-columns:minmax(0,1fr) 44px}
+body.sidec:not(.mob) aside{overflow:hidden}
+body.sidec:not(.mob) aside>:not(.tabs){display:none}
+body.sidec:not(.mob) .tabs{flex-direction:column;border-bottom:0;align-items:stretch}
+body.sidec:not(.mob) .tabs .stg{width:100%}
+body.sidec:not(.mob) .tabs .stg svg{transform:rotate(180deg)}
+body.sidec:not(.mob) .tabs button[data-tab]{flex:none;writing-mode:vertical-rl;min-height:0;padding:14px 0;border-bottom:0;border-left:2px solid transparent;font-size:12.5px;white-space:nowrap}
+body.sidec:not(.mob) .tabs button[data-tab].on{border-left-color:var(--acc);border-bottom-color:transparent}
 #login{display:grid;gap:8px;background:rgba(255,255,255,.94);color:var(--ink);border-radius:14px;padding:14px 16px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
 #login button{min-height:44px;font-size:15px;font-weight:700;background:#1e114b;border-color:#1e114b;color:#fff;margin-top:4px}
 #intro.locked .mcard{display:none}#intro:not(.locked) #login{display:none}
@@ -531,7 +545,7 @@ body.mob #ctx .tb span{display:none}body.mob #ctx .tb{min-height:40px;min-width:
   </div>
   <aside id="side">
     <div id="sheetHead"><span class="grab" aria-hidden="true"></span><b id="sheetT">Vista</b><button id="sheetX" aria-label="Cerrar el panel">✕</button></div>
-    <div class="tabs"><button class="on" data-tab="pp" id="tabProps">Propiedades</button><button data-tab="pm">Mediciones y presupuesto</button></div>
+    <div class="tabs"><button id="sideTg" class="stg" aria-label="Compactar el panel lateral" title="Compactar el panel" aria-expanded="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><button class="on" data-tab="pp" id="tabProps">Propiedades</button><button data-tab="pm">Mediciones y presupuesto</button></div>
     <div class="pane" id="pv">
 
       <div id="cutBox" hidden>
@@ -1201,8 +1215,14 @@ function showTab(id) {
   curTab = id; if ($('sheetT')) $('sheetT').textContent = SHT[id] || ''; navUI();
   document.querySelectorAll('.tabs button').forEach(x => x.classList.toggle('on', x.dataset.tab === id));
   document.querySelectorAll('.pane').forEach(p => p.classList.toggle('on', p.id === id));
+  if (document.body.classList.contains('sidec')) { const b = document.querySelector(`.tabs [data-tab="${id}"]`); if (b) { b.classList.remove('pulse'); void b.offsetWidth; b.classList.add('pulse'); } }
 }
-document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => showTab(b.dataset.tab));
+document.querySelectorAll('.tabs button[data-tab]').forEach(b => b.onclick = () => { if (document.body.classList.contains('sidec')) sideCompact(false); showTab(b.dataset.tab); });
+function sideCompact(on) {
+  document.body.classList.toggle('sidec', on); const t = $('sideTg');
+  t.setAttribute('aria-expanded', !on); t.title = on ? 'Desplegar el panel' : 'Compactar el panel'; t.setAttribute('aria-label', on ? 'Desplegar el panel lateral' : 'Compactar el panel lateral');
+}
+$('sideTg').onclick = () => sideCompact(!document.body.classList.contains('sidec'));
 document.querySelectorAll('#mnav [data-sh]').forEach(b => b.onclick = () => { b.classList.remove('pulse'); sheet(b.dataset.sh); });
 $('sheetX').onclick = () => sheet(null);
 function cfgOpen(o) { $('cfg').hidden = !o; $('bCfg').setAttribute('aria-expanded', o); if (o) try { voiceList(); } catch (e) {} }
@@ -1235,8 +1255,8 @@ function frame(anim = false) {
   const vw = view.clientWidth, vh = view.clientHeight, hp = document.getElementById('help');
   const occL = tourI < 0 ? helpOcc() : 0;
   const occR = quickOcc();
-  const so = sheetOcc(), tv = Math.tan(cam.fov * Math.PI / 360), hV = Math.atan(tv * (vh - (isMob() ? 120 : 150) - so.b) / vh), hH = Math.atan(tv * (vw - occL - occR - so.r - (isMob() ? 16 : 40)) / vh);
-  const r = R * 1.04 / Math.sin(Math.min(hV, hH)) * Math.tan(cam.fov * Math.PI / 360);
+  const so = sheetOcc(), tv = Math.tan(cam.fov * Math.PI / 360), hV = Math.atan(tv * (vh - (isMob() ? 120 : 150) - so.b) / vh), hH = Math.atan(tv * Math.max(vw - occL - occR - so.r - (isMob() ? 16 : 40), vw * .6) / vh);   // en pantallas estrechas no dejar que las reservas laterales alejen el modelo
+  const r = R * (vw < vh ? .92 : 1.04) / Math.sin(Math.min(hV, hH)) * Math.tan(cam.fov * Math.PI / 360);   // en vertical se admite recortar algo el contorno
   const DIRS = { top: [-0.001, 1, -0.001], front: [0, 0.08, 1], n: [0, .6, -1], e: [1, .6, 0], s: [0, .6, 1], o: [-1, .6, 0] };
   const d = new THREE.Vector3(...(DIRS[viewMode] || [-1, .8, -1]));   // 3D: desde el noroeste (oeste = -X, norte = -Z)
   const end = c.clone().add(d.normalize().multiplyScalar(r / Math.tan(cam.fov * Math.PI / 360)));
@@ -1707,7 +1727,10 @@ cEl('bHome').addEventListener('click', home);
   setH(closed); hb.addEventListener('click', () => setH(!hp.classList.contains('closed'))); }
 addEventListener('keydown', e => { if (e.key === 'Home' && !e.target.closest('input,select')) home(); });
 cEl('compass').addEventListener('click', e => { const v = e.target.dataset && e.target.dataset.cv; viewMode = v || 'iso'; frame('quick'); });
-(function loop(now) { requestAnimationFrame(loop); stepFlight(now || performance.now()); tourTick(now || performance.now()); flowTick(now || performance.now()); envMarkTick(now || performance.now()); ctxTick(); if (!flight) ctl.update(); renderer.render(scene, cam); drawCompass(); })();
+function fogTick() {   // la niebla empieza siempre por detrás del modelo: aunque la cámara esté lejos, la obra no se ve en sombra
+  const dd = cam.position.distanceTo(ctl.target); scene.fog.near = Math.max(140, dd + 60); scene.fog.far = Math.max(320, dd * 2 + 200);
+}
+(function loop(now) { requestAnimationFrame(loop); fogTick(); stepFlight(now || performance.now()); tourTick(now || performance.now()); flowTick(now || performance.now()); envMarkTick(now || performance.now()); ctxTick(); if (!flight) ctl.update(); renderer.render(scene, cam); drawCompass(); })();
 }
 </script>
 </body>
