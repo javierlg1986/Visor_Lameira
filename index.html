@@ -1,0 +1,1714 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22146%20146%20303%20303%22%3E%3Cpath%20fill%3D%22%2347bab6%22%20d%3D%22M443.45%2C285.6c1.93%2C24.27-2.09%2C47.43-10.69%2C68.23-54.44-68.61-108.87-51.37-163.31-20.57-34.6%2C17.62-69.21%2C40.68-103.81%2C32.48-6.65-12.65-11.55-26.32-14.27-40.73%2C39.36%2C7.78%2C78.73-31.38%2C118.09-63.55%2C51.63-45.11%2C103.25-78.01%2C154.88-37.07%2C10.59%2C18.36%2C17.36%2C39.13%2C19.12%2C61.22ZM196.97%2C406.36c23.54%2C21.55%2C53.91%2C35.73%2C87.33%2C38.39%2C66.11%2C5.27%2C124.08-33.34%2C147.98-89.75-70.08-56.05-125.03%2C35.81-235.31%2C51.36ZM420.47%2C218.28c-24.3-37.75-65.23-64.02-112.1-67.75-51.56-4.11-98.18%2C18.48-127.55%2C55.38%2C111.19%2C27.52%2C175.91-48.79%2C239.65%2C12.37Z%22/%3E%3C/svg%3E">
+<link rel="alternate icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<meta name="theme-color" content="#1e114b">
+<title>Visor 3D cámaras C1–C3 v2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: técnico y sobrio, como un visor BIM con su panel de mediciones.
+   IDEA: la pantalla de un programa de CAD/BIM: modelo grande, propiedades del elemento y árbol del presupuesto.
+   PICTURE: el propio modelo 3D, que ocupa casi toda la pantalla.
+   COLOUR and TYPE: identidad Brétema: añil #1e114b, turquesa #47bab6 y su gradiente; secundarios #0095b7, #ea5168, #e19c4f; Quicksand. El modelo conserva sus colores.
+   LAYOUT: visor a la izquierda con la ficha del elemento; panel con pestañas Vista / Mediciones a la derecha; en móvil el panel baja. */
+:root{color-scheme:light;--bg:#efedf8;--panel:#efedf8;--panel2:#ffffff;--ink:#1e114b;--mut:#5d5784;--line:#d5cfeb;--acc:#2a9a96;--glass:rgba(244,242,251,.94);--view:#16233a;--acc2:#0095b7;--rose:#ea5168;--ochre:#e19c4f;--sel:#ffd23f;
+  --grad:linear-gradient(0deg,#47b9b6 10%,#44acae 20%,#3c8c99 40%,#2f5878 65%,#1e114b 96%)}
+*{box-sizing:border-box;min-width:0}
+#view{background:radial-gradient(ellipse at 50% 35%,#2a3f5e 0%,#16233a 55%,#0d1626 100%)}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:14px/1.45 Quicksand,Arial,system-ui,sans-serif;overflow:hidden}
+.app{display:grid;grid-template-columns:minmax(0,1fr) 360px;height:100vh}
+#view{position:relative;overflow:hidden}
+#view canvas{display:block;width:100%;height:100%;touch-action:none}
+.hud{position:absolute;left:14px;top:12px;pointer-events:none;color:#fff;max-width:calc(100% - 200px);min-width:0;text-shadow:0 1px 3px #000}
+.hud h1{font-size:14px;margin:4px 0 2px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hud .brand{display:block;height:30px;width:auto}
+.hud p{margin:0;color:var(--mut);font-size:12.5px}
+#help{position:absolute;left:12px;top:104px;width:268px;background:var(--glass);border:1px solid var(--line);border-radius:10px;z-index:2;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+#bHelp{width:100%;display:flex;justify-content:space-between;align-items:center;border:0;border-radius:0;background:transparent;font-weight:600;min-height:38px;padding:6px 12px}
+#bHelp[aria-expanded=false] span{transform:rotate(-90deg)}#bHelp span{display:inline-block;transition:transform .15s}
+#helpList{list-style:none;margin:0;padding:2px 10px 10px;display:grid;gap:5px}
+#helpList li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:8px;align-items:center;font-size:13px;line-height:1.3}
+#helpList kbd{font:700 11.5px Quicksand,Arial,system-ui,sans-serif;background:var(--panel2);border:1px solid #c9c1e6;border-bottom-width:2px;border-radius:5px;padding:3px 6px;text-align:center;color:#1e114b}
+#help.closed #helpList{display:none}
+.tools{position:absolute;right:12px;top:12px;display:flex;align-items:center;gap:2px;padding:4px;background:var(--glass);border:1px solid var(--line);border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,.25);max-width:calc(100% - 330px);flex-wrap:wrap;justify-content:flex-end}
+.tools .tb{flex:none;display:inline-flex;align-items:center;gap:6px;background:transparent;border:1px solid transparent;border-radius:8px;min-height:36px;padding:5px 10px;font-size:13.5px;color:var(--ink)}
+.tools .tb:hover{background:#e3def4;border-color:transparent}
+.tools .tb svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.tools .tb.tbi{padding:5px 8px}
+.tools .tb.warn{background:#fff3c4;color:#5a4300}
+.tgrp{flex:none;display:flex;align-items:center;gap:2px;padding:0 2px;border-radius:9px;background:#fff8d8;border:1px solid #f0dc8c}
+.tgrp[hidden],.tools [hidden]{display:none}
+.tlbl{flex:none;font-size:12px;font-weight:700;color:#7a6200;padding:0 6px 0 8px;white-space:nowrap}
+.tlbl.hint{color:var(--mut);font-weight:500}
+.tsep{width:1px;height:24px;background:var(--line);margin:0 4px}
+#card{display:block}
+#card.enter{animation:cardIn .38s cubic-bezier(.2,.8,.2,1)}
+@keyframes cardIn{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}
+#card.enter .pn{animation:nodeIn .4s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i) * 45ms + 120ms)}
+@keyframes nodeIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.tabs button.pulse{animation:tabPulse .9s ease}
+@keyframes tabPulse{0%{background:#d4efee}100%{background:transparent}}
+.ehead{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:6px}
+.ehead h3{margin:2px 0}
+.lv{display:block;font-size:11px;font-weight:700;color:var(--acc);margin-bottom:2px}
+.ptree .pn{position:relative}
+.ptree .l2,.ptree .l3{margin-left:14px;padding-left:12px;border-left:2px solid #cfc8e6}
+.ptree .l2::before,.ptree .l3::before{content:"";position:absolute;left:-2px;top:20px;width:10px;border-top:2px solid #cfc8e6}
+.ptree .l1>.lk{border-color:#b9b0de;background:#fff}
+.ptree .l2>.lk{background:#faf9fe}
+.ptree .l3>.lk{background:#fffdf3;border-color:#efe2a8}
+@media(prefers-reduced-motion:reduce){#card.enter,#card.enter .pn,.tabs button.pulse{animation:none}}
+#card .empty{color:var(--mut);font-size:13.5px;margin:4px 0}
+.tabs button{font-size:13px;padding:6px 6px}
+.tabs button .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--sel);margin-left:5px;vertical-align:middle}
+#card h3{margin:0 0 2px;font-size:15px}
+#card .sub{color:var(--mut);font-size:12.5px;margin-bottom:8px}
+#card h4{margin:12px 0 6px;font-size:12px;color:var(--mut);font-weight:600}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:13px}
+.kv span:nth-child(odd){color:var(--mut)}
+.lk{display:block;width:100%;text-align:left;margin:0 0 6px;padding:8px 10px;border-radius:7px;background:var(--panel2);border:1px solid var(--line);min-height:0;font-size:13px;white-space:normal;overflow-wrap:anywhere}
+#card{overflow-wrap:anywhere}#card .num,.lk .num{white-space:normal}
+.kv{grid-template-columns:minmax(0,auto) minmax(0,1fr)}
+.fold{margin-top:16px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.fold>summary{font-size:12px;color:var(--mut);font-weight:600;padding:10px 2px}
+.fold #layers{padding:0 0 8px}
+.lk:hover{border-color:var(--sel)}
+.lk b{font-weight:600}
+.lk .m{color:var(--mut);font-size:12.5px;display:block;font-weight:500}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+aside{background:var(--panel);border-left:1px solid var(--line);overflow-y:auto;display:flex;flex-direction:column}
+.tabs{display:flex;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--panel);z-index:1}
+.tabs button{flex:1;border:0;border-radius:0;background:none;min-height:44px;color:var(--mut);border-bottom:2px solid transparent}
+.tabs button.on{color:var(--ink);border-bottom-color:var(--acc);background:none}
+.pane{padding:14px 14px 24px;display:none}.pane.on{display:block}
+aside h2{font-size:12px;color:var(--mut);font-weight:600;margin:16px 0 8px}
+aside h2:first-child{margin-top:0}
+.row{display:flex;flex-wrap:wrap;gap:6px}
+button{font:inherit;font-weight:600;color:var(--ink);background:var(--panel2);border:1px solid var(--line);border-radius:6px;min-height:36px;padding:6px 10px;cursor:pointer}
+button:hover{border-color:#9d94c8}
+button.on{border-color:var(--acc);color:#123f3e;background:#d4efee}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+label.chk{display:flex;align-items:center;gap:8px;min-height:32px;cursor:pointer}
+label.chk input{width:18px;height:18px;accent-color:var(--acc)}
+#layers .lgh{font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--acc);margin-top:8px;padding-top:6px;border-top:1px solid var(--line)}#layers .lgh:first-child{margin-top:0;padding-top:0;border-top:0}
+.sw{width:14px;height:4px;border-radius:2px;display:inline-block;flex:none}
+input[type=range]{width:100%;accent-color:var(--acc)}
+select{font:inherit;width:100%;min-height:36px;background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:4px 8px}
+.val{color:var(--mut);font-size:12.5px;font-variant-numeric:tabular-nums}
+.help{color:var(--mut);font-size:12.5px;margin-top:14px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:9px 2px;display:flex;gap:8px;align-items:baseline;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"▸";color:var(--mut);flex:none}details[open]>summary::before{content:"▾"}
+summary .t{flex:1}summary .imp{color:var(--mut)}
+.blk{margin:2px 0 10px 14px}
+.blk .bt{font-size:12.5px;color:var(--mut);display:flex;justify-content:space-between;gap:8px;margin:8px 0 4px}
+.ln{display:flex;justify-content:space-between;gap:10px;width:100%;text-align:left;min-height:32px;padding:5px 8px;margin:2px 0;font-size:12.5px;font-weight:500;background:var(--panel2)}
+.ln>span:first-child{min-width:0;overflow-wrap:anywhere}.ln>.num{flex:none;white-space:nowrap}aside{overflow-x:hidden}
+.ln.sel{border-color:#d9a400;background:#fff3c4}
+.ln .c{color:var(--mut);font-size:11.5px;margin-left:6px}
+.pem{display:flex;justify-content:space-between;margin-top:12px;font-weight:700;position:sticky;bottom:0;background:var(--panel);padding:10px 2px;border-top:2px solid var(--ink);z-index:1}
+.tlev{display:flex;flex-direction:column;align-items:stretch;gap:4px;margin:0 0 10px;font-size:12px;color:var(--mut)}
+.tlev .seg{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--panel2)}
+.tlev .seg button{flex:1 1 auto;border:0;border-radius:0;min-height:30px;padding:3px 4px;font-size:12px;background:transparent;color:var(--ink);white-space:nowrap}
+.tlev .seg button+button{border-left:1px solid var(--line)}
+.tlev .seg button[aria-pressed=true]{background:var(--acc);color:#fff}
+details.cap>summary{font-weight:700;font-size:13px;padding:10px 2px}
+details.cap>summary .imp{color:var(--ink)}
+details.cap>.cin{margin-left:10px;padding-bottom:4px}
+details.cap details.par{border-bottom:1px dashed var(--line)}details.cap details.par:last-child{border-bottom:0}
+details.par>summary{font-size:12.5px;padding:7px 2px}
+details.blkd{border:0}details.blkd>summary{font-size:12px;color:var(--mut);padding:5px 2px}
+details.blkd>summary .imp{font-size:11.5px}
+.blk .ln:first-child{margin-top:4px}
+#count{color:var(--mut);font-size:12.5px}
+#load{position:absolute;inset:0;display:grid;place-items:center;color:#cfd8e6}
+#intro{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:20px;color:#fff;background:var(--grad);transition:opacity .7s ease}
+#intro.out{opacity:0;pointer-events:none}
+.ic{width:min(560px,100%);display:grid;gap:18px}
+.ic .eyebrow{color:var(--mut);font-size:13px}
+.ic h2{font-size:clamp(26px,4vw,36px);line-height:1.1;margin:0;font-weight:600;text-wrap:balance}
+.ic .lead{color:#eef6f6;margin:0;max-width:60ch}
+.mcard{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center;background:rgba(255,255,255,.94);color:var(--ink);border:1px solid rgba(255,255,255,.6);box-shadow:0 10px 30px rgba(14,8,45,.35);border-radius:12px;padding:16px}
+.mcard svg{width:64px;height:64px}
+#intro .ic{max-height:100dvh;overflow:auto}
+.mcard[hidden]{display:none!important}
+body.m-bombeo #bTour,body.m-bombeo #navTour,body.m-bombeo #bFlow,body.m-bombeo .onlyc{display:none!important}
+body.m-bombeo:not(.mob) #rcol{width:262px}#quick .qseg button{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mcard b{display:block;font-size:15px;line-height:1.25;white-space:nowrap}@media(max-width:600px){.mcard b{white-space:normal}}
+.mcard .meta{color:var(--mut);font-size:13px}
+.mcard button{grid-column:1/-1;min-height:46px;font-size:15px;font-weight:700;background:#1e114b;border-color:#1e114b;color:#fff}
+.mcard button:hover{filter:brightness(1.08)}
+.mcard button:disabled{opacity:.7}
+.swb{position:absolute;left:12px;bottom:14px;display:flex;align-items:center;gap:12px;min-height:52px;padding:8px 18px 8px 10px;border-radius:999px;
+  background:var(--glass);color:var(--ink);border:1.5px solid #c9c1e6;box-shadow:0 6px 24px rgba(0,0,0,.35);font-size:15px;z-index:3}
+.swb .lbl{display:flex;flex-direction:column;line-height:1.15;text-align:left}.swb small{color:var(--mut);font-size:12px}
+.swb .sw2{width:46px;height:26px;border-radius:13px;background:#c9c1e6;position:relative;transition:background .2s;flex:none}
+.swb .sw2 span{position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .2s}
+.swb.on{border-color:var(--acc)}.swb.on .sw2{background:var(--acc)}.swb.on .sw2 span{transform:translateX(20px);background:#fff}
+.swb:hover{filter:brightness(1.12)}
+#bFlow{bottom:76px}#bFlow .drop{width:16px;height:16px;flex:none;fill:#2f8fe0}
+@media(prefers-reduced-motion:reduce){.swb .sw2,.swb .sw2 span{transition:none}}
+#bTour{position:absolute;left:50%;transform:translateX(-50%);bottom:16px;z-index:3;min-height:52px;padding:10px 26px;font-size:16px;border-radius:999px;background:#2a9a96;border:0;color:#fff;font-weight:700;font-size:15px;box-shadow:0 6px 20px rgba(0,0,0,.4)}
+#bTour:hover{background:#238783}
+#tour{position:absolute;left:12px;top:104px;z-index:6;width:min(360px,36%);min-width:330px;max-height:calc(100% - 180px);overflow:auto;background:var(--glass);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:16px 18px 14px;box-shadow:0 10px 36px rgba(0,0,0,.5)}
+#tour .thead{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.thbtns{display:flex;gap:6px}
+.tdots{display:flex;align-items:center;gap:6px 0;margin:10px 0 4px;flex-wrap:wrap}
+.tdots{align-items:stretch}.tdots .chap{display:flex;flex-direction:column;gap:3px;padding-right:7px;margin-right:7px;border-right:1px solid var(--line)}.tdots .chap:last-child{border-right:0;margin-right:0}
+.tdots .cl{font-size:10px;font-weight:700;color:var(--mut);white-space:nowrap;letter-spacing:.01em}.tdots .chap.cur .cl{color:var(--acc)}.tdots .cb{display:flex;gap:3px}
+.tdots button{width:17px;height:17px;min-height:0;padding:0;border-radius:50%;border:1px solid #c9c1e6;background:#fff;color:var(--mut);font:600 9px/15px Quicksand,Arial,sans-serif;text-align:center;flex:none;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.tdots button:hover{border-color:var(--acc);color:var(--acc)}
+.tdots button.done{background:#dcd5f1;border-color:#dcd5f1;color:var(--ink)}.tdots button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.tidx{list-style:none;margin:8px 0 10px;padding:8px 10px;background:#fff;border:1px solid var(--line);border-radius:10px;max-height:34vh;overflow:auto;font-size:13.5px}
+.tidx>li{margin:2px 0 6px}.tidx>li>b{display:block;font-size:12px;color:var(--acc);margin:4px 0 2px}
+.tidx ol{list-style:none;margin:0;padding:0}.tidx ol button{display:flex;gap:8px;width:100%;min-height:28px;padding:3px 6px;border:0;background:transparent;text-align:left;font-weight:500;border-radius:6px}
+.tidx ol button:hover{background:#efedf8}.tidx ol button.on{background:#d4efee;font-weight:700}.tidx ol button span{color:var(--mut);width:1.6em;flex:none;text-align:right}
+.tvoice{min-height:30px;padding:3px 10px;font-size:12.5px;border-radius:999px}
+.tvoice[aria-pressed=false]{color:var(--mut)}
+#tour .tstep{color:var(--acc);font-size:12.5px;font-weight:700}
+#tour h2{margin:2px 0 6px;font-size:20px;line-height:1.2;font-weight:700}
+#tour p{margin:0 0 12px;font-size:15px;line-height:1.55}
+.ttab{width:100%;border-collapse:collapse;margin:-4px 0 12px;font-size:14px}.ttab td{padding:5px 4px;border-bottom:1px solid var(--line)}.ttab td:first-child{color:var(--mut);width:2.2em}.ttab .num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.ttab tfoot td{color:var(--ink);font-weight:700;border-bottom:0;border-top:2px solid var(--ink);padding-top:7px}
+.tbar{height:4px;background:#d5cfeb;border-radius:2px;overflow:hidden;margin-bottom:12px}.tbar span{display:block;height:100%;width:0;background:var(--acc)}
+.tctl{display:flex;flex-wrap:nowrap;gap:6px}.tctl button{min-height:36px;padding:5px 9px;font-size:13px;white-space:nowrap}.tctl .pri{background:#1e114b;color:#fff;border-color:#1e114b}
+#tExit{margin-left:auto}
+body.touring .tools,body.touring #cfg,body.touring #help,body.touring #bTour,body.touring #bEnv,body.touring #bFlow,body.touring aside,body.touring #tilt{display:none}body.touring .app{grid-template-columns:minmax(0,1fr)}
+#compass{position:absolute;right:12px;bottom:12px;width:108px;height:108px;background:var(--glass);border:1px solid var(--line);border-radius:50%;cursor:pointer}
+#compass svg{width:100%;height:100%;display:block}
+#cHits circle{fill:#1e114b;fill-opacity:0;cursor:pointer}#cHits circle:hover{fill-opacity:.14}
+#compass text{pointer-events:none}
+#tilt{position:absolute;right:12px;bottom:124px;font-size:11.5px;color:#d9e3ef;text-align:center;width:108px;text-shadow:0 1px 2px #000}
+body:not(.mob) #tilt{right:98px;bottom:30px;width:150px;text-align:right}
+@media(prefers-reduced-motion:reduce){#intro{transition:none}}
+/* ===== táctil y móvil ===== */
+button,summary,select,input{touch-action:manipulation}
+#helpList .tch{display:none}body.touch #helpList .tch{display:grid}body.touch #helpList .msk{display:none}
+#mnav,#sheetHead{display:none}
+body.mob{--navh:58px;--sab:env(safe-area-inset-bottom,0px)}
+body.mob,body.mob html{overscroll-behavior:none}
+body.mob .app{grid-template-columns:1fr;height:100vh;height:100dvh;padding-bottom:calc(var(--navh) + var(--sab))}
+body.mob .hud{left:10px;top:8px;min-width:0;max-width:calc(100% - 20px)}
+body.mob .hud .brand{height:22px}
+body.mob .hud h1{font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+body.mob .tools{top:52px;right:8px;max-width:calc(100% - 16px);padding:3px;border-radius:12px}
+body.mob .tools .tb{min-height:40px;min-width:40px;justify-content:center;padding:5px 8px}
+body.mob .tools .tb span,body.mob .tsep,body.mob #selHint{display:none}
+body.mob .tools #bShow span#bShowT{display:inline;font-size:12px}
+body.mob .tlbl{padding:0 4px 0 6px}
+body.mob #help{top:52px;left:8px;width:min(300px,calc(100% - 16px))}
+body.mob #help{top:102px}
+body.mob #bHelp{min-height:40px;font-size:13px}
+body.mob #helpList li{grid-template-columns:118px minmax(0,1fr);font-size:12.5px}
+body.mob #bTour,body.mob #tilt{display:none}
+body.mob .swb{left:8px;bottom:10px;min-height:44px;padding:6px 12px 6px 7px;gap:8px;font-size:14px}body.mob #bFlow{bottom:60px}
+body.mob .swb small{display:none}body.mob .swb .sw2{width:40px;height:24px}body.mob .swb .sw2 span{width:18px;height:18px}body.mob .swb.on .sw2 span{transform:translateX(16px)}
+body.mob #compass{left:auto;right:8px;top:auto;bottom:10px;width:76px;height:76px}
+/* barra inferior */
+body.mob #mnav{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:12;height:calc(var(--navh) + var(--sab));padding-bottom:var(--sab);background:#fff;border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(14,8,45,.12)}
+#mnav button{border:0;border-radius:0;background:transparent;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:11px;font-weight:600;color:var(--mut);min-height:0;padding:4px 2px;position:relative}
+#mnav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#mnav button[aria-pressed=true]{color:var(--acc)}#mnav button[aria-pressed=true]::before{content:"";position:absolute;top:0;left:25%;right:25%;height:3px;border-radius:0 0 3px 3px;background:var(--acc)}
+#mnav .tourb{color:#fff;background:var(--acc);margin:7px 8px;border-radius:12px}#mnav .tourb svg{fill:currentColor;stroke:none}
+#mnav .dot{position:absolute;top:7px;left:calc(50% + 8px);width:9px;height:9px;border-radius:50%;background:var(--sel);border:2px solid #fff}
+#mnav button.pulse{animation:tabPulse .9s ease}
+/* panel lateral convertido en hoja inferior */
+body.mob aside{position:fixed;left:0;right:0;bottom:calc(var(--navh) + var(--sab));height:min(58dvh,560px);z-index:11;border:0;border-radius:16px 16px 0 0;box-shadow:0 -10px 30px rgba(14,8,45,.3);transform:translateY(calc(100% + var(--navh) + var(--sab) + 20px));transition:transform .28s cubic-bezier(.2,.8,.2,1);visibility:hidden;overscroll-behavior:contain}
+body.mob.sheet aside{transform:none;visibility:visible}
+body.mob.sheet.full aside{height:calc(100dvh - var(--navh) - var(--sab) - 40px)}
+body.mob #sheetHead{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:2;background:var(--panel);padding:6px 6px 0 14px;touch-action:none;cursor:grab}
+#sheetHead .grab{position:absolute;left:50%;top:6px;width:40px;height:5px;margin-left:-20px;border-radius:3px;background:#c9c1e6}
+#sheetHead b{font-size:13px;padding-top:12px}
+#sheetHead button{min-height:40px;min-width:40px;border:0;background:transparent;font-size:18px;color:var(--mut);padding:0}
+body.mob .tabs{display:none}
+body.mob .tabs{top:46px}
+body.mob .pane{padding:8px 14px 20px}
+body.mob .ln{min-height:40px}
+body.mob .tlev .seg button{min-height:34px;padding:3px 8px}
+/* visita en móvil */
+body.mob #tour{left:6px;right:6px;width:auto;min-width:0;top:auto;bottom:calc(6px + var(--sab));max-height:46%;padding:10px 12px 10px;border-radius:14px}
+body.mob.touring .app{padding-bottom:0}body.mob.touring #compass{display:none}body.mob.touring #mnav{display:none}
+body.mob #tour h2{font-size:16px;margin:0 0 4px}body.mob #tour p{font-size:13.5px;line-height:1.45;margin-bottom:8px}
+body.mob .tdots{margin:6px 0 2px}body.mob .tdots button{width:19px;height:19px;line-height:17px}
+body.mob .tctl button{min-height:40px;flex:1;padding:4px 6px}body.mob .tctl .tx{display:none}body.mob #tNext .tx{display:inline}body.mob #tExit{margin-left:0;flex:0 0 44px}
+body.mob .ttab{font-size:12.5px}
+/* móvil en horizontal: hoja a la derecha */
+body.mob.land aside{left:auto;top:0;bottom:calc(var(--navh) + var(--sab));width:min(360px,48vw);height:auto;border-radius:16px 0 0 0;transform:translateX(105%)}
+body.mob.land.sheet aside{transform:none}
+body.mob.land #tour{right:auto;width:min(380px,55vw);top:6px;bottom:6px;max-height:none}
+body.mob.land .hud h1{display:none}
+/* iPhone: fila superior única y visita compacta */
+.tchap{display:none}
+body.mob #help{top:52px;left:8px;width:auto;max-width:calc(100% - 70px);z-index:4}
+body.mob #help:not(.closed){width:min(300px,calc(100% - 16px));max-width:none;top:102px}
+body.mob #help.closed #bHelp{min-height:44px;padding:6px 12px;gap:10px}
+body.mob .tools{z-index:5}
+body.mob.hassel #help.closed{display:none}
+body.mob #tour{max-height:min(52%,420px);padding:10px 12px 8px;flex-direction:column}body.mob #tour:not([hidden]){display:flex}
+body.mob #tour .thead{flex:none}
+body.mob #tour .tstep{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+body.mob .tchap{display:inline}
+body.mob .tdots{display:none}
+body.mob .tvoice{min-height:34px;padding:2px 9px;font-size:12px}
+body.mob #tourT{flex:none;font-size:15.5px;margin:4px 0 3px}
+body.mob #tourX,body.mob #tourTab{overflow-y:auto;min-height:0}
+body.mob #tourX{flex:0 1 auto;font-size:13.5px;line-height:1.42;margin:0 0 6px}
+body.mob #tourTab{flex:0 1 auto}
+body.mob .tbar{flex:none;margin-bottom:8px}
+body.mob .tctl{flex:none}
+body.mob .tidx{max-height:30vh}
+@media(max-width:1400px){body:not(.mob) #selHint,body:not(.mob) .tools .tsep{display:none}}
+.vrow{display:flex;align-items:center;gap:8px;margin:8px 0 4px;font-size:12.5px;color:var(--mut)}.vrow input{flex:1}.vrow button{min-height:32px;padding:3px 10px;font-size:12.5px}
+#voiceSel{width:100%}
+/* panel rápido: encuadre y transparencias (arriba a la derecha, bajo «Vista principal») */
+#quick{position:absolute;right:12px;top:66px;z-index:3;width:292px;padding:8px 10px 6px;background:var(--glass);border:1px solid var(--line);border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,.25);display:grid;gap:6px}
+#quick .qrow{display:grid;grid-template-columns:62px minmax(0,1fr) auto;align-items:center;gap:8px}
+#quick .qrow:nth-child(-n+2){grid-template-columns:62px minmax(0,1fr)}
+#quick .ql{font-size:12px;font-weight:600;color:var(--mut)}
+#quick .qseg{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--panel2)}
+#quick .qseg button{flex:1;border:0;border-radius:0;min-height:30px;padding:3px 4px;font-size:12.5px;background:transparent}
+#quick .qseg button+button{border-left:1px solid var(--line)}
+#quick .qseg button.on{background:var(--acc);color:#fff}
+#quick .qseg button:hover:not(.on){background:#f1eefa}
+#quick .val{min-width:36px;text-align:right}
+#quick .qcap{display:none}
+body.touring #quick{display:none}
+body.mob #quick{position:static;width:auto;box-shadow:none;border:0;background:transparent;padding:0;margin-bottom:6px}
+body.mob #quick .qseg button{min-height:38px}
+/* tamaños compactos sobre la vista (escritorio) */
+body:not(.mob) .tools .tb{min-height:31px;padding:4px 8px;font-size:12.5px;gap:5px}
+body:not(.mob) .tools .tb svg{width:15px;height:15px}
+body:not(.mob) .tools{padding:3px;border-radius:10px}
+body:not(.mob) #quick{top:56px;width:262px;padding:7px 9px 6px;gap:5px}
+body:not(.mob) #quick .qrow{grid-template-columns:54px minmax(0,1fr) auto;gap:6px}
+body:not(.mob) #quick .qrow:nth-child(-n+2){grid-template-columns:54px minmax(0,1fr)}
+body:not(.mob) #quick .ql{font-size:11.5px}
+body:not(.mob) #quick .qseg button{min-height:26px;font-size:12px}
+body:not(.mob) #quick .val{font-size:11.5px;min-width:32px}
+#quick .fold{margin:2px 0 0;border-bottom:0}
+#quick .fold>summary{padding:7px 2px 2px;font-size:11.5px}
+#quick #layers{max-height:min(46vh,420px);overflow:auto;padding:4px 2px 4px;font-size:12.5px}
+body:not(.mob) #quick label.chk{min-height:24px;gap:7px;font-size:12px}body:not(.mob) #quick label.chk input{width:15px;height:15px;margin:0}
+body:not(.mob) .swb{min-height:42px;padding:6px 14px 6px 8px;gap:9px;font-size:14px}
+body:not(.mob) .swb small{font-size:11px}
+body:not(.mob) .swb .sw2{width:38px;height:22px}body:not(.mob) .swb .sw2 span{width:16px;height:16px}body:not(.mob) .swb.on .sw2 span{transform:translateX(16px)}
+body:not(.mob) #bFlow{bottom:64px}
+body:not(.mob) #bTour{min-height:42px;padding:8px 20px;font-size:14px}
+body:not(.mob) #compass{width:92px;height:92px}
+body:not(.mob) #help{width:232px;top:92px}
+body:not(.mob) #bHelp{min-height:32px;padding:4px 10px;font-size:13px}
+body:not(.mob) #helpList{gap:4px;padding:2px 8px 8px}
+body:not(.mob) #helpList li{grid-template-columns:88px minmax(0,1fr);gap:7px;font-size:12px;line-height:1.25}
+body:not(.mob) #helpList kbd{font-size:10.5px;padding:2px 5px}
+/* configuración (engranaje) */
+#cfg{position:absolute;right:12px;top:48px;z-index:8;width:300px;padding:10px 12px 12px;background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.35);color:var(--ink)}
+#cfg .cfgh{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+#cfg .cfgh b{font-size:13px}#cfg .cfgh button{min-height:28px;min-width:28px;padding:0;border:0;background:transparent;color:var(--mut)}
+#cfg h3{font-size:12px;color:var(--mut);font-weight:600;margin:6px 0 6px}
+body.mob #cfg{position:fixed;left:8px;right:8px;top:100px;width:auto}
+#bCfg[aria-expanded=true]{background:#e3def4}
+#cfg{width:264px;font-size:12.5px}#cfg select{min-height:30px;font-size:12.5px}#cfg .help{font-size:11.5px;line-height:1.4;margin:6px 0 0}#cfg .vrow{font-size:12px}#cfg .vrow button{min-height:28px;font-size:12px;padding:2px 8px}
+/* más compacto todavía sobre la vista (escritorio) */
+body:not(.mob) .hud .brand{height:24px}
+body:not(.mob) .hud h1{font-size:12.5px}
+body:not(.mob) .tools .tb{min-height:27px;padding:3px 7px;font-size:12px}
+body:not(.mob) .tools .tb svg{width:14px;height:14px}
+body:not(.mob) #quick{top:46px;width:236px;padding:6px 8px 5px;gap:4px;border-radius:10px}
+body:not(.mob) #quick .qrow{grid-template-columns:48px minmax(0,1fr) auto;gap:5px}
+body:not(.mob) #quick .qrow:nth-child(-n+2){grid-template-columns:48px minmax(0,1fr)}
+body:not(.mob) #quick .ql{font-size:11px}
+body:not(.mob) #quick .qseg button{min-height:23px;font-size:11.5px;padding:2px 3px}
+body:not(.mob) #quick .val{font-size:11px;min-width:30px}
+body:not(.mob) #quick .fold>summary{font-size:11px;padding:5px 2px 1px}
+body:not(.mob) #quick label.chk{min-height:21px;font-size:11.5px}
+body:not(.mob) .swb{min-height:34px;padding:4px 11px 4px 6px;gap:7px;font-size:12.5px}
+body:not(.mob) .swb small{font-size:10px}
+body:not(.mob) .swb .sw2{width:32px;height:18px}body:not(.mob) .swb .sw2 span{width:12px;height:12px}body:not(.mob) .swb.on .sw2 span{transform:translateX(14px)}
+body:not(.mob) #bEnv{bottom:12px}body:not(.mob) #bFlow{bottom:52px}
+body:not(.mob) #bTour{min-height:36px;padding:6px 16px;font-size:13px;bottom:12px}
+body:not(.mob) #compass{width:76px;height:76px}
+body:not(.mob) #help{width:212px;top:auto;bottom:12px}
+body:not(.mob) #help:not(.closed) #bHelp{border-bottom:1px solid var(--line)}
+body:not(.mob) #bHelp{min-height:28px;padding:3px 9px;font-size:12px}
+body:not(.mob) #helpList li{grid-template-columns:80px minmax(0,1fr);gap:6px;font-size:11.5px}
+body:not(.mob) #helpList kbd{font-size:10px;padding:1px 4px}
+/* columna derecha: encuadre/transparencias y, aparte, capas */
+#rcol .swrow{display:flex;gap:6px}#rcol .swb{position:static;flex:1 1 0;min-width:0;min-height:32px;padding:3px 8px 3px 5px;gap:6px;font-size:12px;justify-content:flex-start}#rcol .swb small{display:none}#rcol .swb b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#rcol .swb .sw2{width:28px;height:16px}#rcol .swb .sw2 span{width:10px;height:10px}#rcol .swb.on .sw2 span{transform:translateX(12px)}#rcol .swb .lbl{min-width:0}
+#selHint,.tools .tsep{display:none!important}
+#ctx .tb.act{background:#f3e9bb;border-color:#e0c560}
+#rcol{position:absolute;right:12px;top:58px;z-index:3;display:flex;flex-direction:column;gap:8px;align-items:stretch;width:236px}
+#rcol #quick{position:static;width:auto}
+#layCard{background:var(--glass);border:1px solid var(--line);border-radius:10px;box-shadow:0 6px 20px rgba(0,0,0,.25);padding:0 8px}
+#layCard .fold{margin:0;border:0}
+#layCard .fold>summary{padding:7px 2px;font-size:11.5px;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:6px;cursor:pointer}
+#layCard #layers{max-height:min(46vh,420px);overflow:auto;padding:2px 2px 8px;border-top:1px solid var(--line)}
+#layCard label.chk{min-height:21px;font-size:11.5px;gap:7px}#layCard label.chk input{width:14px;height:14px;margin:0}
+body.touring #rcol{display:none}
+body.mob #rcol{position:static;width:auto;gap:10px}
+body.mob #layCard{box-shadow:none;background:var(--panel2)}
+body.mob #layCard label.chk{min-height:32px;font-size:13px}
+/* menú contextual junto al elemento seleccionado */
+#ctx{position:absolute;left:0;top:0;z-index:7;transform:translate(14px,-50%);pointer-events:auto;filter:drop-shadow(0 6px 16px rgba(0,0,0,.35));transition:opacity .15s}
+#ctx[hidden]{display:none}
+#ctx .tgrp{background:#fffdf2;border:1px solid #e9d27a;border-radius:11px;padding:3px}
+#ctx .tgrp[hidden]{display:none}
+#ctx .tlbl{max-width:230px;overflow:hidden;text-overflow:ellipsis}
+#ctx .tb{flex:none;display:inline-flex;align-items:center;gap:5px;background:transparent;border:1px solid transparent;border-radius:8px;min-height:30px;padding:3px 8px;font-size:12.5px;color:var(--ink)}
+#ctx .tb:hover{background:#f3e9bb}
+#ctx .tb.tbi{padding:3px 6px}
+#ctx .tb svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+#ctx::before{content:"";position:absolute;left:-7px;top:50%;margin-top:-7px;border:7px solid transparent;border-right-color:#e9d27a;border-left:0}
+#ctx.left{transform:translate(calc(-100% - 14px),-50%)}#ctx.left::before{left:auto;right:-7px;border-right-color:transparent;border-left:7px solid #e9d27a;border-right:0}
+body.touring #ctx{display:none}
+body.mob #ctx .tb span{display:none}body.mob #ctx .tb{min-height:40px;min-width:40px;justify-content:center}
+.summ{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}.summ h4{margin:0 0 6px}.summ p{margin:0 0 8px;font-size:13px;line-height:1.5;color:var(--ink)}
+#login{display:grid;gap:8px;background:rgba(255,255,255,.94);color:var(--ink);border-radius:14px;padding:14px 16px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+#login button{min-height:44px;font-size:15px;font-weight:700;background:#1e114b;border-color:#1e114b;color:#fff;margin-top:4px}
+#intro.locked .mcard{display:none}#intro:not(.locked) #login{display:none}
+#login label{display:grid;gap:3px;font-size:12.5px;font-weight:600;color:var(--mut)}
+#login input{font:inherit;font-size:15px;min-height:40px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;color:var(--ink);background:#fff}
+#login input:focus{outline:2px solid var(--acc);outline-offset:1px}
+#lgE{margin:0;color:#b3261e;font-size:13px;font-weight:600}
+
+</style>
+</head>
+<body>
+<div id="intro" role="dialog" aria-labelledby="introT">
+  <div class="ic">
+    <svg viewBox="80 252 440 92" style="height:44px;width:auto" role="img" aria-label="Brétema"><path fill="#fff" d="M280.25,318.76l29.06-9.97c4.83-1.66,7.1-7.19,4.83-11.77-.53-1.06-1.02-1.95-1.41-2.49-6.92-9.55-19.03-14.03-30.16-10.22-13.83,4.75-20.98,20.54-15.94,35.21,5.04,14.69,20.37,22.76,34.2,18.01,7.64-2.62,13.23-8.6,15.87-15.91,1.67-4.62-2.84-9.1-7.48-7.51h0c-1.76.6-3.1,2-3.76,3.75-1.47,3.92-4.45,7.07-8.47,8.46-6.31,2.17-13.24-.69-17.1-6.54-.24-.37-.06-.88.36-1.02ZM277.48,305.48c1.22-4.59,4.41-8.4,8.95-9.95,4.54-1.56,9.39-.52,13.17,2.36.44.34.33,1.03-.2,1.21l-21.02,7.21c-.52.18-1.04-.3-.9-.84ZM357.34,318.76l29.06-9.97c4.83-1.66,7.1-7.19,4.83-11.77-.53-1.06-1.02-1.95-1.41-2.49-6.92-9.55-19.03-14.03-30.16-10.22-13.83,4.75-20.98,20.54-15.94,35.21,5.04,14.69,20.37,22.76,34.2,18.01,7.64-2.62,13.23-8.6,15.87-15.91,1.67-4.62-2.84-9.1-7.48-7.51h0c-1.76.6-3.1,2-3.76,3.75-1.47,3.92-4.45,7.07-8.47,8.46-6.31,2.17-13.24-.69-17.1-6.54-.24-.37-.06-.88.36-1.02ZM354.57,305.48c1.22-4.59,4.41-8.4,8.95-9.95,4.54-1.56,9.39-.52,13.17,2.36.44.34.33,1.03-.2,1.21l-21.02,7.21c-.52.18-1.04-.3-.9-.84ZM262,295.81h-3.84c-3.23,0-5.85,2.62-5.85,5.85v31.4c0,3.23-2.62,5.85-5.85,5.85s-5.85-2.62-5.85-5.85v-33.06c0-8.86,7.18-16.04,16.04-16.04h5.34c3.23,0,5.85,2.62,5.85,5.85v.16c0,3.23-2.62,5.85-5.85,5.85ZM342.36,290.82c0,3.13-2.54,5.67-5.67,5.67-1.36,0-2.46,1.1-2.46,2.46v33.77c0,3.42-2.77,6.19-6.19,6.19s-6.19-2.77-6.19-6.19v-57.81c0-3.42,2.77-6.19,6.19-6.19s6.19,2.77,6.19,6.19v6.75c0,1.36,1.1,2.46,2.46,2.46,3.13,0,5.67,2.54,5.67,5.67v1.03ZM463.58,302.24v30.53c0,3.39-2.75,6.13-6.13,6.13h0c-3.39,0-6.13-2.75-6.13-6.13v-30.3c0-3.52-2.49-6.66-5.96-7.17-4.34-.64-8.09,2.72-8.09,6.95v30.53c0,3.39-2.75,6.13-6.13,6.13s-6.13-2.75-6.13-6.13v-30.3c0-3.52-2.49-6.66-5.96-7.17-4.34-.64-8.08,2.73-8.08,6.95v30.53c0,3.39-2.75,6.13-6.13,6.13h0c-3.39,0-6.13-2.75-6.13-6.13v-30.14c0-9.73,7.06-18.25,16.71-19.51,4.95-.65,9.58.6,13.31,3.11,1.46.98,3.39,1,4.84.02,3.07-2.08,6.77-3.3,10.75-3.3,10.64,0,19.29,8.65,19.3,19.29ZM220.03,284.74c-3.1-1.36-6.71.05-8.07,3.15-1.36,3.1.05,6.71,3.15,8.07,5.67,2.49,9.34,8.27,9.34,14.73,0,8.8-6.8,15.95-15.16,15.95s-15.16-7.16-15.16-15.95v-4.24c0-.51.27-10.52,9.01-15.55,8.29-4.77,12.61-12.63,11.26-20.52-1.16-6.78-6.33-11.83-13.49-13.16-7.06-1.31-13.25-.73-13.51-.71-3.14.31-5.53,2.95-5.53,6.1v48.08c0,15.55,12.3,28.21,27.42,28.21s27.42-12.65,27.42-28.21c0-11.32-6.54-21.51-16.67-25.96ZM194.12,268.72c1.39.09,2.94.26,4.55.56,2.07.38,3.36,1.51,3.65,3.17.34,2.02-.83,5.28-5.29,7.84-1.04.6-2.01,1.23-2.91,1.9v-13.47ZM88,316.69c-1.86-3.54-3.23-7.35-3.99-11.38,11,2.17,22-8.77,33-17.76,14.43-12.61,28.86-21.8,43.28-10.36,2.96,5.13,4.85,10.94,5.34,17.11.54,6.78-.58,13.25-2.99,19.07-15.21-19.18-30.43-14.36-45.64-5.75-9.67,4.93-19.34,11.37-29.01,9.08ZM92.24,272.02c8.21-10.31,21.23-16.63,35.64-15.48,13.1,1.04,24.54,8.39,31.33,18.93-17.81-17.09-35.9,4.23-66.97-3.46ZM162.51,313.69c-6.68,15.77-22.88,26.56-41.35,25.08-9.34-.74-17.83-4.71-24.41-10.73,30.82-4.35,46.18-30.02,65.76-14.35ZM495.7,282.96h-1.67c-3.37,0-6.09,2.73-6.09,6.09s2.73,6.09,6.09,6.09h1.67c1.87,0,3.39,1.52,3.39,3.39,0,.68-.55,1.22-1.22,1.22h-9.93c-10.79,0-19.58,8.78-19.58,19.57s8.78,19.58,19.58,19.58c2.17,0,6.62-.42,11.08-3.3.03.06.06.11.09.17.5.83,1.19,1.55,2.03,2.08,1.04.66,2.29,1.05,3.64,1.05s2.57-.38,3.6-1.02c1.75-1.09,2.9-2.96,2.9-5.07v-34.28c0-8.6-6.97-15.57-15.57-15.57ZM498.6,313.38c-1.13,6.07-3.9,13.33-10.67,13.33-4.44,0-7.98-3.94-7.31-8.5.54-3.66,3.85-6.27,7.54-6.27h9.23c.77,0,1.35.69,1.21,1.45ZM282.95,270.77l6.58-7.52c2.98-3.4,8.52-2.36,10.05,1.89h0c1.13,3.12-.52,6.56-3.66,7.64l-9.45,3.24c-3.17,1.09-5.74-2.73-3.53-5.25Z"/></svg>
+    <h2 id="introT">Mellora na rede de saneamento de Marín · contorno do río Lameira</h2>
+    <form id="login" autocomplete="on" onsubmit="return false"><label>Usuario<input id="lgU" name="username" autocomplete="username" required></label><label>Contraseña<input id="lgP" name="password" type="password" autocomplete="current-password" required></label><p id="lgE" role="alert" hidden></p><button id="lgGo" type="submit">Entrar</button></form>
+    <div class="mcard">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <defs>
+          <linearGradient id="thBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#352a74"/><stop offset="1" stop-color="#1b1045"/></linearGradient>
+          <radialGradient id="thGlow" cx=".5" cy=".42" r=".55"><stop offset="0" stop-color="#47bab6" stop-opacity=".28"/><stop offset="1" stop-color="#47bab6" stop-opacity="0"/></radialGradient>
+          <linearGradient id="wl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c7cdd8"/><stop offset="1" stop-color="#9ea5b6"/></linearGradient>
+          <linearGradient id="wr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe3ea"/><stop offset="1" stop-color="#b6bccb"/></linearGradient>
+          <linearGradient id="fr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b3b9c8"/><stop offset="1" stop-color="#959cad"/></linearGradient>
+          <linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfd4de"/><stop offset="1" stop-color="#aeb5c4"/></linearGradient>
+          <linearGradient id="pl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7fdcd8"/><stop offset=".5" stop-color="#47bab6"/><stop offset="1" stop-color="#2a9a96"/></linearGradient>
+          <clipPath id="thClip"><rect x="1" y="1" width="62" height="62" rx="14"/></clipPath>
+        </defs>
+        <g clip-path="url(#thClip)"><rect width="64" height="64" fill="url(#thBg)"/><rect width="64" height="64" fill="url(#thGlow)"/>
+        <g transform="translate(0 -5.6)" stroke="#1e114b" stroke-width=".35" stroke-linejoin="round"><ellipse cx="32" cy="50.5" rx="21" ry="5.2" fill="#0d0826" opacity=".45"/><path d="M32.00 39.00 L15.72 48.40 L15.72 24.90 L32.00 15.50 Z" fill="url(#wl)"/><path d="M32.00 39.00 L48.28 48.40 L48.28 24.90 L32.00 15.50 Z" fill="url(#wr)"/><path d="M32.00 39.00 L48.28 48.40 L32.00 57.80 L15.72 48.40 Z" fill="#8a90a3"/><path d="M32.00 38.34 L47.47 47.27 L32.00 56.20 L16.53 47.27 Z" fill="#47bab6" opacity=".55"/><path d="M34.93 35.71 L45.03 41.54 L45.03 27.44 L34.93 21.61 Z" fill="url(#pl)"/><ellipse cx="21.99" cy="27.58" rx="3.1" ry="3.8" fill="#dfe3ea"/><ellipse cx="21.99" cy="27.58" rx="2.2" ry="2.8" fill="#1e114b"/><path d="M22.99 27.08 C28.99 23.58 33.41 25.52 39.41 30.02" fill="none" stroke="#e6fffd" stroke-width="2.6" stroke-linecap="round"/><circle cx="36.81" cy="27.82" r="0.8" fill="#e6fffd"/><circle cx="41.81" cy="27.22" r="0.7" fill="#e6fffd"/><circle cx="42.61" cy="30.62" r="0.6" fill="#e6fffd"/><circle cx="38.21" cy="31.82" r="0.55" fill="#e6fffd"/><circle cx="40.21" cy="26.02" r="0.5" fill="#e6fffd"/><path d="M48.28 48.40 L32.00 57.80 L32.00 49.81 L48.28 40.41 Z" fill="url(#fr)"/><path d="M15.72 48.40 L32.00 57.80 L32.00 49.81 L15.72 40.41 Z" fill="url(#fl)"/><path d="M52.19 48.40 L32.00 60.06 L32.00 62.69 L52.19 51.03 Z" fill="#7e869a"/><path d="M11.81 48.40 L32.00 60.06 L32.00 62.69 L11.81 51.03 Z" fill="#9aa1b3"/><path d="M52.19 48.40 L32.00 60.06 L32.00 52.07 L52.19 40.41 Z" fill="#9aa1b3"/><path d="M11.81 48.40 L32.00 60.06 L32.00 52.07 L11.81 40.41 Z" fill="#b8bfcd"/><path d="M48.28 40.41 L32.00 49.81 L32.00 52.07 L52.19 40.41 Z" fill="#f1f3f7"/><path d="M15.72 40.41 L32.00 49.81 L32.00 52.07 L11.81 40.41 Z" fill="#f1f3f7"/><path d="M32.00 15.50 L48.28 24.90 L52.19 24.90 L32.00 13.24 Z" fill="#f1f3f7"/><path d="M32.00 15.50 L15.72 24.90 L11.81 24.90 L32.00 13.24 Z" fill="#f1f3f7"/><path d="M48.28 40.41 L48.28 24.90 L52.19 24.90 L52.19 40.41 Z" fill="#cfd4de"/><path d="M15.72 40.41 L15.72 24.90 L11.81 24.90 L11.81 40.41 Z" fill="#dde1e8"/><path d="M41.28 51.69 l8 4" stroke="#1e114b" stroke-width="4.6" stroke-linecap="round"/><path d="M41.28 51.69 l8 4" stroke="#47bab6" stroke-width="2.4" stroke-linecap="round"/></g></g>
+      </svg>
+      <div><b>Solución de reemplazo para bajante escalonada en PO-551</b></div>
+      <button id="bLoad" class="bLoadM" data-model="camaras">Cargar este modelo</button>
+    </div>
+    <div class="mcard" id="cardBombeo" hidden>   <!-- modelo «Bombeo Lameira» oculto por ahora (datos y código se conservan) -->
+      <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="thBg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#352a74"/><stop offset="1" stop-color="#1b1045"/></linearGradient>
+        <radialGradient id="thGl2" cx=".45" cy=".45" r=".6"><stop offset="0" stop-color="#47bab6" stop-opacity=".3"/><stop offset="1" stop-color="#47bab6" stop-opacity="0"/></radialGradient>
+        <linearGradient id="thW2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9ea5b6"/><stop offset=".5" stop-color="#dfe3ea"/><stop offset="1" stop-color="#a9b0c0"/></linearGradient>
+        <clipPath id="thClip2"><rect x="1" y="1" width="62" height="62" rx="14"/></clipPath></defs>
+        <g clip-path="url(#thClip2)"><rect width="64" height="64" fill="url(#thBg2)"/><rect width="64" height="64" fill="url(#thGl2)"/>
+        <g stroke="#1e114b" stroke-width=".35" stroke-linejoin="round">
+        <ellipse cx="32" cy="53" rx="23" ry="4.5" fill="#0d0826" opacity=".45" stroke="none"/>
+        <path d="M10 22 v22 a10 4 0 0 0 20 0 v-22" fill="url(#thW2)"/><ellipse cx="20" cy="22" rx="10" ry="4" fill="#f1f3f7"/><ellipse cx="20" cy="22" rx="7.6" ry="2.9" fill="#2a2160"/>
+        <path d="M16 23.5 v14 M23.5 23.5 v14" stroke="#b7c9d6" stroke-width="1.8" stroke-linecap="round"/>
+        <rect x="13.3" y="36.5" width="5.4" height="6.5" rx="1.6" fill="#e8a33a"/><rect x="20.8" y="36.5" width="5.4" height="6.5" rx="1.6" fill="#e8a33a"/>
+        <path d="M33 30 l10 -4 l12 4 v9 l-12 5 l-10 -4 z" fill="#c9ced8"/><path d="M33 30 l10 -4 l12 4 l-12 5 z" fill="#6b8f3a"/>
+        <path d="M33 30 v9 l10 5 v-9 z" fill="#aeb5c4"/>
+        <path d="M28 25.5 c4 0 6 3 8 3.5 s8 0 18 -4" fill="none" stroke="#e6fffd" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="43" cy="28.5" r="1.6" fill="#47bab6" stroke="none"/></g></g></svg>
+      <div><b>Bombeo Lameira e impulsión</b></div>
+      <button class="bLoadM" data-model="bombeo">Cargar este modelo</button>
+    </div>
+  </div>
+</div>
+<div class="app">
+  <div id="view">
+    <div id="load">Cargando modelo…</div>
+    <div class="hud"><svg class="brand" viewBox="80 252 440 92" role="img" aria-label="Brétema"><path fill="#fff" d="M280.25,318.76l29.06-9.97c4.83-1.66,7.1-7.19,4.83-11.77-.53-1.06-1.02-1.95-1.41-2.49-6.92-9.55-19.03-14.03-30.16-10.22-13.83,4.75-20.98,20.54-15.94,35.21,5.04,14.69,20.37,22.76,34.2,18.01,7.64-2.62,13.23-8.6,15.87-15.91,1.67-4.62-2.84-9.1-7.48-7.51h0c-1.76.6-3.1,2-3.76,3.75-1.47,3.92-4.45,7.07-8.47,8.46-6.31,2.17-13.24-.69-17.1-6.54-.24-.37-.06-.88.36-1.02ZM277.48,305.48c1.22-4.59,4.41-8.4,8.95-9.95,4.54-1.56,9.39-.52,13.17,2.36.44.34.33,1.03-.2,1.21l-21.02,7.21c-.52.18-1.04-.3-.9-.84ZM357.34,318.76l29.06-9.97c4.83-1.66,7.1-7.19,4.83-11.77-.53-1.06-1.02-1.95-1.41-2.49-6.92-9.55-19.03-14.03-30.16-10.22-13.83,4.75-20.98,20.54-15.94,35.21,5.04,14.69,20.37,22.76,34.2,18.01,7.64-2.62,13.23-8.6,15.87-15.91,1.67-4.62-2.84-9.1-7.48-7.51h0c-1.76.6-3.1,2-3.76,3.75-1.47,3.92-4.45,7.07-8.47,8.46-6.31,2.17-13.24-.69-17.1-6.54-.24-.37-.06-.88.36-1.02ZM354.57,305.48c1.22-4.59,4.41-8.4,8.95-9.95,4.54-1.56,9.39-.52,13.17,2.36.44.34.33,1.03-.2,1.21l-21.02,7.21c-.52.18-1.04-.3-.9-.84ZM262,295.81h-3.84c-3.23,0-5.85,2.62-5.85,5.85v31.4c0,3.23-2.62,5.85-5.85,5.85s-5.85-2.62-5.85-5.85v-33.06c0-8.86,7.18-16.04,16.04-16.04h5.34c3.23,0,5.85,2.62,5.85,5.85v.16c0,3.23-2.62,5.85-5.85,5.85ZM342.36,290.82c0,3.13-2.54,5.67-5.67,5.67-1.36,0-2.46,1.1-2.46,2.46v33.77c0,3.42-2.77,6.19-6.19,6.19s-6.19-2.77-6.19-6.19v-57.81c0-3.42,2.77-6.19,6.19-6.19s6.19,2.77,6.19,6.19v6.75c0,1.36,1.1,2.46,2.46,2.46,3.13,0,5.67,2.54,5.67,5.67v1.03ZM463.58,302.24v30.53c0,3.39-2.75,6.13-6.13,6.13h0c-3.39,0-6.13-2.75-6.13-6.13v-30.3c0-3.52-2.49-6.66-5.96-7.17-4.34-.64-8.09,2.72-8.09,6.95v30.53c0,3.39-2.75,6.13-6.13,6.13s-6.13-2.75-6.13-6.13v-30.3c0-3.52-2.49-6.66-5.96-7.17-4.34-.64-8.08,2.73-8.08,6.95v30.53c0,3.39-2.75,6.13-6.13,6.13h0c-3.39,0-6.13-2.75-6.13-6.13v-30.14c0-9.73,7.06-18.25,16.71-19.51,4.95-.65,9.58.6,13.31,3.11,1.46.98,3.39,1,4.84.02,3.07-2.08,6.77-3.3,10.75-3.3,10.64,0,19.29,8.65,19.3,19.29ZM220.03,284.74c-3.1-1.36-6.71.05-8.07,3.15-1.36,3.1.05,6.71,3.15,8.07,5.67,2.49,9.34,8.27,9.34,14.73,0,8.8-6.8,15.95-15.16,15.95s-15.16-7.16-15.16-15.95v-4.24c0-.51.27-10.52,9.01-15.55,8.29-4.77,12.61-12.63,11.26-20.52-1.16-6.78-6.33-11.83-13.49-13.16-7.06-1.31-13.25-.73-13.51-.71-3.14.31-5.53,2.95-5.53,6.1v48.08c0,15.55,12.3,28.21,27.42,28.21s27.42-12.65,27.42-28.21c0-11.32-6.54-21.51-16.67-25.96ZM194.12,268.72c1.39.09,2.94.26,4.55.56,2.07.38,3.36,1.51,3.65,3.17.34,2.02-.83,5.28-5.29,7.84-1.04.6-2.01,1.23-2.91,1.9v-13.47ZM88,316.69c-1.86-3.54-3.23-7.35-3.99-11.38,11,2.17,22-8.77,33-17.76,14.43-12.61,28.86-21.8,43.28-10.36,2.96,5.13,4.85,10.94,5.34,17.11.54,6.78-.58,13.25-2.99,19.07-15.21-19.18-30.43-14.36-45.64-5.75-9.67,4.93-19.34,11.37-29.01,9.08ZM92.24,272.02c8.21-10.31,21.23-16.63,35.64-15.48,13.1,1.04,24.54,8.39,31.33,18.93-17.81-17.09-35.9,4.23-66.97-3.46ZM162.51,313.69c-6.68,15.77-22.88,26.56-41.35,25.08-9.34-.74-17.83-4.71-24.41-10.73,30.82-4.35,46.18-30.02,65.76-14.35ZM495.7,282.96h-1.67c-3.37,0-6.09,2.73-6.09,6.09s2.73,6.09,6.09,6.09h1.67c1.87,0,3.39,1.52,3.39,3.39,0,.68-.55,1.22-1.22,1.22h-9.93c-10.79,0-19.58,8.78-19.58,19.57s8.78,19.58,19.58,19.58c2.17,0,6.62-.42,11.08-3.3.03.06.06.11.09.17.5.83,1.19,1.55,2.03,2.08,1.04.66,2.29,1.05,3.64,1.05s2.57-.38,3.6-1.02c1.75-1.09,2.9-2.96,2.9-5.07v-34.28c0-8.6-6.97-15.57-15.57-15.57ZM498.6,313.38c-1.13,6.07-3.9,13.33-10.67,13.33-4.44,0-7.98-3.94-7.31-8.5.54-3.66,3.85-6.27,7.54-6.27h9.23c.77,0,1.35.69,1.21,1.45ZM282.95,270.77l6.58-7.52c2.98-3.4,8.52-2.36,10.05,1.89h0c1.13,3.12-.52,6.56-3.66,7.64l-9.45,3.24c-3.17,1.09-5.74-2.73-3.53-5.25Z"/></svg><h1>Solución de reemplazo para bajante escalonada en PO-551</h1></div>
+    <div id="help">
+      <button id="bHelp" aria-expanded="true" aria-controls="helpList">Controles <span aria-hidden="true">▾</span></button>
+      <ul id="helpList">
+        <li class="tch"><kbd>Un dedo</kbd><span>Girar la vista</span></li>
+        <li class="tch"><kbd>Pellizcar</kbd><span>Acercar y alejar</span></li>
+        <li class="tch"><kbd>Dos dedos</kbd><span>Desplazar la vista</span></li>
+        <li class="tch"><kbd>Tocar</kbd><span>Seleccionar un elemento</span></li>
+        <li class="tch"><kbd>Mantener</kbd><span>Añadir o quitar de la selección</span></li>
+        <li class="tch"><kbd>Doble toque</kbd><span>Encuadrar lo seleccionado</span></li>
+        <li class="msk"><kbd>Arrastrar</kbd><span>Girar la vista</span></li>
+        <li class="msk"><kbd>Rueda</kbd><span>Acercar y alejar</span></li>
+        <li class="msk"><kbd>Clic dcho. + arrastrar</kbd><span>Desplazar la vista (o Mayús + arrastrar)</span></li>
+        <li class="msk"><kbd>Clic</kbd><span>Seleccionar un elemento</span></li>
+        <li class="msk"><kbd>Ctrl + clic</kbd><span>Añadir o quitar de la selección</span></li>
+        <li class="msk onlyc"><kbd>Alt + clic</kbd><span>Elegir el hormigón a través de las barras</span></li>
+        <li class="msk"><kbd>H · I · A</kbd><span>Ocultar · aislar · mostrar todo</span></li>
+        <li class="msk"><kbd>F · Esc</kbd><span>Encuadrar · deseleccionar</span></li>
+        <li class="msk"><kbd>E · Inicio</kbd><span>Entorno · vista principal</span></li>
+        <li class="msk onlyc"><kbd>W</kbd><span>Animar el flujo de agua</span></li>
+      </ul>
+    </div>
+    <button id="bTour" title="Recorrido animado por la instalación, de aguas arriba a aguas abajo">▶ Iniciar visita guiada</button>
+    <section id="tour" hidden aria-live="polite" aria-labelledby="tourT">
+      <div class="thead"><div class="tstep" id="tourN"></div>
+        <span class="thbtns"><button id="tIdx" class="tvoice" aria-expanded="false" aria-controls="tourIdx" title="Índice de la visita" aria-label="Índice de la visita">Índice ▾</button>
+        <button id="tVoice" class="tvoice" aria-pressed="true" title="Activar o silenciar la voz en off (V)"><span aria-hidden="true">🔊</span> Voz</button></span></div>
+      <ol id="tourIdx" class="tidx" hidden></ol>
+      <div class="tdots" id="tourDots" role="navigation" aria-label="Pasos de la visita"></div>
+      <h2 id="tourT"></h2>
+      <p id="tourX"></p>
+      <div id="tourTab"></div>
+      <div class="tbar"><span id="tourBar"></span></div>
+      <div class="tctl">
+        <button id="tPrev" title="Paso anterior (←)">◀<span class="tx"> Atrás</span></button>
+        <button id="tPause" title="Pausar o reanudar el avance automático (espacio)">❚❚<span class="tx"> Pausa</span></button>
+        <button id="tNext" class="pri" title="Continuar al paso siguiente (→)"><span class="tx">Continuar </span>▶</button>
+        <button id="tExit" title="Salir de la visita (Esc)">✕<span class="tx"> Salir</span></button>
+      </div>
+    </section>
+    <div id="rcol">
+    <div id="quick" role="group" aria-label="Encuadre y transparencias">
+      <div class="qrow"><span class="ql">Encuadre</span><div class="qseg" id="cams"><button data-k="all" class="on">Todo</button><button data-k="C1">C1</button><button data-k="C2">C2</button><button data-k="C3">C3</button></div></div>
+      <div class="qrow"><span class="ql">Vista</span><div class="qseg"><button data-v="iso">3D</button><button data-v="top">Planta</button><button data-v="front">Alzado</button></div></div>
+      <div class="qrow"><label class="ql" for="op">Modelo</label><input type="range" id="op" min="0" max="100" value="78" aria-describedby="opv"><span class="val" id="opv">78 %</span></div>
+      <div class="qrow"><label class="ql" for="top">Entorno</label><input type="range" id="top" min="0" max="100" value="0" aria-describedby="topv"><span class="val" id="topv">0 %</span></div>
+      <div class="qcap">Transparencia</div>
+    </div>
+    <div id="layCard">
+      <details id="layBox" class="fold lcard" open><summary><span class="t">Capas</span><span class="imp" id="layCount"></span></summary>
+          <div id="layers"></div>
+      </details>
+    </div>
+    </div>
+    <div id="cfg" role="dialog" aria-label="Configuración" hidden>
+      <div class="cfgh"><b>Configuración</b><button id="cfgX" aria-label="Cerrar">✕</button></div>
+      <h3 id="vozH">Voz de la visita guiada</h3>
+      <select id="voiceSel" aria-labelledby="vozH"></select>
+      <div class="vrow"><label for="vRate">Velocidad</label><input type="range" id="vRate" min="80" max="115" value="95"><button id="vTest" type="button">▶ Probar</button></div>
+      <p class="help" id="vHint" hidden>Tu navegador no ofrece voces naturales. En Edge (Windows) aparecen voces «Natural»; en iPhone o Mac, descarga una voz «Mejorada» o «Premium» en Ajustes › Accesibilidad › Contenido leído › Voces.</p>
+    </div>
+    <div id="ctx" role="toolbar" aria-label="Acciones sobre lo seleccionado" hidden>
+      <div id="envGrp" class="tgrp" hidden>
+        <span class="tlbl" id="envLbl">Entorno</span>
+        <button id="eHide" class="tb" title="Ocultar el entorno (E)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 6.2A10 10 0 0 1 12 6c5 0 9 6 9 6a17 17 0 0 1-3.2 3.7M6.6 7.6C4 9.4 3 12 3 12s4 6 9 6a9 9 0 0 0 4.2-1"/></svg><span>Ocultar entorno</span></button>
+        <button id="eTr" class="tb" title="Hacer el entorno semitransparente"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4v16"/></svg><span>Transparentar</span></button>
+        <button id="eClr" class="tb tbi" title="Cerrar (Esc)" aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      </div>
+    </div>
+    <div class="tools" role="toolbar" aria-label="Herramientas de vista y selección">
+      <button id="bHome" class="tb" title="Volver a la vista principal: todo el modelo desde el noroeste (Inicio)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h5v-6h4v6h5V10"/></svg><span>Vista principal</span></button>
+      <button id="bCfg" class="tb tbi" title="Configuración" aria-label="Configuración" aria-expanded="false" aria-controls="cfg"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+      <span class="tsep" aria-hidden="true"></span>
+      <div id="selGrp" class="tgrp" hidden>
+        <span class="tlbl" id="selLbl">Selección</span>
+        <button id="bFit" class="tb" title="Encuadrar la selección (F)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5M9 9h6v6H9z"/></svg><span>Encuadrar</span></button>
+        <button id="bIso" class="tb" title="Ver solo la selección (I)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg><span>Aislar</span></button>
+        <button id="bHide" class="tb" title="Ocultar la selección (H)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 6.2A10 10 0 0 1 12 6c5 0 9 6 9 6a17 17 0 0 1-3.2 3.7M6.6 7.7C4.3 9.3 3 12 3 12s4 6 9 6c1.5 0 2.9-.4 4.1-1"/></svg><span>Ocultar</span></button>
+        <button id="bClr" class="tb tbi" title="Quitar la selección (Esc)" aria-label="Quitar la selección"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      </div>
+      <span id="selHint" class="tlbl hint">Pulsa un elemento para seleccionarlo</span>
+      <button id="bShow" class="tb warn" title="Volver a mostrar los elementos ocultos (A)" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg><span id="bShowT">Mostrar ocultos</span></button>
+    </div>
+    <button id="bEnv" class="swb on" role="switch" aria-checked="true" title="Mostrar u ocultar terreno, topografía, árboles y mar (tecla E)">
+      <span class="sw2" aria-hidden="true"><span></span></span><span class="lbl"><b>Entorno</b><small id="envTxt">visible · pulsa para ocultar</small></span>
+    </button>
+    <button id="bFlow" class="swb" role="switch" aria-checked="false" title="Animar el recorrido del agua por la obra (tecla W)">
+      <span class="sw2" aria-hidden="true"><span></span></span><span class="lbl"><b>Flujo agua</b><small id="flowTxt">pulsa para animar</small></span>
+    </button>
+    <div id="tilt" aria-hidden="true"></div>
+    <div id="compass" title="Brújula: pulsa N, E, S u O para mirar desde ese lado, Z para la planta; en el resto, vista desde el noroeste.">
+      <svg viewBox="-54 -54 108 108" aria-label="Brújula">
+        <path id="cRing" fill="none" stroke="#8a82b8" stroke-width="1.5"/>
+        <line id="cUp" x1="0" y1="0" stroke="#2a9a96" stroke-width="2"/>
+        <text id="cUpT" fill="#2a9a96" font-size="10" text-anchor="middle" dominant-baseline="middle">Z</text>
+        <path id="cNeedle" fill="#ea5168"/><path id="cTail" fill="#b9b3d6"/>
+        <text id="cN" fill="#ea5168" font-size="13" font-weight="600" text-anchor="middle" dominant-baseline="middle">N</text>
+        <text id="cE" fill="#1e114b" font-size="11" text-anchor="middle" dominant-baseline="middle">E</text>
+        <text id="cS" fill="#1e114b" font-size="11" text-anchor="middle" dominant-baseline="middle">S</text>
+        <text id="cO" fill="#1e114b" font-size="11" text-anchor="middle" dominant-baseline="middle">O</text>
+        <g id="cHits"><circle data-cv="n" r="10"/><circle data-cv="e" r="10"/><circle data-cv="s" r="10"/><circle data-cv="o" r="10"/><circle data-cv="top" r="10"/></g>
+      </svg>
+    </div>
+  </div>
+  <aside id="side">
+    <div id="sheetHead"><span class="grab" aria-hidden="true"></span><b id="sheetT">Vista</b><button id="sheetX" aria-label="Cerrar el panel">✕</button></div>
+    <div class="tabs"><button class="on" data-tab="pp" id="tabProps">Propiedades</button><button data-tab="pm">Mediciones y presupuesto</button></div>
+    <div class="pane" id="pv">
+
+      <div id="cutBox" hidden>
+      <h2>Corte</h2>
+      <select id="cut"><option value="none">Sin corte</option><option value="z">Horizontal (cota)</option><option value="x">Vertical, eje del flujo de la cámara</option><option value="y">Vertical, transversal a la cámara</option></select>
+      <div style="margin-top:8px"><input type="range" id="cutv" min="0" max="1000" value="500" disabled><div class="val" id="cutl">—</div></div>
+      <p class="help">El corte se aplica a la cámara encuadrada (o a la C1 en «Todo»). Cotas absolutas. Modelo georreferenciado: coordenadas UTM ETRS89 huso 29 menos (523 700, 4 693 300).</p>
+      </div>
+    </div>
+    <div class="pane" id="pm">
+      <p class="help" style="margin-top:0">Pulsa una línea para seleccionar en el modelo los elementos que mide. <span id="pmSrc">Datos de presupuesto_camaras_revI.xlsx</span> (PEM, sin GG/BI ni IVA).</p>
+      <div class="tlev"><span>Desplegar hasta</span><div class="seg" id="tlev" role="group" aria-label="Nivel de despliegue"><button data-lv="0">Capítulos</button><button data-lv="1">Partidas</button><button data-lv="2">Descompuesto</button><button data-lv="3">Todo</button></div></div>
+      <div id="tree"></div>
+      <div class="pem"><span>PEM</span><span class="num" id="pem"></span></div>
+    </div>
+    <div class="pane on" id="pp">
+      <div id="card" aria-live="polite"></div>
+    </div>
+  </aside>
+</div>
+<nav id="mnav" aria-label="Paneles">
+  <button data-sh="pv" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5M3 17.5l9 5 9-5"/></svg>Vista</button>
+  <button data-sh="pp" aria-pressed="false" id="navProps"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>Propiedades</button>
+  <button data-sh="pm" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18H6zM9 7h6M9 11h6M9 15h3"/></svg>Presupuesto</button>
+  <button class="tourb" id="navTour"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg>Visita</button>
+</nav>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+{
+const $ = (id) => document.getElementById(id);
+const view = $('view'), card = $('card');
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const nf = (v, d = 2) => v == null ? '' : Number(v).toLocaleString('es-ES', { minimumFractionDigits: d, maximumFractionDigits: d, useGrouping: 'always' });
+const eur = (v) => nf(v, 2) + ' €';
+const T = (p) => new THREE.Vector3(p[0], p[2], -p[1]);           // IFC (Z arriba) -> three (Y arriba)
+const LAYERS = [
+  ['horm', 'Hormigón (muros y solera)', '#9aa3ad', 1], ['losa', 'Losa de cubierta', '#b7bec6', 1], ['limp', 'Hormigón de limpieza', '#c9bf9c', 1],
+  ['exc', 'Excavación: pozos y zanjas', '#c08a4f', 0],
+  ['mallas', 'Mallas y verticales', '#b884e0', 1], ['cercos', 'Cercos horizontales', '#d3a6f2', 1], ['esperas', 'Esperas', '#3d7cff', 1],
+  ['refuerzos', 'Refuerzos de huecos', '#ff9f40', 1], ['diag', 'Diagonales Ø16 / Ø12', '#e05ad6', 1],
+  ['chapa', 'Chapa inox', '#38d6f0', 1], ['tapa', 'Marco y tapa', '#4a5058', 1], ['pates', 'Pates', '#f0a030', 1], ['tubos', 'Tubos DN500', '#5ad45a', 1],
+  ['inicio', 'Arqueta de inicio', '#8f969e', 1], ['pead', 'Perforación dirigida PEAD DN500', '#26292d', 1], ['terreno', 'Terreno', '#7f9a6a', 1], ['topo', 'Topografía (líneas)', '#2a2f36', 1],
+  ['arboles', 'Árboles', '#3f7a3a', 1]];
+const MODELS = { camaras: 'visor.json', bombeo: 'bombeo.json' };
+let MODEL = 'camaras';
+LAYERS.forEach(l => { if (!l[4]) l[4] = ['terreno', 'topo', 'arboles', 'exc'].includes(l[0]) ? 'cb' : 'c'; });
+LAYERS.push(['pozo', 'Pozo de bombeo existente', '#9aa3ad', 1, 'b'], ['arq', 'Arquetas de válvulas y caudalímetro', '#b7bec6', 1, 'b'],
+  ['cim', 'Cimentación, limpieza y dren', '#c9bf9c', 1, 'b'], ['btapa', 'Tapas, tramex y pórtico', '#6b7580', 1, 'b'],
+  ['bombas', 'Bombas sumergibles', '#e8a33a', 1, 'b'], ['cald', 'Calderería inox', '#b7c9d6', 1, 'b'], ['valv', 'Valvulería y caudalímetro', '#2f6fb3', 1, 'b'],
+  ['elec', 'Cuadros, instrumentación e instalaciones', '#ff9f40', 1, 'b'], ['imp', 'Impulsión PE Ø355', '#2b2f36', 1, 'b'],
+  ['red', 'Red de saneamiento existente', '#9aa19a', 1, 'b'], ['edificios', 'Edificios', '#e6d4bd', 1, 'b']);
+const inModel = l => (l[4] || 'c').includes(MODEL === 'bombeo' ? 'b' : 'c');
+const ENV = ['terreno', 'topo', 'arboles', 'edificios'];
+const EQ = ['bombas', 'cald', 'valv', 'elec'];
+const grp = (m) => /^E/.test(m) ? 'esperas' : /^M[34]/.test(m) ? 'cercos' : /D$/.test(m) ? 'diag' : /^R/.test(m) ? 'refuerzos' : 'mallas';
+const COL = Object.fromEntries(LAYERS.map(l => [l[0], l[2]]));
+const CONC = ['horm', 'losa', 'limp', 'exc', 'pozo', 'arq', 'cim'];
+const SEL = new THREE.Color('#ffd23f');
+
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true }); renderer.setClearColor(0x000000, 0);
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.localClippingEnabled = true;
+view.prepend(renderer.domElement);
+const scene = new THREE.Scene(); scene.fog = new THREE.Fog('#16233a', 140, 320);
+const cam = new THREE.PerspectiveCamera(40, 1, 0.05, 500);
+const ctl = new THREE.OrbitControls(cam, renderer.domElement); ctl.enableDamping = true;
+scene.add(new THREE.HemisphereLight(0xffffff, 0x404850, 0.9));
+const dl = new THREE.DirectionalLight(0xffffff, 0.6); dl.position.set(20, 40, 10); scene.add(dl);
+const clip = new THREE.Plane(new THREE.Vector3(0, -1, 0), 0); const clips = [];
+const groups = {}; LAYERS.forEach(l => { groups[l[0]] = new THREE.Group(); groups[l[0]].visible = !!l[3]; scene.add(groups[l[0]]); });
+const selGroup = new THREE.Group(); scene.add(selGroup);
+let D, O = [], byLink = {}, opacity = 0.22;
+const sel = new Set(), hidden = new Set();
+
+function resize() { const w = view.clientWidth, h = view.clientHeight; renderer.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); }
+new ResizeObserver(resize).observe(view);
+
+/* ---------- construcción del modelo ---------- */
+function addSolid(o, i) {
+  const sh = new THREE.Shape(o.outer.map(p => new THREE.Vector2(p[0], p[1])));
+  o.holes.forEach(h => sh.holes.push(new THREE.Path(h.map(p => new THREE.Vector2(p[0], p[1])))));
+  const g = new THREE.ExtrudeGeometry(sh, { depth: o.d, bevelEnabled: false, curveSegments: 24 });
+  const m = new THREE.Matrix4().makeBasis(T(o.u), T(o.v), T(o.n)); m.setPosition(T(o.o)); g.applyMatrix4(m);
+  const lay = o.lay || (o.env ? 'inicio' : o.cat === 'logo' ? 'tapa' : o.cat), conc = o.conc != null ? o.conc : CONC.includes(lay);
+  const mat = new THREE.MeshStandardMaterial({ color: o.col || (o.cat === 'logo' ? '#aeb5bd' : o.cat === 'tapa' ? COL.tapa : COL[lay]), metalness: o.metal != null ? o.metal : o.cat === 'tapa' || o.cat === 'logo' ? .5 : 0, transparent: conc, opacity: conc ? (o.cat === 'exc' ? .28 : opacity) : 1,
+    depthWrite: !conc, side: THREE.DoubleSide, roughness: .8, clippingPlanes: clips });
+  const mesh = new THREE.Mesh(g, mat); mesh.userData.i = i;
+  const edges = new THREE.LineSegments(new THREE.EdgesGeometry(g, 25), new THREE.LineBasicMaterial({ color: conc ? 0xf2e64b : 0x0b0f14, transparent: true, opacity: conc ? .55 : .5, clippingPlanes: clips }));
+  edges.raycast = () => {};
+  const node = new THREE.Group(); node.add(mesh, edges); groups[lay].add(node);
+  o.lay = lay; o.conc = conc; o.node = node; o.pick = mesh; o.base = mat.color.clone();
+}
+// armaduras y pates: opacos hasta el 80 % de transparencia y se desvanecen del todo entre el 80 y el 100 %
+const barA = () => { const t = 1 - opacity; return t < .8 ? 1 : Math.max(0, (1 - t) / .2); };
+const barMat = {}; LAYERS.forEach(l => barMat[l[0]] = new THREE.LineBasicMaterial({ color: l[2], clippingPlanes: clips }));
+const barSel = new THREE.LineBasicMaterial({ color: SEL, clippingPlanes: clips, depthTest: false, transparent: true });
+const barGhost = new THREE.LineBasicMaterial({ color: 0x9a96b8, transparent: true, opacity: .12, depthWrite: false, clippingPlanes: clips });
+function addBar(o, i) {
+  const g = new THREE.BufferGeometry().setFromPoints(o.p.map(T));
+  o.lay = grp(o.m); const line = new THREE.Line(g, barMat[o.lay]); line.userData.i = i;
+  groups[o.lay].add(line); o.node = line; o.pick = line;
+}
+function addTube(o, i) {
+  const path = new THREE.CurvePath(); for (let j = 0; j < o.p.length - 1; j++) path.add(new THREE.LineCurve3(T(o.p[j]), T(o.p[j + 1])));
+  const pe = o.cat === 'pead', lay = o.lay || (pe ? 'pead' : 'pates'), gen = !!o.lay;
+  const mesh = new THREE.Mesh(new THREE.TubeGeometry(path, o.p.length * (pe || gen ? 2 : 3), o.r, pe ? 18 : gen ? 16 : 10, false),
+    new THREE.MeshStandardMaterial({ color: o.col || (pe ? '#26292d' : COL.pates), roughness: pe ? .45 : .6, metalness: gen ? .25 : 0, side: THREE.DoubleSide, clippingPlanes: clips }));
+  mesh.userData.i = i; groups[lay].add(mesh); o.lay = lay; o.node = mesh; o.pick = mesh; o.base = mesh.material.color.clone();
+}
+function addMesh(o, i) {
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(o.v.flatMap(p => { const q = T(p); return [q.x, q.y, q.z]; }), 3));
+  g.setIndex(o.f.flat()); g.computeVertexNormals();
+  const mat = new THREE.MeshStandardMaterial({ color: COL.exc, transparent: true, opacity: .28, depthWrite: false, side: THREE.DoubleSide, clippingPlanes: clips });
+  const mesh = new THREE.Mesh(g, mat); mesh.userData.i = i;
+  const edges = new THREE.LineSegments(new THREE.EdgesGeometry(g, 30), new THREE.LineBasicMaterial({ color: 0xe0a060, transparent: true, opacity: .6, clippingPlanes: clips })); edges.raycast = () => {};
+  const node = new THREE.Group(); node.add(mesh, edges); groups[o.lay || 'exc'].add(node);
+  o.lay = o.lay || 'exc'; o.conc = true; o.node = node; o.pick = mesh; o.base = mat.color.clone();
+}
+const ENVM = [];                                   // materiales del entorno y su opacidad base
+const envMat = (m, base) => { m.userData.base = base; m.opacity = base; m.transparent = base < 1; ENVM.push(m); return m; };
+const terrMat = new THREE.MeshStandardMaterial({ color: COL.terreno, roughness: 1, transparent: true, opacity: .8, side: THREE.DoubleSide, clippingPlanes: clips, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 });
+function flatMesh(V, F, colors) {
+  const pos = [], col = [];
+  F.forEach((f, k) => { f.forEach(ix => { const q = T(V[ix]); pos.push(q.x, q.y, q.z); if (colors) { const c = colors[k]; col.push((c >> 16 & 255) / 255, (c >> 8 & 255) / 255, (c & 255) / 255); } }); });
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+  if (colors) g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3));
+  g.computeVertexNormals(); return g;
+}
+function slab(poly, z0, z1, mat, grp, holes) {
+  const sh = new THREE.Shape(poly.map(p => new THREE.Vector2(p[0], p[1])));
+  (holes || []).forEach(h => sh.holes.push(new THREE.Path(h.map(p => new THREE.Vector2(p[0], p[1])))));
+  const g = new THREE.ExtrudeGeometry(sh, { depth: z1 - z0, bevelEnabled: false });
+  const m4 = new THREE.Matrix4().makeBasis(T([1, 0, 0]), T([0, 1, 0]), T([0, 0, 1])); m4.setPosition(T([0, 0, z0])); g.applyMatrix4(m4);
+  const m = new THREE.Mesh(g, mat); m.raycast = () => {}; groups[grp].add(m); return m;
+}
+function addTrees(list) {
+  const greens = ['#3f6b35', '#4d7a3a', '#5a8443', '#355c2e'].map(c => new THREE.Color(c)), pines = ['#2f5a36', '#28503a', '#365f33', '#2b4d2c'].map(c => new THREE.Color(c));
+  const trunkG = new THREE.CylinderGeometry(.12, .2, 1, 5); trunkG.translate(0, .5, 0);
+  const crownG = new THREE.IcosahedronGeometry(1, 0), coneG = new THREE.ConeGeometry(1, 1, 7); coneG.translate(0, .5, 0);
+  const mk = (geo, color, n) => { const im = new THREE.InstancedMesh(geo, envMat(new THREE.MeshStandardMaterial({ color, flatShading: true, roughness: .9, clippingPlanes: clips }), 1), n); im.raycast = () => {}; groups.arboles.add(im); return im; };
+  const trunks = mk(trunkG, '#5b4632', list.length), crowns = mk(crownG, '#ffffff', list.filter(t => t[5] === 0).length * 2), cones = mk(coneG, '#ffffff', list.filter(t => t[5] === 1).length);
+  const m = new THREE.Matrix4(), q = new THREE.Quaternion(), sc = new THREE.Vector3(); let it = 0, ic = 0, ip = 0;
+  list.forEach(([x, y, z, h, r, typ, ci]) => {
+    const base = T([x, y, z - .2]);
+    m.compose(base, q, sc.set(1, typ ? h * .35 : h * .62, 1)); trunks.setMatrixAt(it++, m);
+    if (typ === 0) {
+      q.setFromAxisAngle(new THREE.Vector3(0, 1, 0), x * 1.7); m.compose(base.clone().add(new THREE.Vector3(0, h * .72, 0)), q, sc.set(r, h * .26, r)); crowns.setMatrixAt(ic, m); crowns.setColorAt(ic++, greens[ci]);
+      m.compose(base.clone().add(new THREE.Vector3(r * .35, h * .52, -r * .2)), q, sc.set(r * .75, h * .17, r * .75)); crowns.setMatrixAt(ic, m); crowns.setColorAt(ic++, greens[(ci + 1) % 4]);
+      q.identity();
+    } else { m.compose(base.clone().add(new THREE.Vector3(0, h * .25, 0)), q, sc.set(r * .8, h * .8, r * .8)); cones.setMatrixAt(ip, m); cones.setColorAt(ip++, pines[ci]); }
+  });
+  [trunks, crowns, cones].forEach(im => { im.instanceMatrix.needsUpdate = true; if (im.instanceColor) im.instanceColor.needsUpdate = true; });
+}
+const envPick = [];
+function envKindFromColor(c) {          // tipo de superficie a partir del color de la cara del terreno
+  const r = c >> 16 & 255, g = c >> 8 & 255, b = c & 255;
+  if (r > 180 && g < 150 && b < 110) return 'Vía ciclista';
+  if (g > r + 8 && g > b + 8) return 'Zona verde';
+  if (r - b > 35 && g < 150) return 'Talud de tierra';
+  if (r < 110 && g < 110 && b < 115) return 'Calzada';
+  return 'Acera / pavimento';
+}
+let envMark = null, envMarkT = 0, envArrow = null;
+function showEnvHit(h) {
+  // marca visual en el punto tocado
+  if (!envMark) {
+    envMark = new THREE.Group();
+    const mm = new THREE.MeshBasicMaterial({ color: SEL, transparent: true, depthTest: false, side: THREE.DoubleSide });
+    const ring = new THREE.Mesh(new THREE.RingGeometry(.35, .55, 40), mm); ring.rotation.x = -Math.PI / 2; ring.renderOrder = 30;
+    const dot = new THREE.Mesh(new THREE.CircleGeometry(.12, 20), mm); dot.rotation.x = -Math.PI / 2; dot.renderOrder = 30;
+    const stem = new THREE.Mesh(new THREE.CylinderGeometry(.03, .03, 1.6, 8), mm); stem.position.y = .8; stem.renderOrder = 30;
+    envMark.add(ring, dot, stem); envMark.userData.mat = mm; scene.add(envMark);
+  }
+  let nrm = new THREE.Vector3(0, 1, 0);
+  if (h.face) { nrm = h.face.normal.clone().transformDirection(h.object.matrixWorld); if (nrm.dot(cam.position.clone().sub(h.point)) < 0) nrm.negate(); }
+  envMark.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), nrm);
+  envMark.position.copy(h.point).addScaledVector(nrm, .03); envMark.visible = true; envMarkT = performance.now();
+  const sc = Math.min(1.6, Math.max(.7, cam.position.distanceTo(h.point) / 30)); envMark.scale.setScalar(sc);
+  // pendiente: solo en la superficie topográfica real (no en cortes laterales ni áreas generadas)
+  const o = h.object; let slopeHTML = '';
+  if (!envArrow) {
+    envArrow = new THREE.Group();
+    const am = new THREE.MeshBasicMaterial({ color: '#ffb020', transparent: true, depthTest: false });
+    const sh = new THREE.Mesh(new THREE.CylinderGeometry(.03, .03, .8, 8), am); sh.position.y = .4; sh.renderOrder = 31;
+    const hd = new THREE.Mesh(new THREE.ConeGeometry(.1, .25, 14), am); hd.position.y = .92; hd.renderOrder = 31;
+    const cv = document.createElement('canvas'); cv.width = 256; cv.height = 96;
+    const tx = new THREE.CanvasTexture(cv), sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tx, depthTest: false, transparent: true }));
+    sp.position.y = 1.3; sp.scale.set(.9, .34, 1); sp.renderOrder = 32;
+    envArrow.add(sh, hd, sp); Object.assign(envArrow.userData, { mat: am, cv, tx, sp }); scene.add(envArrow);
+  }
+  envArrow.visible = false;
+  if (o.userData.envFc && h.face) {
+    const n = h.face.normal.clone().transformDirection(o.matrixWorld); if (n.y < 0) n.negate();
+    if (n.y > .05) {
+      const hl = Math.hypot(n.x, n.z), pct = hl / n.y * 100, deg = Math.atan(hl / n.y) * 180 / Math.PI;
+      let dirTxt = 'Horizontal';
+      if (pct >= .5) {
+        const az = (Math.atan2(n.x, -n.z) * 180 / Math.PI + 360) % 360;   // rumbo descendente (0 = N, 90 = E)
+        const R = ['N', 'NE', 'E', 'SE', 'S', 'SO', 'O', 'NO'][Math.round(az / 45) % 8];
+        dirTxt = `Hacia el ${R} · rumbo ${nf(az, 0)}°`;
+        const t = new THREE.Vector3(n.x / hl, -hl / n.y, n.z / hl).normalize();   // dirección descendente sobre la superficie
+        envArrow.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), t);
+        envArrow.position.copy(h.point).addScaledVector(n, .05); envArrow.scale.setScalar(Math.min(2.4, Math.max(1.2, cam.position.distanceTo(h.point) / 20)));
+        const { cv, tx, sp } = envArrow.userData, g = cv.getContext('2d');
+        g.clearRect(0, 0, 256, 96); g.fillStyle = 'rgba(20,24,32,.82)'; g.beginPath(); g.roundRect ? g.roundRect(8, 10, 240, 76, 18) : g.rect(8, 10, 240, 76); g.fill();
+        g.fillStyle = '#ffb020'; g.font = '600 46px system-ui,sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(nf(pct, 1) + ' %', 128, 50); tx.needsUpdate = true;
+        envArrow.visible = true;
+      }
+      slopeHTML = `<span>Pendiente máx.</span><span class="num">${nf(pct, 1)} % (${nf(deg, 1)}°)</span><span>Sentido</span><span>${dirTxt} (descendente)</span>`;
+    }
+  }
+  // ficha en Propiedades
+  const kind = o.userData.envKind || (o.userData.envFc && h.faceIndex != null ? envKindFromColor(o.userData.envFc[h.faceIndex]) : 'Terreno');
+  const X = h.point.x, Y = -h.point.z, Z = h.point.y, org = (D && D.orig) || [0, 0];
+  $('envLbl').textContent = kind; ctxShow('env', h.point);
+  card.classList.remove('enter'); void card.offsetWidth; card.classList.add('enter'); lastSelKey = 'env';
+  card.innerHTML = `<div class="ehead"><span class="lv">Entorno</span><h3>${esc(kind)}</h3><div class="sub">Punto del entorno existente</div>
+    <div class="kv"><span>X (UTM)</span><span class="num">${nf(org[0] + X, 2)}</span><span>Y (UTM)</span><span class="num">${nf(org[1] + Y, 2)}</span><span>Cota</span><span class="num">${nf(Z, 2)} m</span>${slopeHTML}
+    <span>Nota</span><span>Forma parte del entorno (topografía) y no de la obra proyectada, por eso no tiene partida en el presupuesto.</span></div></div>`;
+  if (isMob() && !document.body.classList.contains('sheet')) { const b = $('navProps'); b.classList.remove('pulse'); void b.offsetWidth; b.classList.add('pulse'); }
+  else showTab('pp');
+}
+/* ---------- menú contextual anclado al punto seleccionado ---------- */
+let ctxAnchor = null, ctxMode = null, ctxFromPick = false;
+const ctxEl = () => $('ctx');
+function ctxShow(mode, anchor) {
+  ctxMode = mode; if (anchor) ctxAnchor = anchor.clone();
+  const c = ctxEl(); if (!c.contains($('selGrp'))) c.prepend($('selGrp'));
+  $('selGrp').hidden = mode !== 'sel'; $('envGrp').hidden = mode !== 'env'; c.hidden = false; ctxTick();
+}
+function ctxHide() { ctxMode = null; ctxEl().hidden = true; }
+function selCenter() {
+  const bb = new THREE.Box3(); sel.forEach(i => { const o = O[i]; if (o && o.node) bb.expandByObject(o.node); });
+  return bb.isEmpty() ? null : bb.getCenter(new THREE.Vector3());
+}
+function ctxTick() {
+  const c = ctxEl(); if (!ctxMode) return;
+  const w = view.clientWidth, h = view.clientHeight; let x, y;
+  if (ctxAnchor) {
+    const v = ctxAnchor.clone().project(cam);
+    if (!(v.z <= 1 && v.z >= -1)) { c.style.visibility = 'hidden'; return; }
+    x = (v.x + 1) / 2 * w; y = (1 - v.y) / 2 * h;
+  } else { x = w / 2 - 120; y = 110; }               // sin punto de anclaje: arriba, centrado
+  if (!isFinite(x) || !isFinite(y)) { x = w / 2 - 120; y = 110; }
+  c.style.visibility = '';
+  const cw = c.offsetWidth || 280, right = x + 14 + cw > w - 8 && x - 14 - cw > 8;
+  c.classList.toggle('left', right);
+  y = Math.max(30, Math.min(h - 30, y)); x = Math.max(8, Math.min(w - 8, x));
+  c.style.left = x + 'px'; c.style.top = y + 'px';
+}
+$('eHide').onclick = () => { setEnv(false); ctxHide(); if (envMark) envMark.visible = false; };
+$('eTr').onclick = () => { setRange('top', Math.max(+$('top').value, 70)); };
+$('eClr').onclick = () => { ctxHide(); if (envMark) envMark.visible = false; };
+function envMarkTick(now) {
+  if (envArrow && (!envMark || !envMark.visible)) envArrow.visible = false;
+  if (!envMark || !envMark.visible) return;
+  const t = (now - envMarkT) / 1000, a = ctxMode === 'env' || t < 2.2 ? 1 : Math.max(0, 1 - (t - 2.2) / .8);
+  envMark.userData.mat.opacity = a * (.75 + .25 * Math.sin(t * 6)); envMark.children[0].scale.setScalar(1 + .15 * Math.sin(t * 6));
+  if (envArrow) envArrow.userData.mat.opacity = a;
+  if (a <= 0) envMark.visible = false;
+}
+function pickEnv(rayc) {
+  const hits = [];
+  envPick.forEach(m => { let v = m.visible, p = m.parent; while (p) { v = v && p.visible; p = p.parent; } if (v) THREE.Mesh.prototype.raycast.call(m, rayc, hits); });
+  hits.sort((a, b) => a.distance - b.distance); return hits[0] || null;
+}
+function addEnvPlanta(env) {
+  // superficies (calzada, aceras, zonas verdes…), edificios extruidos, árboles y líneas de la topografía
+  const AC = { asfalto: '#3d4045', acera: '#c9c2b4', verde: '#6a9a4c', campo: '#5f8f52', marquesina: '#c8c8cd' }, mats = {};
+  const mat = k => mats[k] || (mats[k] = envMat(new THREE.MeshStandardMaterial({ color: AC[k] || '#bbbbbb', roughness: 1, side: THREE.DoubleSide, clippingPlanes: clips, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 }), 1));
+  const KN = { asfalto: 'Calzada', acera: 'Acera / pavimento', verde: 'Zona verde', campo: 'Campo deportivo', marquesina: 'Marquesina' };
+  env.areas.forEach(a => { const sm = slab(a.p, env.z - 0.25, env.z, mat(a.k), 'terreno', a.h); sm.userData.envKind = KN[a.k] || 'Terreno'; envPick.push(sm); });
+  const e = env.ext, inner = e.map((p, k) => [p[0] + (k === 0 || k === 3 ? .06 : -.06), p[1] + (k < 2 ? .06 : -.06)]);
+  const sk = slab(e, env.zb, env.z - 0.25, envMat(new THREE.MeshStandardMaterial({ color: '#6b5640', roughness: 1, side: THREE.DoubleSide, clippingPlanes: clips }), 1), 'terreno', [inner.slice().reverse()]); sk.userData.envKind = 'Corte lateral del terreno'; envPick.push(sk);
+  const wallM = envMat(new THREE.MeshStandardMaterial({ color: '#eadfcd', roughness: .9, flatShading: true, clippingPlanes: clips }), 1);
+  const roofM = envMat(new THREE.MeshStandardMaterial({ color: '#c0623b', roughness: .85, flatShading: true, clippingPlanes: clips }), 1);
+  const canM = envMat(new THREE.MeshStandardMaterial({ color: '#d9dbe0', roughness: .6, clippingPlanes: clips }), 1);
+  env.blds.forEach(b => {
+    if (b.kind === 'marquesina') { slab(b.p, b.z + b.H - .4, b.z + b.H, canM, 'edificios'); slab(b.p.map(p => p), b.z, b.z + 0.12, canM, 'edificios'); return; }
+    const w = slab(b.p, b.z, b.z + b.H, wallM, 'edificios', b.h), r = slab(b.p, b.z + b.H, b.z + b.H + .35, roofM, 'edificios', b.h); w.userData.envKind = r.userData.envKind = 'Edificio'; envPick.push(w, r);
+  });
+  addTrees(env.trees);
+  const pos = []; env.lines.forEach(l => { for (let j = 0; j < l.p.length - 1; j++) { const a = T(l.p[j]), b = T(l.p[j + 1]); pos.push(a.x, a.y, a.z, b.x, b.y, b.z); } });
+  const lg = new THREE.BufferGeometry(); lg.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+  const ls = new THREE.LineSegments(lg, envMat(new THREE.LineBasicMaterial({ color: 0xf2efe6, clippingPlanes: clips }), .8)); ls.raycast = () => {}; groups.topo.add(ls);
+}
+function addEnv(env) {
+  if (env.kind === 'planta') return addEnvPlanta(env);
+  envMat(terrMat, 1);
+  terrMat.vertexColors = true; terrMat.flatShading = true; terrMat.color.set('#ffffff');
+  const m = new THREE.Mesh(flatMesh(env.v, env.f, env.fc), terrMat); m.raycast = () => {}; groups.terreno.add(m); m.userData.envFc = env.fc; envPick.push(m);
+  const wm = new THREE.Mesh(flatMesh(env.walls.v, env.walls.f), envMat(new THREE.MeshStandardMaterial({ color: '#6b5640', side: THREE.DoubleSide, flatShading: true, clippingPlanes: clips }), 1));
+  wm.raycast = () => {}; groups.terreno.add(wm); wm.userData.envKind = 'Corte lateral del terreno'; envPick.push(wm);
+  if (env.stairs) {   // escalera existente junto a C3 (concepto, desde la capa Muro-Escaleiras)
+    const sm = new THREE.Mesh(flatMesh(env.stairs.v, env.stairs.f), envMat(new THREE.MeshStandardMaterial({ color: '#c8c3b8', roughness: .9, side: THREE.DoubleSide, flatShading: true, clippingPlanes: clips }), 1));
+    sm.raycast = () => {}; groups.terreno.add(sm); sm.userData.envKind = 'Escalera existente'; envPick.push(sm);
+  }
+  if (env.sea) {
+    const sea = slab(env.sea.poly, env.sea.zb, env.sea.z, envMat(new THREE.MeshStandardMaterial({ color: '#2a6f86', roughness: .25, metalness: .1, clippingPlanes: clips }), .88), 'terreno'); sea.userData.envKind = 'Mar'; envPick.push(sea);
+    if (env.sea.quay) slab(env.sea.quay, env.sea.zb, env.sea.zq, new THREE.MeshStandardMaterial({ color: '#a9a49a', roughness: .9, flatShading: true, clippingPlanes: clips }), 'terreno');
+  }
+  addTrees(env.trees);
+  const pos = []; env.lines.forEach(l => { for (let j = 0; j < l.p.length - 1; j++) { const a = T(l.p[j]), b = T(l.p[j + 1]); pos.push(a.x, a.y, a.z, b.x, b.y, b.z); } });
+  const lg = new THREE.BufferGeometry(); lg.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+  const ls = new THREE.LineSegments(lg, envMat(new THREE.LineBasicMaterial({ color: 0xe8e4d8, clippingPlanes: clips }), .75)); ls.raycast = () => {}; groups.topo.add(ls);
+}
+function addPipe(o, i) {
+  const a = T(o.pts[0]), b = T(o.pts[o.pts.length - 1]), L = a.distanceTo(b);
+  const mesh = new THREE.Mesh(new THREE.CylinderGeometry(0.25, 0.25, L, 28, 1, true),
+    new THREE.MeshStandardMaterial({ color: /existente/.test(o.name) ? '#9fb59a' : COL.tubos, transparent: true, opacity: .6, side: THREE.DoubleSide, clippingPlanes: clips }));
+  mesh.position.copy(a.clone().add(b).multiplyScalar(.5));
+  mesh.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), b.clone().sub(a).normalize());
+  mesh.userData.i = i; groups.tubos.add(mesh); o.lay = 'tubos'; o.node = mesh; o.pick = mesh; o.base = mesh.material.color.clone();
+}
+function tubeFor(o) {                     // barra seleccionada: tubo de su diámetro real (x1,6 para verla)
+  const g = new THREE.Group(), r = o.d / 2000 * 1.6, mat = new THREE.MeshBasicMaterial({ color: SEL, clippingPlanes: clips });
+  for (let j = 0; j < o.p.length - 1; j++) {
+    const a = T(o.p[j]), b = T(o.p[j + 1]), L = a.distanceTo(b); if (L < 1e-4) continue;
+    const c = new THREE.Mesh(new THREE.CylinderGeometry(r, r, L, 8, 1, true), mat);
+    c.position.copy(a.clone().add(b).multiplyScalar(.5)); c.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), b.clone().sub(a).normalize()); g.add(c);
+  }
+  return g;
+}
+
+/* ---------- selección, ocultar, aislar ---------- */
+const layerOn = (o) => groups[o.lay].visible;
+function paint() {
+  selGroup.traverse(x => x.geometry && x.geometry.dispose()); selGroup.clear();
+  const ghost = typeof tourI !== 'undefined' && tourI >= 0 && sel.size > 0;      // en la visita: todo semitransparente salvo lo resaltado
+  O.forEach((o, i) => {
+    const s = sel.has(i), g = ghost && !s;
+    o.node.visible = !hidden.has(i);
+    if (o.type === 'bar') { o.node.material = s ? barSel : g ? barGhost : barMat[o.lay]; if (s && !hidden.has(i)) { const t = tubeFor(o); t.visible = layerOn(o); t.userData.lay = o.lay; selGroup.add(t); } }
+    else {
+      const m = o.pick.material;
+      if (o.op0 === undefined) { o.op0 = m.opacity; o.tr0 = m.transparent; o.dw0 = m.depthWrite; }
+      m.color.copy(s ? SEL : o.base);
+      // obra civil (hormigón, colectores, PEAD, arqueta de inicio, tapas y chapas) sigue el control de transparencia; armaduras y pates, no
+      const civ = !o.conc && (o.type === 'pipe' || o.cat === 'pead' || o.env || ['tapa', 'logo', 'chapa', 'pate'].includes(o.cat) || ['btapa', 'imp', 'red'].includes(o.lay) || EQ.includes(o.lay));
+      const lim = o.cat === 'pate' || EQ.includes(o.lay) ? barA() : opacity;
+      let op = o.conc ? (s ? Math.max(.55, opacity) : (o.cat === 'exc' ? .28 : opacity)) : civ ? (s ? Math.max(.55, Math.min(o.op0, lim)) : Math.min(o.op0, lim)) : o.op0,
+          tr = o.conc ? true : civ ? (op < .999 || o.tr0) : o.tr0;
+      if (g) { op = Math.min(op, o.conc ? .07 : .14); tr = true; }
+      if (m.transparent !== tr) { m.transparent = tr; m.needsUpdate = true; }
+      m.opacity = op; m.depthWrite = g ? false : (o.conc ? opacity > .9 : civ ? (op > .9 && o.dw0) : o.dw0);
+      m.emissive && m.emissive.set(s ? 0x332600 : 0x000000);
+      o.node.traverse && o.node.traverse(ch => { if (ch.isLineSegments && ch.material) { ch.material.transparent = true; if (ch.userData.op0 === undefined) ch.userData.op0 = ch.material.opacity; ch.material.opacity = g ? .08 : ch.userData.op0; } });
+    }
+  });
+  const n = sel.size; document.body.classList.toggle('hassel', n > 0 || hidden.size > 0); $('selGrp').hidden = !n; $('selHint').hidden = !!n || !!hidden.size;
+  isoUI();
+  $('selLbl').textContent = n === 1 ? (O[[...sel][0]] ? O[[...sel][0]].name : '1 elemento') : `${n} elementos`;
+  if (n) { if (!ctxFromPick) ctxAnchor = selCenter(); ctxFromPick = false; ctxShow('sel'); } else if (ctxMode === 'sel') ctxHide();
+  $('bShow').hidden = !hidden.size; $('bShowT').textContent = `Mostrar ocultos (${hidden.size})`;
+  document.querySelectorAll('.ln').forEach(b => b.classList.toggle('sel', n > 0 && (byLink[b.dataset.k] || []).length > 0 && (byLink[b.dataset.k] || []).every(i => sel.has(i))));
+  showCard();
+}
+function select(list, add = false) { if (!add) sel.clear(); list.forEach(i => add && sel.has(i) && list.length === 1 ? sel.delete(i) : sel.add(i)); paint(); }
+function hideSel() { sel.forEach(i => hidden.add(i)); sel.clear(); paint(); }
+let isoPrev = null;                          // ocultos antes de aislar (para deshacer al pulsar de nuevo)
+function isolate() {
+  if (isoPrev) { hidden.clear(); isoPrev.forEach(i => hidden.add(i)); isoPrev = null; paint(); return; }
+  isoPrev = new Set(hidden); O.forEach((o, i) => { if (!sel.has(i)) hidden.add(i); else hidden.delete(i); }); paint();
+}
+function isoUI() { const b = $('bIso'); if (!b) return; const on = !!isoPrev; b.classList.toggle('act', on); b.setAttribute('aria-pressed', on);
+  b.querySelector('span').textContent = on ? 'Mostrar todo' : 'Aislar'; b.title = on ? 'Deshacer el aislamiento (I)' : 'Ver solo la selección (I)'; }
+function showAll() { hidden.clear(); isoPrev = null; paint(); }
+function fitSel() {
+  const bb = new THREE.Box3(); sel.forEach(i => bb.expandByObject(O[i].node)); if (bb.isEmpty()) return;
+  const c = bb.getCenter(new THREE.Vector3()), r = Math.max(bb.getSize(new THREE.Vector3()).length() * .62, .8);
+  const d = cam.position.clone().sub(ctl.target).normalize();
+  ctl.target.copy(c); cam.position.copy(c.clone().add(d.multiplyScalar(r / Math.tan(cam.fov * Math.PI / 360)))); ctl.update();
+}
+function envUI(on) { try { layCount(); } catch (e) {} $('bEnv').classList.toggle('on', on); $('bEnv').setAttribute('aria-checked', on); $('envTxt').textContent = on ? 'visible · pulsa para ocultar' : 'oculto · pulsa para mostrar'; }
+
+/* ---------- flujo de agua animado (esferitas a lo largo del recorrido) ---------- */
+let flow = null, flowOn = false;
+function buildFlow() {
+  const V = (a) => new THREE.Vector3(a[0], a[1], a[2]);
+  const pools = [];
+  const pts = [], add = (p, r, v, dz = 0) => pts.push({ p: V(p).add(new THREE.Vector3(0, 0, dz)), r, v });
+  const pipe = (n) => O.find(o => o.type === 'pipe' && o.name.startsWith(n));
+  const pead = O.find(o => o.cat === 'pead');
+  if (!pead || !D.cams) return null;
+  const chapa = {}; O.filter(o => o.cat === 'chapa').forEach(o => {
+    const c = o.outer.reduce((a, q) => [a[0] + q[0] / o.outer.length, a[1] + q[1] / o.outer.length], [0, 0]);
+    chapa[o.k] = [0, 1, 2].map(j => o.o[j] + c[0] * o.u[j] + c[1] * o.v[j] + o.n[j] * o.d / 2); });
+  const chamber = (k, inlet, outlet) => {     // chorro -> placa -> caída -> remanso -> salida
+    const cc = D.cams[k], pc = chapa[k]; if (!pc) return;
+    const cen = [cc.center[0], cc.center[1]], toC = new THREE.Vector2(cen[0] - pc[0], cen[1] - pc[1]).normalize();
+    const face = [pc[0] + toC.x * 0.08, pc[1] + toC.y * 0.08, pc[2]];
+    for (let i = 1; i <= 10; i++) { const s = i / 10; add([inlet[0] + (face[0] - inlet[0]) * s, inlet[1] + (face[1] - inlet[1]) * s, inlet[2] + (face[2] - inlet[2]) * s * s], 0.06 + 0.04 * s, 9.0); }
+    const zp = Math.max(cc.sol + 0.28, outlet[2] - 0.18);   // lámina del remanso a la cota de salida
+    for (let i = 1; i <= 6; i++) { const s = i / 6; add([face[0] + toC.x * 0.12 * s, face[1] + toC.y * 0.12 * s, face[2] + (zp - face[2]) * s], 0.18 + 0.2 * s, 6 + 3 * s); }
+    pools.push({ k, idx: pts.length, cx: cen[0], cy: cen[1], e1: [toC.x, toC.y], e2: [-toC.y, toC.x], sol: cc.sol, zp });
+    add([cen[0], cen[1], zp], 0.5, 1.6);
+    add([outlet[0], outlet[1], outlet[2] - 0.12], 0.12, 8);
+  };
+  pead.p.forEach((q, i) => add(q, 0.1, 8, -0.12));
+  const p12 = pipe('Tramo C1–C2'), p23 = pipe('Tramo C2–C3'), p3a = pipe('Tramo C3–salida · prolongación'), p3b = pipe('Tramo C3–salida · tubo');
+  if (!p12 || !p23 || !p3a || !p3b) return null;
+  chamber('C1', pead.p[pead.p.length - 1].map((v, j) => j === 2 ? v - 0.12 : v), p12.pts[0]);
+  add(p12.pts[1], 0.1, 8, -0.12);
+  chamber('C2', p12.pts[1].map((v, j) => j === 2 ? v - 0.12 : v), p23.pts[0]);
+  add(p23.pts[1], 0.1, 8, -0.12);
+  chamber('C3', p23.pts[1].map((v, j) => j === 2 ? v - 0.12 : v), p3a.pts[0]);
+  add(p3b.pts[0], 0.1, 8, -0.12); add(p3b.pts[1], 0.1, 8, -0.12);
+  // vertido al mar
+  const a = V(p3b.pts[0]), b = V(p3b.pts[1]), dir = b.clone().sub(a).setZ(0).normalize(), zs = (D.env && D.env.sea && D.env.sea.z) || 15;
+  for (let i = 1; i <= 6; i++) { const s = i / 6; add([b.x + dir.x * 1.2 * s, b.y + dir.y * 1.2 * s, b.z - 0.12 + (zs - b.z + 0.12) * s * s], 0.1 + 0.25 * s, 7); }
+  for (let i = 1; i <= 4; i++) { const s = i / 4; add([b.x + dir.x * (1.2 + 2.5 * s), b.y + dir.y * (1.2 + 2.5 * s), zs + 0.05], 0.35 + 0.9 * s, 2); }
+  // tiempo acumulado según la velocidad de cada tramo
+  const tt = [0]; for (let i = 1; i < pts.length; i++) tt.push(tt[i - 1] + pts[i].p.distanceTo(pts[i - 1].p) / ((pts[i].v + pts[i - 1].v) / 2));
+  const T_ = tt[tt.length - 1], N = isMob() ? 1680 : 8000, NP = isMob() ? 440 : 2000, FILL = 3.5;
+  // ordenador: volumen de gotas ≈ 381 L/s y remanso ≈ 1,35 m³; móvil: ×4 respecto a la versión anterior (más ligero).
+  // FILL: 1,5 x 1,5 x ~0,6 m a 381 L/s ≈ 3,5 s
+  const geo = new THREE.IcosahedronGeometry(1, 0);   // 20 caras: ligero para miles de gotas
+  const mat = new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.92, depthTest: false, depthWrite: false });
+  const mesh = new THREE.InstancedMesh(geo, mat, N); mesh.renderOrder = 20; mesh.frustumCulled = false;
+  const col = new THREE.Color(), PAL = [0x5fd0ff, 0x3aa8f0, 0x9fe6ff, 0x47bab6, 0x2b8fe0];
+  const P = []; for (let i = 0; i < N; i++) {
+    const u = new THREE.Vector3(Math.random() * 2 - 1, Math.random() * 2 - 1, Math.random() * 2 - 1); if (u.length() > 1) u.normalize();
+    P.push({ ph: (i / N) * T_ + Math.random() * T_ / N, u, s: 0.035 + Math.random() * 0.035, w: 0.6 + Math.random() * 0.8 });
+    col.setHex(PAL[i % PAL.length]); mesh.setColorAt(i, col);
+  }
+  // remanso de cada cámara: esferitas que llenan el fondo hasta la cota de salida
+  let acc = 0; pools.forEach(pl => { pl.tp = tt[pl.idx]; pl.f0 = acc; acc += FILL; pl.f1 = acc; });
+  const pm = new THREE.InstancedMesh(geo, mat, NP * pools.length); pm.renderOrder = 20; pm.frustumCulled = false;
+  const PP = []; pools.forEach((pl, k) => { for (let j = 0; j < NP; j++) {
+    PP.push({ pl, a: (Math.random() * 2 - 1) * 0.6, b: (Math.random() * 2 - 1) * 0.6, h: Math.pow(Math.random(), 0.8), ph: Math.random() * 6.28, s: 0.04 + Math.random() * 0.035 });
+    col.setHex(PAL[(j + k) % PAL.length]); pm.setColorAt(k * NP + j, col); } });
+  const g = new THREE.Group(); g.add(mesh); g.add(pm); g.visible = false; scene.add(g);
+  return { pts, tt, T: T_, mesh, P, g, pools, pm, PP, FILL, m4: new THREE.Matrix4(), q: new THREE.Quaternion(), sc: new THREE.Vector3(), pos: new THREE.Vector3(), seg: 0 };
+}
+function flowAt(F, t, out) {
+  let i = F.seg; const tt = F.tt;
+  if (t < tt[i] || t > tt[i + 1]) { let lo = 0, hi = tt.length - 2; while (lo < hi) { const m = (lo + hi + 1) >> 1; if (tt[m] <= t) lo = m; else hi = m - 1; } i = lo; }
+  F.seg = i; const a = F.pts[i], b = F.pts[i + 1] || a, f = (t - tt[i]) / Math.max(1e-6, tt[i + 1] - tt[i]);
+  out.copy(a.p).lerp(b.p, f); return a.r + (b.r - a.r) * f;
+}
+let flowT = 0, flowLast = 0, flowW = 0;
+const FLOW_SPEED = 2;   // ×2: el agua avanza y llena las cámaras al doble de la velocidad real
+// Cada cámara se llena (FILL s) hasta la cota de salida antes de que el agua siga aguas abajo.
+// Las gotas que llegan mientras se llena quedan retenidas en el remanso y salen en orden.
+function poolLevel(F, pl, t) { return Math.min(1, Math.max(0, (t - pl.tp - pl.f0) / F.FILL)); }
+function poolPos(pl, a, b, h, lev, t, ph, out) {
+  // remanso agitado: giro lento alrededor del centro + borboteo vertical + vibración rápida
+  const w = 0.9 + 0.5 * Math.sin(ph * 3.7), ang = t * w + ph, ca = Math.cos(ang * 0.35), sa = Math.sin(ang * 0.35);
+  let x = a * ca - b * sa + 0.05 * Math.sin(t * 11 + ph * 7), y = a * sa + b * ca + 0.05 * Math.cos(t * 13 + ph * 5);
+  x = Math.max(-0.64, Math.min(0.64, x)); y = Math.max(-0.64, Math.min(0.64, y));
+  const zz = pl.sol + 0.05 + h * lev * (pl.zp - pl.sol - 0.05) + (0.04 * Math.sin(t * 6 + ph * 4) + 0.02 * Math.sin(t * 17 + ph)) * lev;
+  out.set(pl.cx + pl.e1[0] * x + pl.e2[0] * y, pl.cy + pl.e1[1] * x + pl.e2[1] * y, Math.min(zz, pl.zp + 0.04));
+}
+// Frente de agua: avanza por el recorrido y se detiene FILL s en cada cámara mientras se llena.
+function frontAt(F, t) { let f = t; for (const pl of F.pools) { if (f > pl.tp) f = Math.max(pl.tp, f - F.FILL); else break; } return f; }
+function flowTick(now) {
+  const F = flow; if (!F || !F.g.visible) { flowLast = now; return; }
+  const dt = Math.min(0.1, (now - flowLast) / 1000); flowLast = now;
+  flowW += dt; if (reduce) flowT = Math.max(flowT, F.T * 3); else flowT += dt * FLOW_SPEED;
+  const tmp = F.pos, Z = F.zero || (F.zero = new THREE.Vector3(0, 0, 0)), W = F.w || (F.w = new THREE.Vector3()), fr = frontAt(F, flowT), done = fr >= F.T;
+  F.P.forEach((p, i) => {
+    // emisión continua: cada gota recorre el ciclo de forma periódica, sin huecos
+    const tau = ((flowT - p.ph) % F.T + F.T) % F.T;
+    let hold = null;
+    if (!done && tau > fr) {                                  // aún no la ha alcanzado el frente
+      for (const pl of F.pools) if (pl.tp <= fr + 1e-6) hold = pl;    // se acumula en la cámara donde espera el frente
+      if (!hold || tau < hold.tp || flowT < p.ph) { F.m4.compose(tmp.set(0, 0, 0), F.q, Z); F.mesh.setMatrixAt(i, F.m4); return; }
+    }
+    if (hold) poolPos(hold, p.u.x * 0.6, p.u.y * 0.6, (p.u.z + 1) / 2, poolLevel(F, hold, flowT), flowW, p.w * 5, tmp);
+    else { const r = flowAt(F, tau, tmp); tmp.x += p.u.x * r * p.w; tmp.y += p.u.y * r * p.w; tmp.z += p.u.z * r * 0.6 * p.w; }
+    F.m4.compose(W.set(tmp.x, tmp.z, -tmp.y), F.q, F.sc.set(p.s, p.s, p.s)); F.mesh.setMatrixAt(i, F.m4);
+  });
+  F.PP.forEach((q, i) => {
+    const lev = poolLevel(F, q.pl, flowT);
+    if (lev <= 0 || q.h > lev + 0.02) { F.m4.compose(tmp.set(0, 0, 0), F.q, Z); F.pm.setMatrixAt(i, F.m4); return; }
+    poolPos(q.pl, q.a, q.b, q.h / Math.max(lev, 1e-3), lev, flowW, q.ph, tmp);
+    F.m4.compose(W.set(tmp.x, tmp.z, -tmp.y), F.q, F.sc.set(q.s, q.s, q.s)); F.pm.setMatrixAt(i, F.m4);
+  });
+  F.mesh.instanceMatrix.needsUpdate = true; F.pm.instanceMatrix.needsUpdate = true;
+}
+let flowSaved = null;
+function setFlow(on, quiet = false) {
+  if (!quiet && on !== flowOn) {
+    if (on) { flowSaved = { op: $('op').value, top: $('top').value }; setRange('op', Math.max(+$('op').value, 88)); if (ENV.some(l => groups[l].visible)) setRange('top', 50); }   // entorno a media transparencia si está activo
+    else if (flowSaved) { setRange('op', flowSaved.op); setRange('top', flowSaved.top); flowSaved = null; }
+  }
+  flowOn = on; if (on && !flow) try { flow = buildFlow(); } catch (e) { console.warn(e); }
+  if (flow) { if (on && !flow.g.visible) flowT = 0; flow.g.visible = on; }
+  const b = $('bFlow'); b.classList.toggle('on', on); b.setAttribute('aria-checked', on);
+  $('flowTxt').textContent = on ? 'animado · pulsa para parar' : 'pulsa para animar';
+}
+$('bFlow').onclick = () => setFlow(!flowOn);
+addEventListener('keydown', e => { if ((e.key === 'w' || e.key === 'W') && !e.target.closest('input,select,textarea') && !e.ctrlKey && !e.metaKey) setFlow(!flowOn); });
+
+function setEnv(on) { if (on) envAutoOff = false; ENV.forEach(l => { groups[l].visible = on; const c = document.querySelector(`[data-l="${l}"]`); if (c) c.checked = on; }); envUI(on); layHeads(); }
+$('bEnv').onclick = () => setEnv(!ENV.some(l => groups[l].visible));
+$('top').addEventListener('input', e => {
+  const f = 1 - e.target.value / 100; $('topv').textContent = e.target.value + ' %';
+  ENVM.forEach(m => { const o = m.userData.base * f; m.opacity = o; const tr = o < .999; if (tr !== m.transparent) { m.transparent = tr; m.needsUpdate = true; } m.depthWrite = !tr; m.visible = f > 0; });
+});
+$('bHide').onclick = hideSel; $('bIso').onclick = isolate; $('bShow').onclick = showAll; $('bFit').onclick = fitSel; $('bClr').onclick = () => select([]);
+addEventListener('keydown', e => {
+  if (e.target.closest('input,select')) return;
+  const k = e.key.toLowerCase();
+  if (k === 'escape') select([]); else if (k === 'h' && sel.size) hideSel(); else if (k === 'i' && (sel.size || isoPrev)) isolate(); else if (k === 'a') showAll(); else if (k === 'f' && sel.size) fitSel(); else if (k === 'e') $('bEnv').click();
+});
+
+/* ---------- ficha del elemento con sus vínculos ---------- */
+function lineHTML(key) {
+  const l = D.lines[key], b = D.blocks[l.blk];
+  const v = l.v.filter(x => x != null).map(x => Number.isInteger(x) ? nf(x, 0) : nf(x, Math.abs(x) < 10 ? 3 : 2));
+  return `<button class="lk" data-k="${esc(key)}"><b>${esc(l.t)}</b><span class="m">${esc(b.sheet)} · ${esc(b.cam.startsWith('C') ? b.cam + ' · ' : '')}${esc(b.t)}</span>
+    <span class="m num">${v.join(' × ')} = ${nf(l.parc, 3)} · total ${nf(b.total, 3)}</span></button>`;
+}
+function blockHTML(bk, withLines) {
+  const b = D.blocks[bk], u = D.desc[b.unit];
+  const res = (b.res || []).map(c => u && u.lines[c] ? `<span class="m num">${esc(c)} ${esc(u.lines[c].t)}: ${nf(u.lines[c].q, 3)} ${esc(u.lines[c].ud)} × ${eur(u.lines[c].p)} = ${eur(u.lines[c].imp)}</span>` : '').join('');
+  return `<button class="lk" data-k="${esc(bk)}"><b>${esc(b.cam.startsWith('C') ? b.cam + ' · ' : '')}${esc(b.t)}</b>${b.sheet !== 'Mediciones' ? `<span class="m num">Total ${nf(b.total, 3)}</span>` : ''}${res ? `<span class="m">En el descompuesto ${esc(b.unit)}:</span>${res}` : ''}</button>`;
+}
+function unitHTML(code) {
+  const p = D.pres[code]; if (!p) return '';
+  return `<button class="lk" data-k="U|${esc(code)}"><b>${esc(code)} · ${esc(p.t)}</b><span class="m num">${nf(p.q, 2)} ${esc(p.ud)} × ${eur(p.p)} = ${eur(p.imp)} · ${nf(p.imp / D.PEM * 100, 1)} % del PEM</span></button>`;
+}
+function linksHTML(keys) {
+  // jerarquía: partida (unidad de obra) > cuantía total y descompuesto > líneas de medición
+  const ls = keys.filter(k => D.lines[k]);
+  const bks = [...new Set(keys.filter(k => D.blocks[k]).concat(ls.map(k => D.lines[k].blk)))];
+  const units = [...new Set(keys.filter(k => k.startsWith('U|')).map(k => k.slice(2)).concat(bks.map(b => D.blocks[b].unit)))].filter(u => D.pres[u]);
+  let i = 0, h = '<div class="ptree">';
+  units.forEach(code => {
+    const p = D.pres[code];
+    h += `<div class="pn l1" style="--i:${i++}"><button class="lk" data-k="U|${esc(code)}"><span class="lv">Partida</span><b>${esc(code)} · ${esc(p.t)}</b>
+      <span class="m num">${nf(p.q, 2)} ${esc(p.ud)} × ${eur(p.p)} = <b>${eur(p.imp)}</b> · ${nf(p.imp / D.PEM * 100, 1)} % del PEM</span></button>`;
+    bks.filter(bk => D.blocks[bk].unit === code).forEach(bk => {
+      const b = D.blocks[bk], u = D.desc[b.unit], med = b.sheet === 'Mediciones';
+      const res = (b.res || []).map(c => u && u.lines[c] ? `<span class="m num">${esc(c)} ${esc(u.lines[c].t)}: ${nf(u.lines[c].q, 3)} ${esc(u.lines[c].ud)} × ${eur(u.lines[c].p)} = ${eur(u.lines[c].imp)}</span>` : '').join('');
+      h += `<div class="pn l2" style="--i:${i++}"><button class="lk" data-k="${esc(bk)}"><span class="lv">${med ? 'Medición' : 'Cuantía total y descompuesto'}</span>
+        <b>${esc(med ? 'Total medido' : (b.cam.startsWith('C') ? b.cam + ' · ' : '') + b.t)}</b>${med ? `<span class="m num">${nf(b.total, 2)} ${esc(D.med[code] ? D.med[code].ud : '')}</span>` : `<span class="m num">Total ${nf(b.total, 3)}</span>${res}`}</button>`;
+      ls.filter(k => D.lines[k].blk === bk).forEach(k => {
+        const l = D.lines[k], v = l.v.filter(x => x != null).map(x => Number.isInteger(x) ? nf(x, 0) : nf(x, Math.abs(x) < 10 ? 3 : 2));
+        h += `<div class="pn l3" style="--i:${i++}"><button class="lk" data-k="${esc(k)}"><span class="lv">Línea de medición</span><b>${esc(l.t)}</b><span class="m num">${v.join(' × ')} = ${nf(l.parc, 3)}</span></button></div>`;
+      });
+      h += '</div>';
+    });
+    h += '</div>';
+  });
+  return h + '</div>';
+}
+const SUMMARY = {
+  camaras: `<div class="summ"><h4>La actuación</h4>
+    <p>Tres cámaras de disipación de hormigón armado (C1, C2 y C3) sustituyen a la antigua bajante escalonada entre la PO-551 y la vía ciclista, salvando un desnivel de unos 22 m hasta el mar.</p>
+    <p>El agua llega desde la arqueta de inicio por una perforación dirigida de PEAD DN500 y desciende de cámara en cámara por colectores de PVC SN8 DN500. En cada cámara, el chorro impacta contra una chapa de acero inoxidable AISI 316L embebida en el muro, que disipa su energía y protege el hormigón.</p>
+    <p>El conjunto está dimensionado para 381 L/s (periodo de retorno de 25 años) y vierte al mar a través del tubo existente, prolongado 2,30 m. El presupuesto de ejecución material asciende a 23.810,56 €.</p></div>`,
+  bombeo: `<div class="summ"><h4>La actuación</h4>
+    <p>Renovación del bombeo de Lameira, en la isleta del parque infantil junto a la Av. Ejército y Marina: se reaprovecha el pozo existente (Ø2,00 m), en el que se instalan dos bombas sumergibles con su calderería inox, y se construyen junto a él una arqueta de válvulas y otra de caudalímetro.</p>
+    <p>La impulsión, de PE Ø355, conduce el agua bombeada a lo largo de 425 m. El presupuesto de ejecución material del capítulo asciende a 235.897,10 €.</p></div>`
+};
+let lastSelKey = '';
+function showCard() {
+  $('tabProps').innerHTML = 'Propiedades' + (sel.size ? '<span class="dot" aria-hidden="true"></span>' : '');
+  { const nb = $('navProps'), d = nb.querySelector('.dot'); if (sel.size && !d) nb.insertAdjacentHTML('beforeend', '<span class="dot" aria-hidden="true"></span>'); else if (!sel.size && d) d.remove(); }
+  const key = [...sel].join(',');
+  if (key !== lastSelKey) { lastSelKey = key; card.classList.remove('enter'); void card.offsetWidth; card.classList.add('enter');
+    const tb = $('tabProps'); tb.classList.remove('pulse'); void tb.offsetWidth; if (sel.size) tb.classList.add('pulse'); }
+  if (!sel.size) { card.innerHTML = '<p class="empty">Pulsa un elemento en el modelo para ver aquí sus datos, su línea de medición y su partida del presupuesto.</p>' + (D && SUMMARY[MODEL] ? SUMMARY[MODEL] : ''); return; }
+  const ids = [...sel];
+  if (ids.length === 1) {
+    const o = O[ids[0]]; let kv = '';
+    if (o.type === 'bar') {
+      const u = D.desc[D.blocks[o.k + '|ACERO'].unit], st = u.lines['MT07-003'];
+      const cost = o.kg * 1.05 * st.p * (1 + u.ci);
+      kv = `<span>Marca</span><span>${esc(o.m)} · Ø${o.d} B500S</span><span>Longitud</span><span class="num">${nf(o.L, 2)} m</span><span>Peso</span><span class="num">${nf(o.kg, 2)} kg</span><span>Acero valorado</span><span class="num">${eur(cost)} (con despuntes y CI)</span>`;
+    } else if (o.type === 'pipe') kv = `<span>Nota</span><span>${esc(o.note)}</span>`;
+    else if (o.type === 'mesh') kv = `<span>Volumen 3D</span><span class="num">${nf(o.vol, 2)} m³</span><span>Nota</span><span>Volumen calculado sobre el terreno real.</span>`;
+    else if (o.type === 'tube' && o.cat === 'pead') kv = `<span>Nota</span><span>${esc(o.note)}</span>`;
+    else if (o.type === 'tube' && o.lay === 'pates') kv = `<span>Tipo</span><span>Barra en U Ø25 recubierta de polipropileno, 330 x 120, patas empotradas 8 cm</span>`;
+    else if (o.type === 'tube' && o.r) kv = `<span>Diámetro</span><span class="num">${nf(o.r * 2000, 0)} mm</span>` + (o.note ? `<span>Nota</span><span>${esc(o.note)}</span>` : '');
+    else if (o.env || o.note) kv = `<span>Nota</span><span>${esc(o.note)}</span>`;
+    card.innerHTML = `<div class="ehead"><span class="lv">Elemento seleccionado</span><h3>${esc(o.name)}</h3><div class="sub">${esc(o.type === 'bar' ? o.t : o.type === 'pipe' ? 'Tubo' : o.type === 'mesh' ? 'Excavación' : o.type === 'tube' ? (o.lay === 'pates' ? 'Pate' : 'Elemento lineal') : 'Elemento')}</div>${kv ? `<div class="kv">${kv}</div>` : ''}</div>` +
+      (o.type === 'bar' ? `<div class="row" style="margin-top:10px"><button data-act="mark">Todas las ${esc(o.m)} de ${esc(o.k)}</button><button data-act="markall">${esc(o.m)} en las tres cámaras</button></div>` : '') +
+      (o.links.length ? '<h4>Presupuesto</h4>' + linksHTML(o.links) : '<h4>Presupuesto</h4><p class="sub">Valorado fuera de este presupuesto.</p>');
+  } else {
+    const bars = ids.filter(i => O[i].type === 'bar'), kg = bars.reduce((s, i) => s + O[i].kg, 0);
+    const cnt = {}; ids.forEach(i => O[i].links.forEach(k => cnt[k] = (cnt[k] || 0) + 1));
+    const common = Object.keys(cnt).filter(k => cnt[k] === ids.length);
+    card.innerHTML = `<div class="ehead"><span class="lv">Selección</span><h3>${ids.length} elementos seleccionados</h3><div class="sub">${bars.length ? `${bars.length} barras · ${nf(kg, 1)} kg sin despuntes` : ''}</div></div>` +
+      (common.length ? '<h4>Presupuesto común</h4>' + linksHTML(common) : '<p class="sub">Los elementos seleccionados pertenecen a partidas distintas.</p>');
+  }
+}
+card.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const o = O[[...sel][0]];
+  if (b.dataset.act === 'mark') return select(O.map((x, i) => x.type === 'bar' && x.k === o.k && x.m === o.m ? i : -1).filter(i => i >= 0));
+  if (b.dataset.act === 'markall') return select(O.map((x, i) => x.type === 'bar' && x.m === o.m ? i : -1).filter(i => i >= 0));
+  if (b.dataset.k) selectLink(b.dataset.k);
+});
+function selectLink(k) {
+  const list = byLink[k] || []; if (!list.length) return;
+  list.forEach(i => hidden.delete(i)); list.forEach(i => { if (!layerOn(O[i])) { groups[O[i].lay].visible = true; const c = document.querySelector(`[data-l="${O[i].lay}"]`); if (c) c.checked = true; } }); layHeads();
+  select(list); fitSel();
+}
+
+/* ---------- árbol de mediciones y presupuesto ---------- */
+const CAPS = [['01', 'Movimiento de tierras', ['U02.01-055', 'U02.01-023', 'MOD.06.03', 'U02.01-036', 'U14-027']],
+              ['02', 'Colector', ['U05.05-010', 'U02.02-009', 'U05.15-021']],
+              ['03', 'Cámaras de disipación', ['MOD.I1', 'MOD.I2', 'MOD.I3']]];
+function lineBtn(l) { const c = (byLink[l.id] || []).length;
+  return `<button class="ln" data-k="${esc(l.id)}" ${c ? '' : 'disabled'}><span>${esc(l.t)}</span><span class="num">${l.parc != null ? nf(l.parc, 3) : ''}<span class="c">${c ? c + ' elem.' : 'sin modelo'}</span></span></button>`; }
+function parHTML(n) {
+  const all = `<button class="ln" data-k="U|${esc(n.unit)}"><span>Ver todo lo que mide esta partida</span><span class="c">${(byLink['U|' + n.unit] || []).length} elem.</span></button>`;
+  const blocks = n.blocks.map(b => `<details class="blkd"><summary><span class="t">${esc(b.t)}</span><span class="imp num">${nf(b.total, 3)}</span></summary><div class="blk">` +
+    (b.lines.length ? b.lines : [{ id: b.id, t: 'Elementos de este precio' }]).map(lineBtn).join('') + `</div></details>`).join('');
+  return `<details class="par"><summary><span class="t">${esc(n.t)}</span><span class="imp num">${eur(n.imp)}</span></summary><div class="blk">${all}${blocks}</div></details>`;
+}
+function buildTree() {
+  const byU = Object.fromEntries(D.tree.map(n => [n.unit, n])), used = new Set();
+  let h = (D.chapters || CAPS).map(([c, t, us]) => { const ns = us.map(u => byU[u]).filter(Boolean); ns.forEach(n => used.add(n.unit));
+    const imp = ns.reduce((a, n) => a + n.imp, 0);
+    return `<details class="cap"><summary><span class="t">${c} · ${esc(t)}</span><span class="imp num">${eur(imp)}</span></summary><div class="cin">${ns.map(parHTML).join('')}</div></details>`; }).join('');
+  const rest = D.tree.filter(n => !used.has(n.unit)); if (rest.length) h += `<details class="cap"><summary><span class="t">Otras partidas</span><span class="imp num">${eur(rest.reduce((a, n) => a + n.imp, 0))}</span></summary><div class="cin">${rest.map(parHTML).join('')}</div></details>`;
+  $('tree').innerHTML = h;
+  $('pem').textContent = eur(D.PEM);
+  setLevel(1);
+}
+let lvT = 0;
+function setLevel(k) {   // 0 = solo capítulos · 1 = partidas · 2 = descompuesto · 3 = todo
+  lvT = performance.now();
+  $('tree').querySelectorAll('details.cap').forEach(d => d.open = k >= 1);
+  $('tree').querySelectorAll('details.par').forEach(d => d.open = k >= 2);
+  $('tree').querySelectorAll('details.blkd').forEach(d => d.open = k >= 3);
+  document.querySelectorAll('#tlev button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.lv === k));
+}
+$('tlev').addEventListener('click', e => { const b = e.target.closest('[data-lv]'); if (b) setLevel(+b.dataset.lv); });
+$('tree').addEventListener('toggle', () => performance.now() - lvT > 300 && document.querySelectorAll('#tlev button').forEach(b => b.setAttribute('aria-pressed', false)), true);
+$('tree').addEventListener('click', e => { const b = e.target.closest('.ln'); if (b) selectLink(b.dataset.k); });
+/* ---------- móvil: hoja inferior y barra de navegación ---------- */
+const MQ = matchMedia('(max-width:820px), (max-height:520px)');
+const isMob = () => document.body.classList.contains('mob'), isLand = () => document.body.classList.contains('land');
+const SHT = { pv: 'Vista', pm: 'Mediciones y presupuesto', pp: 'Propiedades' };
+function sheetOcc() {
+  if (!isMob() || !document.body.classList.contains('sheet') || tourI >= 0) return { b: 0, r: 0 };
+  const a = $('side').getBoundingClientRect(), v = view.getBoundingClientRect();
+  return isLand() ? { b: 0, r: Math.max(0, v.right - a.left) } : { b: Math.max(0, v.bottom - a.top), r: 0 };
+}
+function layoutMode() {
+  const b = document.body, m = MQ.matches;
+  b.classList.toggle('mob', m); b.classList.toggle('land', m && innerWidth > innerHeight);
+  b.classList.toggle('touch', matchMedia('(pointer:coarse)').matches || navigator.maxTouchPoints > 0 && !matchMedia('(pointer:fine)').matches);
+  if (!m) b.classList.remove('sheet', 'full');
+  { const q = $('rcol'), sw = [$('bFlow'), $('bEnv')];
+    if (!m) { let row = q.querySelector('.swrow'); if (!row) { row = document.createElement('div'); row.className = 'swrow'; q.prepend(row); } sw.forEach(b => row.appendChild(b)); }
+    else sw.forEach(b => view.appendChild(b)); }
+  { const q = $('rcol'), pv = $('pv'), tl = document.querySelector('.tools');
+    if (m && q.parentNode !== pv) pv.insertBefore(q, pv.firstChild);
+    else if (!m && q.parentNode !== tl.parentNode) tl.parentNode.insertBefore(q, tl); }
+  navUI(); requestAnimationFrame(() => { try { resize(); tourOffset(); } catch (e) {} });
+}
+let curTab = 'pp';
+function navUI() { const open = document.body.classList.contains('sheet'); document.querySelectorAll('#mnav [data-sh]').forEach(b => b.setAttribute('aria-pressed', open && b.dataset.sh === curTab)); }
+function sheet(id) {   // id = pestaña a mostrar; null = cerrar
+  const b = document.body;
+  if (id == null || (b.classList.contains('sheet') && id === curTab)) b.classList.remove('sheet', 'full');
+  else { b.classList.add('sheet'); showTab(id); }
+  navUI(); setTimeout(() => { try { tourOffset(); } catch (e) {} }, 300);
+}
+function showTab(id) {
+  curTab = id; if ($('sheetT')) $('sheetT').textContent = SHT[id] || ''; navUI();
+  document.querySelectorAll('.tabs button').forEach(x => x.classList.toggle('on', x.dataset.tab === id));
+  document.querySelectorAll('.pane').forEach(p => p.classList.toggle('on', p.id === id));
+}
+document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => showTab(b.dataset.tab));
+document.querySelectorAll('#mnav [data-sh]').forEach(b => b.onclick = () => { b.classList.remove('pulse'); sheet(b.dataset.sh); });
+$('sheetX').onclick = () => sheet(null);
+function cfgOpen(o) { $('cfg').hidden = !o; $('bCfg').setAttribute('aria-expanded', o); if (o) try { voiceList(); } catch (e) {} }
+$('bCfg').onclick = e => { e.stopPropagation(); cfgOpen($('cfg').hidden); };
+$('cfgX').onclick = () => cfgOpen(false);
+document.addEventListener('pointerdown', e => { if (!$('cfg').hidden && !e.target.closest('#cfg,#bCfg')) cfgOpen(false); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('cfg').hidden) cfgOpen(false); if (e.key === 'Escape' && ctxMode === 'env') { ctxHide(); if (envMark) envMark.visible = false; } });
+{ // arrastrar el asa: hacia abajo cierra, hacia arriba amplía
+  let y0 = null; const hd = $('sheetHead');
+  hd.addEventListener('pointerdown', e => { if (e.target.closest('button')) return; y0 = e.clientY; hd.setPointerCapture(e.pointerId); });
+  hd.addEventListener('pointerup', e => { if (y0 == null) return; const dy = e.clientY - y0; y0 = null;
+    if (dy > 40) { if (document.body.classList.contains('full')) document.body.classList.remove('full'); else sheet(null); }
+    else if (dy < -40) document.body.classList.add('full');
+    setTimeout(() => { try { tourOffset(); } catch (e) {} }, 300); });
+}
+MQ.addEventListener ? MQ.addEventListener('change', layoutMode) : MQ.addListener(layoutMode);
+addEventListener('resize', () => { const l = isMob() && innerWidth > innerHeight; if (l !== isLand()) layoutMode(); });
+layoutMode();
+
+/* ---------- encuadre y corte ---------- */
+let focus = 'all', viewMode = 'iso';
+const box3 = (k) => {
+  if (k === 'all') { const bb = new THREE.Box3(); (MODEL === 'bombeo' ? ['pozo', 'arq', 'imp', 'btapa'] : ['horm', 'losa', 'tubos', 'inicio', 'pead']).forEach(g => bb.expandByObject(groups[g])); bb.expandByScalar(1); return bb; }
+  const c = T(D.cams[k].center), h = D.cams[k].H, sz = D.cams[k].size || [3.2, 3.2]; return new THREE.Box3().setFromCenterAndSize(c, new THREE.Vector3(sz[0], h + 1.6, sz[1]));
+};
+function frame(anim = false) {
+  tourOffset();
+  const bb = box3(focus), c = bb.getCenter(new THREE.Vector3()), R = bb.getSize(new THREE.Vector3()).length() / 2;
+  // distancia para que el modelo entero quepa en el área visible (descontando el panel de controles y las barras)
+  const vw = view.clientWidth, vh = view.clientHeight, hp = document.getElementById('help');
+  const occL = tourI < 0 ? helpOcc() : 0;
+  const occR = quickOcc();
+  const so = sheetOcc(), tv = Math.tan(cam.fov * Math.PI / 360), hV = Math.atan(tv * (vh - (isMob() ? 120 : 150) - so.b) / vh), hH = Math.atan(tv * (vw - occL - occR - so.r - (isMob() ? 16 : 40)) / vh);
+  const r = R * 1.04 / Math.sin(Math.min(hV, hH)) * Math.tan(cam.fov * Math.PI / 360);
+  const DIRS = { top: [-0.001, 1, -0.001], front: [0, 0.08, 1], n: [0, .6, -1], e: [1, .6, 0], s: [0, .6, 1], o: [-1, .6, 0] };
+  const d = new THREE.Vector3(...(DIRS[viewMode] || [-1, .8, -1]));   // 3D: desde el noroeste (oeste = -X, norte = -Z)
+  const end = c.clone().add(d.normalize().multiplyScalar(r / Math.tan(cam.fov * Math.PI / 360)));
+  if (anim === 'quick') glide(c, end); else if (anim) fly(c, end); else { cam.position.copy(end); ctl.target.copy(c); ctl.update(); }
+  updateCut();
+}
+let flight = null;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+function fly(c, end, dur = 3200) {
+  if (reduce) { cam.position.copy(end); ctl.target.copy(c); ctl.update(); return; }
+  const e = new THREE.Spherical().setFromVector3(end.clone().sub(c));
+  const s = new THREE.Spherical(e.radius * 3.2, 0.12, e.theta + Math.PI * 1.15);
+  flight = { c, s, e, t0: performance.now(), dur }; ctl.enabled = false;
+}
+/* ---------- visita guiada ---------- */
+const TOUR = [
+ { t: 'Objeto de la actuación', v: { az: 305, el: 36, d: 90 }, env: true, envT: 0, concT: 78,
+   x: 'Tres cámaras de disipación de hormigón armado sustituyen a la bajante escalonada entre la PO-551 y la vía ciclista, con un desnivel de unos 22 m.' },
+ { t: 'Caudal de diseño', v: { az: 300, el: 40, d: 60 }, env: true, envT: 50, trees: false, concT: 60, sel: o => o.type === 'pipe' || o.cat === 'pead',
+   x: 'Recorrido del agua, resaltado: arqueta de inicio, perforación de PEAD, cámaras C1, C2 y C3 y salida al mar. El conjunto se dimensiona para 381 L/s, periodo de retorno de 25 años, en una cuenca de 8,25 ha.' },
+ { t: 'Arqueta de inicio', v: { az: 300, el: 32, d: 9 }, env: true, envT: 55, concT: 60, sel: o => o.k === 'AI' && o.type === 'solid',
+   x: 'El agua llega por la arqueta de inicio, situada junto a la PO-551, con la solera interior a la cota 37,04.' },
+ { t: 'Perforación dirigida de PEAD', v: { az: 290, el: 26, d: 40 }, env: true, envT: 65, concT: 78, sel: o => o.cat === 'pead' || /PEAD/.test(o.name),
+   x: 'Desde ella, una conducción de PEAD DN500 de unos 46 m, ejecutada por perforación dirigida, desciende hasta C1 sin necesidad de abrir zanja en la ladera.' },
+ { t: 'Llegada a C1', v: { az: 240, el: 18, d: 9 }, env: true, envT: 60, concT: 78, sel: o => o.cat === 'pead', fit: o => o.k === 'C1' && o.type === 'solid' && /Muro de entrada|Solera/.test(o.name),
+   x: 'El último tramo del PEAD entra en C1 con una pendiente del 37 %, con una velocidad del orden de 8,6 m/s para el caudal de diseño.' },
+ { t: 'Cámara C1', v: { az: 300, el: 26, d: 9 }, env: true, envT: 60, concT: 70, fit: o => o.k === 'C1' && o.type === 'solid',
+   x: 'Cámara de 1,50 x 1,50 m interiores y 3,20 m de altura. Solera a la cota 26,49 y tapa a la 29,94.' },
+ { t: 'Placa de impacto de C1', v: { az: 257, el: 26, d: 2.9 }, env: false, envT: 0, concT: 88, sel: o => o.k === 'C1' && o.cat === 'chapa',
+   x: 'Chapa de acero inoxidable AISI 316L de 3 mm y 1,40 x 2,00 m, embebida en el muro frente a la entrada y anclada con 70 conectores. Recibe el impacto directo del chorro.' },
+ { t: 'Refuerzos de los pasos de tubo', v: { az: 245, el: 14, d: 4 }, env: false, envT: 0, concT: 92, sel: o => o.k === 'C1' && o.type === 'bar' && /^R1/.test(o.m),
+   x: 'Cada paso de tubo lleva 2Ø12 por lado y cara, diagonales Ø16 y una horquilla en U en cada barra cortada.' },
+ { t: 'Armado general', v: { az: 300, el: 22, d: 6 }, env: false, envT: 0, concT: 94, fit: o => o.k === 'C1' && o.type === 'solid',
+   x: 'Acero B500S en malla Ø12/200 por ambas caras, con esperas en L. La losa de cubierta va apoyada y se arma de forma independiente.' },
+ { t: 'Junta y flotación', v: { az: 300, el: 8, d: 6 }, env: false, envT: 0, concT: 70, sel: o => o.k === 'C1' && /Solera/.test(o.name),
+   x: 'La junta muro-solera lleva perfil hidroexpansivo. Frente a la subpresión, incluso con el nivel freático en superficie, el coeficiente de seguridad es de 1,31 a 1,41, por encima del mínimo de 1,10.' },
+ { t: 'Tramo C1–C2', v: { az: 15, el: 34, d: 22 }, env: true, envT: 60, concT: 78, sel: o => /Tramo C1–C2/.test(o.name),
+   x: 'Colector de PVC SN8 DN500, de unos 21,4 m con una pendiente del 17 %.' },
+ { t: 'Excavación', v: { az: 15, el: 40, d: 24 }, env: true, envT: 60, concT: 78, exc: true, sel: o => o.type === 'mesh' && (/C1–C2/.test(o.name) || /C1 · Pozo|C2 · Pozo/.test(o.name)),
+   x: 'Zanja entibada de 1,10 m de ancho y pozos de 3,00 x 3,00 m: 33 % en terreno flojo y 67 % en roca. El relleno se hace solo con material de la excavación.' },
+ { t: 'Cámara C2', v: { az: 330, el: 30, d: 8 }, env: true, envT: 60, concT: 70, fit: o => o.k === 'C2' && o.type === 'solid',
+   x: 'Cámara de 2,10 m de altura. Solera a la cota 22,16 y tapa a la 24,51. La salida gira 61° en planta.' },
+ { t: 'Placa de impacto de C2', v: { az: 147, el: 26, d: 2.7 }, env: false, envT: 0, concT: 88, sel: o => o.k === 'C2' && o.cat === 'chapa',
+   x: 'Chapa de 1,40 x 1,40 m, anclada con 49 conectores.' },
+ { t: 'Registro y tapa', v: { az: 330, el: 55, d: 2.2 }, env: true, envT: 40, concT: 78, sel: o => o.k === 'C2' && (o.cat === 'tapa' || o.cat === 'logo'),
+   x: 'Registro de fundición D400 de Ø600, con el marco en un rebaje de la losa. La tapa queda enrasada y lleva el logotipo en relieve.' },
+ { t: 'Pates', v: { az: 300, el: 10, d: 3 }, env: false, envT: 0, concT: 88, sel: o => o.k === 'C2' && o.type === 'tube',
+   x: 'Pates de polipropileno en forma de U, cada 0,30 m, bajo el registro.' },
+ { t: 'Tramo C2–C3', v: { az: 268, el: 12, d: 10 }, env: true, envT: 60, concT: 78, sel: o => /Tramo C2–C3/.test(o.name),
+   x: 'Tramo al 48 %, el de mayor pendiente del trazado, que conduce el agua hasta la cámara de caída.' },
+ { t: 'Retranqueo de C3', v: { az: 268, el: 10, d: 12 }, env: true, envT: 60, concT: 78, fit: o => o.k === 'C3' && o.type === 'solid' || /Tramo C2–C3/.test(o.name),
+   x: 'C3 se sitúa en el quiebro del terreno y el resto del desnivel se salva dentro de la cámara, lo que limita la velocidad de llegada a unos 7,7 m/s.' },
+ { t: 'Cámara C3', v: { az: 232, el: 18, d: 11 }, env: true, envT: 60, concT: 70, fit: o => o.k === 'C3' && o.type === 'solid',
+   x: 'Cámara de caída de 4,80 m de altura. Solera a la cota 16,10 y tapa a la 21,15.' },
+ { t: 'Placa de impacto de C3', v: { az: 208, el: 24, d: 3.3 }, env: false, envT: 0, concT: 88, sel: o => o.k === 'C3' && o.cat === 'chapa',
+   x: 'Chapa de 1,40 x 2,40 m, anclada con 84 conectores.' },
+ { t: 'C3 en el talud', v: { az: 300, el: 30, d: 9 }, env: true, envT: 15, concT: 78, fit: o => o.k === 'C3' && o.type === 'solid',
+   x: 'C3 queda integrada en el talud. El terreno se remata contra el canto de la losa, que queda a la vista y accesible para su registro.' },
+ { t: 'Salida al mar', v: { az: 282, el: 30, d: 16 }, env: true, envT: 45, concT: 78, sel: o => /C3–salida/.test(o.name),
+   x: 'Una prolongación de PVC de 2,30 m conecta C3 con el tubo existente, de 10,12 m, que vierte al mar junto a la vía ciclista.' },
+ { t: 'Protección frente a la erosión', v: { az: 300, el: 35, d: 60 }, env: true, envT: 70, concT: 78, sel: o => o.cat === 'chapa',
+   x: 'En los tres puntos de impacto, las chapas de acero inoxidable protegen el hormigón, de modo que la energía del agua se disipa sin desgaste de la estructura.' },
+ { t: 'Presupuesto de ejecución material', v: { az: 315, el: 42, d: 100 }, env: true, envT: 0, concT: 78,
+   x: 'El presupuesto de ejecución material de la actuación asciende a 23.810,56 €.',
+   say: 'El presupuesto de ejecución material asciende a 23.810,56 €. Movimiento de tierras, 6.005,39 €. Colector, 3.406,02 €. Cámaras de disipación, 14.399,15 €.',
+   table: [['01', 'Movimiento de tierras', '6.005,39 €'], ['02', 'Colector', '3.406,02 €'], ['03', 'Cámaras de disipación', '14.399,15 €']], total: ['Presupuesto de ejecución material', '23.810,56 €'] }];
+const CHAPS = [['Introducción', 0, 1], ['Entrada', 2, 4], ['Cámara C1', 5, 9], ['Tramo C1–C2', 10, 11], ['Cámara C2', 12, 15], ['Tramo C2–C3 y C3', 16, 20], ['Salida y cierre', 21, 23]];
+function tourNav() {
+  $('tourDots').innerHTML = CHAPS.map(([n, a, b]) => `<span class="chap" data-a="${a}" data-b="${b}"><span class="cl">${esc(n)}</span><span class="cb">${TOUR.slice(a, b + 1).map((st, j) => `<button data-go="${a + j}" title="${a + j + 1}. ${esc(st.t)}" aria-label="Paso ${a + j + 1}: ${esc(st.t)}">${a + j + 1}</button>`).join('')}</span></span>`).join('');
+  $('tourIdx').innerHTML = CHAPS.map(([n, a, b]) => `<li><b>${esc(n)}</b><ol>${TOUR.slice(a, b + 1).map((st, j) => `<li><button data-go="${a + j}"><span>${a + j + 1}</span>${esc(st.t)}</button></li>`).join('')}</ol></li>`).join('');
+}
+function tourNavUI() {
+  document.querySelectorAll('#tourDots .chap').forEach(c => c.classList.toggle('cur', tourI >= +c.dataset.a && tourI <= +c.dataset.b));
+  document.querySelectorAll('#tourDots button').forEach(b => { const k = +b.dataset.go; b.classList.toggle('on', k === tourI); b.classList.toggle('done', k < tourI); });
+  document.querySelectorAll('#tourIdx button').forEach(b => b.classList.toggle('on', +b.dataset.go === tourI));
+}
+let tourI = -1, tourPaused = false, tourT0 = 0, tourDur = 0, tourSaved = null, tourWait = 0;
+const tour = $('tour');
+function setLayer(l, on) { groups[l].visible = on; const c = document.querySelector(`[data-l="${l}"]`); if (c) c.checked = on; layHeads(); }
+function setRange(id, v) { const r = $(id); r.value = v; r.dispatchEvent(new Event('input')); }
+function camFor(v) {
+  const az = v.az * Math.PI / 180, el = v.el * Math.PI / 180;
+  const off = [Math.sin(az) * Math.cos(el) * v.d, Math.cos(az) * Math.cos(el) * v.d, Math.sin(el) * v.d];
+  return { c: T(v.c), p: T([v.c[0] + off[0], v.c[1] + off[1], v.c[2] + off[2]]) };
+}
+// espacio que se reserva a cada lado para los paneles: fijo, esté el panel abierto o plegado
+function helpOcc() { const hp = $('help'); if (isMob() || !hp || tourI >= 0) return 0; const r = hp.getBoundingClientRect(); return r.width ? r.right - view.getBoundingClientRect().left + 12 : 0; }
+function quickOcc() { const q = $('rcol'); if (isMob() || !q || q.parentNode !== view || tourI >= 0) return 0; const r = q.getBoundingClientRect(); return r.width ? view.getBoundingClientRect().right - r.left + 12 : 0; }
+function tourOffset() {
+  const w = view.clientWidth, h = view.clientHeight;
+  if (tourI < 0) {
+    const hp = document.getElementById('help');
+    const sh = sheetOcc();
+    if (sh.b || sh.r) cam.setViewOffset(w, h, Math.round(sh.r / 2), Math.round(sh.b / 2), w, h);
+    else {   // centrar en el hueco libre entre el panel de controles (izquierda) y el de encuadre (derecha)
+      const L = helpOcc(), R = quickOcc();
+      if (L || R) cam.setViewOffset(w, h, Math.round((R - L) / 2), 0, w, h); else cam.clearViewOffset();
+    }
+    return;
+  }
+  const r = tour.getBoundingClientRect(), v = view.getBoundingClientRect();
+  if (!isMob() || isLand()) cam.setViewOffset(w, h, -Math.round((r.right - v.left + 12) / 2), 0, w, h);
+  else cam.setViewOffset(w, h, 0, Math.round((v.bottom - r.top + 8) / 2), w, h);
+}
+new ResizeObserver(() => tourOffset()).observe(view);
+function tourGo(i) {
+  if (i < 0 || i >= TOUR.length) return;
+  tourI = i; const st = TOUR[i];
+  if ((i >= 1) !== flowOn) setFlow(i >= 1, true);     // el agua empieza a correr en el paso 2, cuando se transparenta el entorno
+  { const ch = CHAPS.find(c => i >= c[1] && i <= c[2]); $('tourN').innerHTML = `Paso ${i + 1} de ${TOUR.length}<span class="tchap"> · ${esc(ch ? ch[0] : '')}</span>`; } $('tourT').textContent = st.t; $('tourX').textContent = st.x;
+  $('tourTab').innerHTML = st.table ? `<table class="ttab"><tbody>${st.table.map(r => `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td class="num">${esc(r[2])}</td></tr>`).join('')}</tbody>
+    <tfoot><tr><td colspan="2">${esc(st.total[0])}</td><td class="num">${esc(st.total[1])}</td></tr></tfoot></table>` : '';
+  $('tPrev').disabled = i === 0; tourNavUI(); $('tNext').innerHTML = i === TOUR.length - 1 ? '<span class="tx">Finalizar </span>✓' : '<span class="tx">Continuar </span>▶';
+  setEnv(st.env); if (st.env) setLayer('arboles', st.trees !== false); setRange('top', st.envT); setRange('op', st.concT); setLayer('exc', !!st.exc); layCount();
+  hidden.clear(); select(st.sel ? O.map((o, k) => st.sel(o) ? k : -1).filter(k => k >= 0) : []);
+  // encuadre que cabe en el hueco libre de la vista (a la derecha del panel en escritorio, encima en móvil)
+  const w = view.clientWidth, h = view.clientHeight, rb = tour.getBoundingClientRect(), vb = view.getBoundingClientRect();
+  const wide = !isMob() || isLand(), freeW = wide ? Math.max(200, w - (rb.right - vb.left) - 12) : w, freeH = wide ? h : Math.max(160, h - (vb.bottom - rb.top) - 8);
+  const tv = Math.tan(cam.fov * Math.PI / 360), th = tv * freeW / h, tvf = tv * freeH / h;
+  let rad = 0;
+  const bb = new THREE.Box3();
+  if (st.fit) O.forEach(o => { if (st.fit(o)) bb.expandByObject(o.node); });
+  else if (st.sel) [...sel].forEach(k => bb.expandByObject(O[k].node));
+  else ['horm', 'losa', 'tubos', 'inicio', 'pead'].forEach(g => bb.expandByObject(groups[g]));
+  const c0 = bb.isEmpty() ? new THREE.Vector3() : bb.getCenter(new THREE.Vector3());
+  if (!bb.isEmpty()) for (const x of [bb.min.x, bb.max.x]) for (const y of [bb.min.y, bb.max.y]) for (const z of [bb.min.z, bb.max.z]) rad = Math.max(rad, c0.distanceTo(new THREE.Vector3(x, y, z)));
+  const dFit = rad * 1.12 / Math.min(th, tvf), d = Math.max(st.v.d * Math.max(1, 1.6 / (freeW / freeH)), dFit);
+  const cp = [c0.x, -c0.z, c0.y];                                        // de three a coordenadas del modelo
+  const { c, p } = camFor(Object.assign({}, st.v, { c: cp, d })); glide(c, p, reduce ? 1 : 2400);
+  tourWait = performance.now() + (reduce ? 0 : 2700);
+  tourDur = Math.max(7000, st.x.split(' ').length * 360); tourT0 = 0; $('tourBar').style.width = '0';
+  spoke = sayStep(i); if (spoke && tourPaused) pauseSpeech(true);
+  requestAnimationFrame(tourOffset);
+}
+function pauseUI() { $('tPause').innerHTML = tourPaused ? '▶<span class="tx"> Seguir</span>' : '❚❚<span class="tx"> Pausa</span>'; }
+function tourStart() {
+  if (!O.length) return;
+  document.body.classList.remove('sheet', 'full'); navUI();
+  tourSaved = { flow: flowOn, op: $('op').value, top: $('top').value, env: ENV.some(l => groups[l].visible), exc: groups.exc.visible, trees: groups.arboles.visible, focus, viewMode };
+  setFlow(false, true); document.body.classList.add('touring'); tour.hidden = false; tourPaused = false; pauseUI();
+  tourI = 0; requestAnimationFrame(() => requestAnimationFrame(() => { resize(); tourGo(0); }));
+}
+function tourEnd() {
+  hush();
+  if (tourI < 0) return;
+  tourI = -1; tour.hidden = true; document.body.classList.remove('touring'); select([]); tourOffset(); requestAnimationFrame(resize);
+  const sv = tourSaved; setFlow(!!sv.flow, true); setRange('op', sv.op); setRange('top', sv.top); setEnv(sv.env); setLayer('exc', sv.exc); setLayer('arboles', sv.trees); layCount(); home();
+}
+/* voz en off: síntesis de voz del navegador */
+const synth = 'speechSynthesis' in window ? window.speechSynthesis : null;
+let voiceOn = false; try { voiceOn = localStorage.getItem('visorVoz2') === 'on'; } catch (e) {}
+let spoke = false, speechDone = false, speechEndAt = 0, speechEst = 0;
+function sayable(t) {
+  t = t.replace(/(\d{1,3}(?:\.\d{3})*),(\d{2}) €/g, (m, a, c) => `${a.replace(/\./g, '')} euros con ${+c} céntimos`);
+  return t.replace(/Ø(\d+)\/(\d+)/g, 'diámetro $1 cada $2').replace(/Ø(\d+)/g, 'diámetro $1').replace(/(\d)\s?x\s?(\d)/g, '$1 por $2')
+    .replace(/m\/s/g, 'metros por segundo').replace(/L\/s/g, 'litros por segundo').replace(/(\d) m\b/g, '$1 metros').replace(/(\d) mm\b/g, '$1 milímetros')
+    .replace(/(\d) ha\b/g, '$1 hectáreas').replace(/%/g, ' por ciento').replace(/PO-551/g, 'P O 5 5 1').replace(/PEAD/g, 'polietileno').replace(/PVC SN8 DN500/g, 'P V C de 500 milímetros')
+    .replace(/DN500/g, 'de 500 milímetros').replace(/AISI 316L/g, 'A I S I 316 L').replace(/B500S/g, 'B 500 S').replace(/D400/g, 'D 400').replace(/C([123])\b/g, 'C $1').replace(/–/g, ' a ');
+}
+// Voces: puntúa las disponibles y prefiere las neuronales («Natural», «Premium», «Mejorada»…), en es-ES y masculinas
+const VQ = /Natural|Neural|Online|Premium|Mejorad|Enhanced|Siri|WaveNet/i;
+const VMALE = /(Alvaro|Álvaro|Pablo|Jorge|Juan|Diego|Ra[uú]l|Enrique|Carlos|Antonio|Gonzalo|Tom[aá]s|Male|Hombre)/i;
+const vScore = v => (/^es-ES/i.test(v.lang) ? 3 : /^es/i.test(v.lang) ? 1 : -99) + (VQ.test(v.name) ? 5 : 0) + (VMALE.test(v.name) ? 2 : 0) + (/Google/i.test(v.name) ? 1 : 0) + (v.localService === false ? 1 : 0);
+const esVoices = () => synth ? synth.getVoices().filter(v => /^es/i.test(v.lang)).sort((a, b) => vScore(b) - vScore(a)) : [];
+let voicePref = ''; try { voicePref = localStorage.getItem('visorVozNombre') || ''; } catch (e) {}
+let voiceRate = 0.95; try { voiceRate = +(localStorage.getItem('visorVozVel') || 0.95); } catch (e) {}
+function pickVoice() { const vs = esVoices(); return (voicePref && vs.find(v => v.voiceURI === voicePref)) || vs[0] || null; }
+function voiceList() {
+  const sel = $('voiceSel'); if (!sel) return; const vs = esVoices();
+  sel.innerHTML = '<option value="">Automática · ' + esc(vs[0] ? vs[0].name : 'sin voces en español') + '</option>' +
+    vs.map(v => `<option value="${esc(v.voiceURI)}">${VQ.test(v.name) ? '★ ' : ''}${esc(v.name)} (${esc(v.lang)})</option>`).join('');
+  sel.value = vs.some(v => v.voiceURI === voicePref) ? voicePref : '';
+  $('vHint').hidden = vs.some(v => VQ.test(v.name));
+}
+if (synth) { synth.onvoiceschanged = voiceList; setTimeout(voiceList, 300); }
+let speechTok = 0;
+function speak(text) {
+  if (!synth || !voiceOn) return false;
+  try {
+    const tok = ++speechTok; synth.cancel();                     // los avisos de la locución cancelada ya no cuentan (token)
+    speechDone = false; speechEst = Math.max(4000, text.split(/\s+/).length * 430);
+    const parts = sayable(text).split(/(?<=[.;:])\s+/).filter(x => x.trim());   // frases cortas: evita el corte de Chrome en locuciones largas
+    const v = pickVoice(); let k = 0;
+    const next = () => {                                            // frase a frase, con una pausa breve entre ellas
+      if (tok !== speechTok) return;
+      if (k >= parts.length) { speechDone = true; speechEndAt = performance.now(); return; }
+      const t = parts[k++], u = new SpeechSynthesisUtterance(t); u.lang = v ? v.lang : 'es-ES'; u.rate = voiceRate; u.pitch = 1; if (v) u.voice = v;
+      u.onend = u.onerror = () => { if (tok !== speechTok) return; setTimeout(next, /[.:]$/.test(t.trim()) ? 320 : 180); };
+      synth.speak(u);
+    };
+    next();
+    return true;
+  } catch (e) { return false; }
+}
+function hush() { speechTok++; try { voiceEl.pause(); } catch (e) {} if (curAudio) curAudio = null; if (synth) try { synth.cancel(); } catch (e) {} spoke = false; }
+/* Locución de la visita: usa audio/visita_NN.mp3 si existe; si no, la voz del navegador con el mismo guion hablado */
+const VOZ = ["Tres cámaras de disipación de hormigón armado sustituyen a la antigua bajante escalonada, entre la carretera PO quinientos cincuenta y uno y la vía ciclista. Entre ambas hay un desnivel de unos veintidós metros.", "Este es el recorrido del agua: arqueta de inicio, perforación de polietileno, cámaras uno, dos y tres, y salida al mar. El conjunto está dimensionado para trescientos ochenta y un litros por segundo, con un periodo de retorno de veinticinco años, en una cuenca de ocho hectáreas y cuarto.", "El agua llega a la arqueta de inicio, situada junto a la carretera. Su solera interior está a la cota treinta y siete con cero cuatro.", "Desde aquí, una tubería de polietileno de quinientos milímetros, de unos cuarenta y seis metros, desciende hasta la primera cámara. Se ejecuta por perforación dirigida, sin abrir zanja en la ladera.", "El último tramo entra en la cámara uno con una pendiente del treinta y siete por ciento. Con el caudal de diseño, el agua llega a unos ocho metros y medio por segundo.", "La cámara uno mide un metro y medio por un metro y medio en planta, y tres metros veinte de altura. La solera está a la cota veintiséis y medio, y la tapa, a casi treinta.", "Frente a la entrada, una chapa de acero inoxidable de tres milímetros, de uno cuarenta por dos metros, va embebida en el muro y anclada con setenta conectores. Es la que recibe el impacto directo del chorro.", "Alrededor de cada paso de tubo, el muro se refuerza con dos barras del doce por lado y por cara, diagonales del dieciséis, y una horquilla en U en cada barra cortada.", "El armado general es una malla de acero B quinientos S, del doce cada veinte centímetros, en ambas caras, con esperas en L. La losa de cubierta va apoyada y tiene su propio armado.", "La junta entre muro y solera lleva un perfil hidroexpansivo. Frente a la subpresión, incluso con el nivel freático en superficie, el coeficiente de seguridad está entre uno coma treinta y uno y uno coma cuarenta y uno, por encima del mínimo exigido de uno coma diez.", "Entre las cámaras uno y dos, un colector de PVC de quinientos milímetros, de unos veintiún metros, baja con una pendiente del diecisiete por ciento.", "La zanja, entibada, tiene un metro diez de ancho, y los pozos de las cámaras, tres por tres metros. Un tercio de la excavación es en terreno flojo y dos tercios en roca. El relleno se hace solo con material de la propia excavación.", "La cámara dos tiene dos metros diez de altura. La solera está a la cota veintidós con dieciséis, y la tapa, a veinticuatro y medio. La salida gira sesenta y un grados en planta.", "Aquí la chapa de impacto mide uno cuarenta por uno cuarenta, y se ancla con cuarenta y nueve conectores.", "Cada cámara tiene un registro de fundición de seiscientos milímetros, clase D cuatrocientos, con el marco en un rebaje de la losa. La tapa queda enrasada y lleva el logotipo en relieve.", "Bajo el registro, los pates de polipropileno, en forma de U, se colocan cada treinta centímetros.", "El tramo entre las cámaras dos y tres tiene una pendiente del cuarenta y ocho por ciento. Es el más inclinado del trazado, y conduce el agua hasta la cámara de caída.", "La cámara tres se sitúa en el quiebro del terreno. El resto del desnivel se salva dentro de la propia cámara, y así la velocidad de llegada se limita a unos siete metros y medio por segundo.", "La cámara tres es la cámara de caída. Tiene cuatro metros ochenta de altura, con la solera a la cota dieciséis con diez y la tapa a veintiuno con quince.", "Su chapa de impacto es la mayor: uno cuarenta por dos cuarenta, anclada con ochenta y cuatro conectores.", "La cámara tres queda integrada en el talud. El terreno se remata contra el canto de la losa, que queda a la vista y accesible para su registro.", "Una prolongación de PVC de dos metros treinta conecta la cámara tres con el tubo existente, de unos diez metros, que vierte al mar junto a la vía ciclista.", "En los tres puntos de impacto, las chapas de acero inoxidable protegen el hormigón. Así, la energía del agua se disipa sin desgastar la estructura.", "El presupuesto de ejecución material asciende a veintitrés mil ochocientos diez euros con cincuenta y seis céntimos. Movimiento de tierras: seis mil cinco euros. Colector: tres mil cuatrocientos seis euros. Y cámaras de disipación: catorce mil trescientos noventa y nueve euros."];
+let curAudio = null; const audioMissing = new Set();
+/* Un único reproductor reutilizado: Safari en iPhone solo permite reproducir audio si ese mismo
+   elemento se ha "desbloqueado" antes con un toque; así los pasos que avanzan solos también suenan.
+   Los MP3 se descargan como blob para no depender de que el servidor admita peticiones por rangos. */
+const voiceEl = new Audio(); voiceEl.preload = 'auto'; voiceEl.setAttribute('playsinline', ''); let audioUnlocked = false;
+const SILENT = 'data:audio/wav;base64,UklGRkQDAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YSADAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgA==';
+const audioURL = i => `audio/visita_${String(i + 1).padStart(2, '0')}.txt`, audioBlob = {}, audioLoading = {};
+function loadAudio(i) {
+  if (audioBlob[i] || audioLoading[i] || audioMissing.has(i)) return audioLoading[i] || Promise.resolve(audioBlob[i]);
+  return audioLoading[i] = decBuf(audioURL(i)).then(x => new Blob([x], { type: 'audio/mpeg' })).then(b => {
+    if (!b || !b.size) { audioMissing.add(i); return null; }
+    return audioBlob[i] = URL.createObjectURL(b.type ? b : new Blob([b], { type: 'audio/mpeg' }));
+  }).catch(() => { audioMissing.add(i); return null; });
+}
+function preloadAudio(from = 0) { for (let k = 0; k < TOUR.length; k++) loadAudio((from + k) % TOUR.length); }
+function unlockAudio() {                       // llamar dentro de un toque/clic del usuario
+  if (audioUnlocked) return; audioUnlocked = true;
+  if (!voiceEl.paused) return;                 // ya está sonando: el elemento ya está desbloqueado
+  try { voiceEl.src = SILENT; const pr = voiceEl.play(); if (pr && pr.then) pr.then(() => { voiceEl.pause(); }).catch(() => { audioUnlocked = false; }); } catch (e) { audioUnlocked = false; }
+  if (synth) try { const u = new SpeechSynthesisUtterance(' '); u.volume = 0; synth.speak(u); } catch (e) {}
+}
+['pointerdown', 'touchend', 'click', 'keydown'].forEach(t => document.addEventListener(t, e => { if (voiceOn || (e.target.closest && e.target.closest('#tVoice'))) unlockAudio(); }, { capture: true, passive: true }));
+function sayStep(i) {
+  if (!voiceOn) return false;
+  const st = TOUR[i], txt = VOZ[i] || st.say || (st.t + '. ' + st.x);
+  hush(); const tok = ++speechTok;
+  speechDone = false; speechEst = Math.max(4000, txt.split(/\s+/).length * 450);
+  if (audioMissing.has(i)) return speak(txt);
+  const a = voiceEl; curAudio = a;
+  const fb = (err) => {
+    if (tok !== speechTok) return;
+    if (err && err.name === 'NotAllowedError') { curAudio = null; speak(txt); return; }   // bloqueado por el navegador: voz sintética solo en este paso
+    audioMissing.add(i); curAudio = null; speak(txt); if (tourPaused && synth) try { synth.pause(); } catch (e) {} };
+  a.onloadedmetadata = () => { if (tok === speechTok && isFinite(a.duration)) speechEst = a.duration * 1000 + 400; };
+  a.onended = () => { if (tok !== speechTok) return; speechDone = true; speechEndAt = performance.now(); };
+  a.onerror = () => fb(null);
+  const go = src => { if (tok !== speechTok) return; if (!src) return fb(null); a.src = src; const pr = a.play(); if (pr && pr.then) pr.then(() => { audioUnlocked = true; }, fb); if (tourPaused) try { a.pause(); } catch (e) {} };
+  if (audioBlob[i]) go(audioBlob[i]); else loadAudio(i).then(go);
+  preloadAudio(i + 1);
+  return true;
+}
+function pauseSpeech(p) { try { if (curAudio) p ? curAudio.pause() : curAudio.play(); else if (synth) p ? synth.pause() : synth.resume(); } catch (e) {} }
+function voiceUI() { $('tVoice').setAttribute('aria-pressed', voiceOn); $('tVoice').innerHTML = (voiceOn ? '<span aria-hidden="true">🔊</span> Voz' : '<span aria-hidden="true">🔇</span> Silencio'); }
+$('tVoice').addEventListener('click', () => {
+  voiceOn = !voiceOn; try { localStorage.setItem('visorVoz2', voiceOn ? 'on' : 'off'); } catch (e) {} voiceUI();
+  if (!voiceOn) { hush(); tourT0 = performance.now(); } else if (tourI >= 0) { spoke = sayStep(tourI); tourT0 = performance.now(); if (tourPaused) pauseSpeech(true); }
+});
+voiceUI();
+if (!synth) { $('tVoice').hidden = true; ['vozH', 'voiceSel', 'vHint'].forEach(id => $(id).hidden = true); $('vTest').parentNode.hidden = true; }
+else {
+  $('vRate').value = Math.round(voiceRate * 100);
+  $('voiceSel').onchange = e => { voicePref = e.target.value; try { localStorage.setItem('visorVozNombre', voicePref); } catch (er) {} };
+  $('vRate').oninput = e => { voiceRate = e.target.value / 100; try { localStorage.setItem('visorVozVel', voiceRate); } catch (er) {} };
+  $('vTest').onclick = () => { const on = voiceOn; voiceOn = true; speak('Tres cámaras de disipación sustituyen a la bajante escalonada junto a la PO-551.'); voiceOn = on; };
+}
+function tourTick(now) {
+  if (tourI < 0 || flight || now < tourWait) return;
+  if (tourPaused) return;
+  if (!tourT0) tourT0 = now;
+  if (spoke && voiceOn) {                                          // con voz: avanza al terminar la locución
+    const k2 = speechDone ? 1 : Math.min(.97, (now - tourT0) / speechEst); $('tourBar').style.width = (k2 * 100).toFixed(1) + '%';
+    if ((speechDone && now - speechEndAt > 1300) || now - tourT0 > speechEst * 2.5) { if (tourI < TOUR.length - 1) tourGo(tourI + 1); else { tourPaused = true; pauseUI(); } }
+    return;
+  }
+  const k = Math.min(1, (now - tourT0) / tourDur); $('tourBar').style.width = (k * 100).toFixed(1) + '%';
+  if (k >= 1) { if (tourI < TOUR.length - 1) tourGo(tourI + 1); else { tourPaused = true; pauseUI(); } }
+}
+$('bTour').addEventListener('click', tourStart); $('navTour').addEventListener('click', tourStart);
+tourNav();
+['tourDots', 'tourIdx'].forEach(id => $(id).addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) { tourGo(+b.dataset.go); if (id === 'tourIdx') { $('tourIdx').hidden = true; $('tIdx').setAttribute('aria-expanded', false); $('tIdx').textContent = 'Índice ▾'; } } }));
+$('tIdx').addEventListener('click', () => { const ix = $('tourIdx'); ix.hidden = !ix.hidden; $('tIdx').setAttribute('aria-expanded', !ix.hidden); $('tIdx').textContent = ix.hidden ? 'Índice ▾' : 'Índice ▴'; });
+$('tNext').addEventListener('click', () => tourI === TOUR.length - 1 ? tourEnd() : tourGo(tourI + 1));
+$('tPrev').addEventListener('click', () => tourGo(tourI - 1));
+$('tExit').addEventListener('click', tourEnd);
+$('tPause').addEventListener('click', () => { tourPaused = !tourPaused; if (spoke) pauseSpeech(tourPaused); if (!tourPaused && tourT0) tourT0 = performance.now() - parseFloat($('tourBar').style.width || 0) / 100 * tourDur; pauseUI(); });
+addEventListener('keydown', e => {
+  if (tourI < 0 || e.target.closest('input,select')) return;
+  if (e.key === 'ArrowRight') { e.preventDefault(); $('tNext').click(); } else if (e.key === 'ArrowLeft') { e.preventDefault(); $('tPrev').click(); }
+  else if (e.key === ' ') { e.preventDefault(); $('tPause').click(); } else if (e.key.toLowerCase() === 'v') { $('tVoice').click(); } else if (e.key === 'Escape') { e.stopImmediatePropagation(); tourEnd(); }
+}, true);
+function glide(c, end, dur = 900) {
+  if (reduce) { cam.position.copy(end); ctl.target.copy(c); ctl.update(); return; }
+  flight = { glide: true, p0: cam.position.clone(), p1: end, c0: ctl.target.clone(), c1: c, t0: performance.now(), dur }; ctl.enabled = false;
+}
+function stepFlight(now) {
+  if (!flight) return;
+  if (flight.glide) {
+    const k = Math.min(1, (now - flight.t0) / flight.dur), q = 1 - Math.pow(1 - k, 3);
+    cam.position.lerpVectors(flight.p0, flight.p1, q); ctl.target.lerpVectors(flight.c0, flight.c1, q); cam.lookAt(ctl.target);
+    if (k >= 1) { flight = null; ctl.enabled = true; ctl.update(); }
+    return;
+  }
+  let k = Math.min(1, (now - flight.t0) / flight.dur); const q = k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+  const sp = new THREE.Spherical(flight.s.radius + (flight.e.radius - flight.s.radius) * q, flight.s.phi + (flight.e.phi - flight.s.phi) * q, flight.s.theta + (flight.e.theta - flight.s.theta) * q);
+  cam.position.copy(flight.c.clone().add(new THREE.Vector3().setFromSpherical(sp))); ctl.target.copy(flight.c); cam.lookAt(flight.c);
+  if (k >= 1) { flight = null; ctl.enabled = true; ctl.update(); }
+}
+renderer.domElement.addEventListener('pointerdown', () => { if (flight) { flight = null; ctl.enabled = true; ctl.update(); } }, true);
+function camFrame(k) {
+  const kk = k === 'all' ? 'C1' : k, s = O.find(x => x.k === kk && x.type === 'solid' && x.name.includes('Solera'));
+  return { c: T(D.cams[kk].center), u: T(s.u), v: T(s.v), H: D.cams[kk].H, sol: D.cams[kk].sol };
+}
+const cutSel = $('cut'), cutv = $('cutv'), cutl = $('cutl');
+function updateCut() {
+  clips.length = 0; const mode = cutSel.value; cutv.disabled = mode === 'none';
+  if (mode === 'none') { cutl.textContent = '—'; return; }
+  const f = camFrame(focus), t = cutv.value / 1000;
+  if (mode === 'z') { const z = f.sol - 0.45 + t * (f.H + 0.9); clip.normal.set(0, -1, 0); clip.constant = z; cutl.textContent = 'Cota ' + nf(z, 2); }
+  else {
+    const n = (mode === 'x' ? f.v : f.u).clone().normalize().negate(), off = (t - .5) * 2.4;
+    clip.setFromNormalAndCoplanarPoint(n, f.c.clone().add(n.clone().multiplyScalar(-off))); cutl.textContent = 'Desplazamiento ' + nf(off, 2) + ' m desde el eje';
+  }
+  clips.push(clip);
+}
+cutSel.addEventListener('change', updateCut); cutv.addEventListener('input', updateCut);
+const ENVLAY = ['terreno', 'topo', 'arboles', 'edificios', 'red'];
+function buildLayers() {
+  const row = l => `<label class="chk"><input type="checkbox" data-l="${l[0]}" ${l[3] ? 'checked' : ''}><span class="sw" style="background:${l[2]}"></span>${l[1]}</label>`;
+  const L = LAYERS.filter(inModel), ob = L.filter(l => !ENVLAY.includes(l[0])), en = L.filter(l => ENVLAY.includes(l[0]));
+  const head = (g, t) => `<label class="chk lgh"><input type="checkbox" data-g="${g}">${t}</label>`;
+  $('layers').innerHTML = head('obra', 'Obra proyectada') + ob.map(row).join('') + (en.length ? head('ent', 'Entorno existente') + en.map(row).join('') : '');
+  layHeads();
+}
+function layHeads() {
+  ['obra', 'ent'].forEach(g => { const h = document.querySelector(`#layers [data-g="${g}"]`); if (!h) return;
+    const bs = [...document.querySelectorAll('#layers [data-l]')].filter(i => ENVLAY.includes(i.dataset.l) === (g === 'ent')), on = bs.filter(i => i.checked).length;
+    h.checked = on === bs.length; h.indeterminate = on > 0 && on < bs.length; });
+}
+function layCount() { const L = LAYERS.filter(inModel), n = L.filter(l => groups[l[0]].visible).length; $('layCount').textContent = `${n} de ${L.length} visibles`; }
+$('layers').addEventListener('change', e => { const g = e.target.dataset.g;
+  if (g) [...document.querySelectorAll('#layers [data-l]')].filter(i => ENVLAY.includes(i.dataset.l) === (g === 'ent') && i.checked !== e.target.checked)
+    .forEach(i => { i.checked = e.target.checked; i.dispatchEvent(new Event('change', { bubbles: true })); });
+  layHeads(); layCount(); });
+$('layers').addEventListener('change', e => { const l = e.target.dataset.l; if (!l) return; groups[l].visible = e.target.checked;
+  if (ENV.includes(l)) envUI(ENV.some(x => groups[x].visible)); selGroup.children.forEach(t => { if (t.userData.lay === l) t.visible = e.target.checked; }); });
+var envAutoOff = false;
+$('cams').addEventListener('click', e => { const k = e.target.dataset.k; if (!k) return; focus = k;
+  if (k !== 'all') { if (ENV.some(x => groups[x] && groups[x].visible)) { setEnv(false); envAutoOff = true; } }   // cámara suelta: sin entorno
+  else if (envAutoOff) { setEnv(true); envAutoOff = false; }                                                        // Todo: lo recupera si lo quitamos nosotros
+  document.querySelectorAll('#cams button').forEach(b => b.classList.toggle('on', b === e.target)); frame('quick'); });
+document.querySelectorAll('[data-v]').forEach(b => b.addEventListener('click', () => { viewMode = b.dataset.v; document.querySelectorAll('[data-v]').forEach(x => x.classList.toggle('on', x === b)); frame('quick'); }));
+$('op').addEventListener('input', e => { opacity = 1 - e.target.value / 100; $('opv').textContent = e.target.value + ' %';
+  { const ba = barA(); Object.values(barMat).forEach(m => { const tr = ba < .999; if (m.transparent !== tr) { m.transparent = tr; m.needsUpdate = true; } m.opacity = ba; m.depthWrite = !tr; }); }
+  O.forEach(o => { if (o.conc && o.cat !== 'exc') o.pick.material.depthWrite = opacity > .9; }); paint(); });
+
+/* ---------- selección con el ratón ---------- */
+const ray = new THREE.Raycaster(); let down = null, lpT = 0, lastTap = { t: 0, x: 0, y: 0 };
+const ptrs = new Map();
+renderer.domElement.addEventListener('pointerdown', e => {
+  ptrs.set(e.pointerId, 1);
+  if (ptrs.size > 1) { down = null; clearTimeout(lpT); return; }            // gesto de dos dedos: nunca es un toque
+  down = [e.clientX, e.clientY, e.pointerType, performance.now()];
+  clearTimeout(lpT);
+  if (e.pointerType !== 'mouse') lpT = setTimeout(() => {                   // mantener pulsado = añadir/quitar de la selección
+    if (!down) return; const d = down; down = null; pick(d[0], d[1], { add: true, touch: true });
+    if (navigator.vibrate) try { navigator.vibrate(18); } catch (e) {}
+  }, 520);
+});
+renderer.domElement.addEventListener('pointermove', e => { if (down && Math.hypot(e.clientX - down[0], e.clientY - down[1]) > (down[2] === 'mouse' ? 4 : 10)) { down = null; clearTimeout(lpT); } });
+['pointerup', 'pointercancel', 'pointerleave'].forEach(t => renderer.domElement.addEventListener(t, e => { ptrs.delete(e.pointerId); if (t !== 'pointerup') { if (t === 'pointercancel') { down = null; clearTimeout(lpT); } } }));
+renderer.domElement.addEventListener('pointerup', e => {
+  clearTimeout(lpT);
+  if (!down) return; const d = down; down = null;
+  const touch = d[2] !== 'mouse', now = performance.now();
+  if (touch && now - lastTap.t < 320 && Math.hypot(e.clientX - lastTap.x, e.clientY - lastTap.y) < 30) { lastTap.t = 0; if (sel.size) fitSel(); return; }   // doble toque = encuadrar
+  lastTap = { t: now, x: e.clientX, y: e.clientY };
+  pick(e.clientX, e.clientY, { add: e.ctrlKey || e.metaKey || e.shiftKey, alt: e.altKey, touch });
+});
+function pick(cx, cy, { add = false, alt = false, touch = false } = {}) {
+  const r = renderer.domElement.getBoundingClientRect();
+  ray.setFromCamera({ x: (cx - r.left) / r.width * 2 - 1, y: -(cy - r.top) / r.height * 2 + 1 }, cam);
+  ray.params.Line.threshold = cam.position.distanceTo(ctl.target) * (touch ? 0.016 : 0.006);
+  const vis = O.filter((o, i) => !hidden.has(i) && layerOn(o)).map(o => o.pick);
+  const hits = ray.intersectObjects(vis, false).filter(h => !clips.length || clips[0].distanceToPoint(h.point) >= 0);
+  if (!hits.length) { if (!add) { ctxAnchor = null; select([]); } const eh = pickEnv(ray); if (eh) showEnvHit(eh); else if (envMark) envMark.visible = false; return; }
+  if (envMark) envMark.visible = false;
+  let h = hits[0];
+  if (!alt) { const solid = hits.find(x => !O[x.object.userData.i].conc || opacity > .9); if (solid) h = solid; }
+  else { const c = hits.find(x => O[x.object.userData.i].conc); if (c) h = c; }
+  ctxAnchor = h.point.clone(); ctxFromPick = true;
+  select([h.object.userData.i], add);
+  if (isMob() && !document.body.classList.contains('sheet')) { const b = $('navProps'); b.classList.remove('pulse'); void b.offsetWidth; b.classList.add('pulse'); }
+  else showTab('pp');
+}
+view.addEventListener('gesturestart', e => e.preventDefault());      // Safari iOS: que el pellizco no amplíe la página
+view.addEventListener('contextmenu', e => { if (ptrs.size || e.pointerType === 'touch') e.preventDefault(); });
+
+const CRYPT = { salt: '8ypdcgloxbVOXRLh+QMEBQ==', iter: 310000 };
+let cryptKey = null;
+const b64u8 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+async function deriveKey(u, p) {
+  const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(u + '\n' + p), 'PBKDF2', false, ['deriveKey']);
+  return crypto.subtle.deriveKey({ name: 'PBKDF2', salt: b64u8(CRYPT.salt), iterations: CRYPT.iter, hash: 'SHA-256' }, base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+}
+async function decBuf(url) {
+  const r = await fetch(url); if (!r.ok) throw new Error('HTTP ' + r.status);
+  const b = b64u8((await r.text()).trim());
+  return crypto.subtle.decrypt({ name: 'AES-GCM', iv: b.slice(0, 12) }, cryptKey, b.slice(12));
+}
+const ENCF = { camaras: 'visor_cifrado.txt', bombeo: 'bombeo_cifrado.txt' };
+async function unlockAndLoad(model) {
+  if (cryptKey) return JSON.parse(new TextDecoder().decode(await decBuf(ENCF[model])));
+  const u = $('lgU').value.trim(), p = $('lgP').value;
+  if (!u || !p) { const er = new Error('Introduce el usuario y la contraseña.'); er.auth = true; throw er; }
+  if (!window.crypto || !crypto.subtle) throw new Error('este navegador no permite descifrar el modelo (se necesita HTTPS)');
+  cryptKey = await deriveKey(u, p);
+  let buf; try { buf = await decBuf(ENCF[model]); } catch (e) { cryptKey = null; const er = new Error('Usuario o contraseña incorrectos.'); er.auth = true; throw er; }
+  return JSON.parse(new TextDecoder().decode(buf));
+}
+function applyModel(d) {
+  MODEL = d.model || 'camaras'; document.body.classList.add('m-' + MODEL);
+  if (d.title) { const h = document.querySelector('.hud h1'); if (h) h.textContent = d.title; document.title = 'Visor 3D · ' + d.title; }
+  if (d.cams) $('cams').innerHTML = '<button data-k="all" class="on">Todo</button>' + Object.keys(d.cams).map(k => `<button data-k="${esc(k)}">${esc(d.cams[k].label || k)}</button>`).join('');
+  LAYERS.forEach(l => { groups[l[0]].visible = inModel(l) && !!l[3]; });
+  buildLayers();
+  if (d.src) $('pmSrc').textContent = d.src;
+}
+function startLoad(model, bL) {
+model = model || 'camaras'; bL = bL || $('bLoad');
+document.querySelectorAll('.bLoadM').forEach(b => b.disabled = true); bL.textContent = 'Cargando el modelo…';
+unlockAndLoad(model).then(d => {
+  D = d; O = d.objs; applyModel(d);
+  addEnv(d.env);
+  O.forEach((o, i) => { ({ solid: addSolid, bar: addBar, pipe: addPipe, tube: addTube, mesh: addMesh })[o.type](o, i);
+    o.links.forEach(k => { (byLink[k] = byLink[k] || []).push(i); const l = d.lines[k]; if (l) (byLink[l.blk] = byLink[l.blk] || []).push(i); }); });
+  Object.keys(byLink).forEach(k => byLink[k] = [...new Set(byLink[k])]);
+  buildTree(); $('load').remove(); resize(); paint(); layCount();
+  if (d.defaults) { if (d.defaults.op != null) setRange('op', d.defaults.op); if (d.defaults.envT != null) setRange('top', d.defaults.envT); }
+  $('intro').classList.add('out'); setTimeout(() => $('intro').remove(), 900); frame(true);
+}).catch(err => { if (err && err.auth) { $('lgE').textContent = err.message; $('lgE').hidden = false; document.querySelectorAll('.bLoadM').forEach(b => { b.disabled = false; b.textContent = 'Cargar este modelo'; }); ($('lgU').value ? $('lgP') : $('lgU')).focus(); return; } const m = 'No se ha podido cargar el modelo: ' + (err && err.message || err); $('load').textContent = m; document.querySelectorAll('.bLoadM').forEach(b => b.disabled = false); bL.textContent = 'Reintentar'; $('introT').textContent = m; console.error(err); });
+}
+document.querySelectorAll('.bLoadM').forEach(b => b.addEventListener('click', () => startLoad(b.dataset.model, b)));
+$('intro').classList.add('locked');
+$('login').addEventListener('submit', async e => { e.preventDefault(); const g = $('lgGo'); $('lgE').hidden = true; g.disabled = true; g.textContent = 'Comprobando…';
+  try { const u = $('lgU').value.trim(), p = $('lgP').value; if (!u || !p) throw new Error('Introduce el usuario y la contraseña.');
+    if (!window.crypto || !crypto.subtle) throw new Error('Este navegador no permite descifrar el modelo (se necesita HTTPS).');
+    cryptKey = await deriveKey(u, p); try { await decBuf('acceso_cifrado.txt'); } catch (er) { cryptKey = null; throw new Error('Usuario o contraseña incorrectos.'); }
+    $('intro').classList.remove('locked'); }
+  catch (er) { $('lgE').textContent = er.message; $('lgE').hidden = false; ($('lgU').value ? $('lgP') : $('lgU')).focus(); }
+  g.disabled = false; g.textContent = 'Entrar'; });
+const cEl = id => document.getElementById(id), qInv = new THREE.Quaternion();
+function proj(v) { const p = v.clone().applyQuaternion(qInv); return [p.x * 40, -p.y * 40, p.z]; }
+function drawCompass() {
+  qInv.copy(cam.quaternion).invert();
+  let d = '';
+  for (let i = 0; i <= 48; i++) { const a = i / 48 * Math.PI * 2; const [x, y] = proj(new THREE.Vector3(Math.sin(a), 0, -Math.cos(a))); d += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1); }
+  cEl('cRing').setAttribute('d', d);
+  const pos = { N: [0, 0, -1], E: [1, 0, 0], S: [0, 0, 1], O: [-1, 0, 0] };
+  Object.entries(pos).forEach(([k, v]) => { const [x, y, z] = proj(new THREE.Vector3(...v).multiplyScalar(1.22)); const t = cEl('c' + k);
+    t.setAttribute('x', x.toFixed(1)); t.setAttribute('y', y.toFixed(1)); t.setAttribute('opacity', z < -0.15 ? .45 : 1); });
+  const [nx, ny] = proj(new THREE.Vector3(0, 0, -.95)), [sx, sy] = proj(new THREE.Vector3(0, 0, .95));
+  const [px, py] = proj(new THREE.Vector3(-.14, 0, 0)), [qx, qy] = proj(new THREE.Vector3(.14, 0, 0));
+  cEl('cNeedle').setAttribute('d', `M${nx} ${ny}L${px} ${py}L${qx} ${qy}Z`); cEl('cTail').setAttribute('d', `M${sx} ${sy}L${px} ${py}L${qx} ${qy}Z`);
+  const [ux, uy] = proj(new THREE.Vector3(0, .9, 0)); cEl('cUp').setAttribute('x2', ux.toFixed(1)); cEl('cUp').setAttribute('y2', uy.toFixed(1));
+  cEl('cUpT').setAttribute('x', (ux * 1.18).toFixed(1)); cEl('cUpT').setAttribute('y', (uy * 1.18).toFixed(1));
+  const hits = cEl('cHits').children, lab = ['cN', 'cE', 'cS', 'cO', 'cUpT'];
+  for (let i = 0; i < 5; i++) { const t = cEl(lab[i]); hits[i].setAttribute('cx', t.getAttribute('x')); hits[i].setAttribute('cy', t.getAttribute('y')); }
+  const off = cam.position.clone().sub(ctl.target), el = Math.asin(Math.max(-1, Math.min(1, off.y / (off.length() || 1)))) * 180 / Math.PI;
+  const az = (Math.atan2(off.x, -off.z) * 180 / Math.PI + 360) % 360, dirs = ['N', 'NE', 'E', 'SE', 'S', 'SO', 'O', 'NO'];
+  cEl('tilt').textContent = `Vista desde el ${dirs[Math.round(az / 45) % 8]} · ${Math.round(el)}° sobre la horizontal`;
+}
+function home() {
+  focus = 'all'; viewMode = 'iso';
+  document.querySelectorAll('#cams button').forEach(b => b.classList.toggle('on', b.dataset.k === 'all'));
+  frame('quick');
+}
+cEl('bHome').addEventListener('click', home);
+{ const hp = cEl('help'), hb = cEl('bHelp');
+  let closed = isMob();                     // al entrar: desplegado en ordenador, plegado en el móvil
+  const setH = c => { hp.classList.toggle('closed', c); hb.setAttribute('aria-expanded', !c); try { localStorage.setItem('visorHelp', c ? 'closed' : 'open'); } catch (e) {} };
+  setH(closed); hb.addEventListener('click', () => setH(!hp.classList.contains('closed'))); }
+addEventListener('keydown', e => { if (e.key === 'Home' && !e.target.closest('input,select')) home(); });
+cEl('compass').addEventListener('click', e => { const v = e.target.dataset && e.target.dataset.cv; viewMode = v || 'iso'; frame('quick'); });
+(function loop(now) { requestAnimationFrame(loop); stepFlight(now || performance.now()); tourTick(now || performance.now()); flowTick(now || performance.now()); envMarkTick(now || performance.now()); ctxTick(); if (!flight) ctl.update(); renderer.render(scene, cam); drawCompass(); })();
+}
+</script>
+</body>
+</html>
